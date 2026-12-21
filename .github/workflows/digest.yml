@@ -26,6 +26,7 @@ jobs:
       - name: Fetch, summarize, publish
         env:
           LLM_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://openrouter.ai/api/v1' }}
           LLM_MODELS: ${{ vars.LLM_MODELS || 'google/gemma-4-31b-it:free,openai/gpt-oss-120b' }}
         run: uv run python -m digest

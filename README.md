@@ -39,6 +39,12 @@ Stars and hidden stories are saved in your browser only.
 
 If a run can't summarize anything, or more than half the feeds fail, the job fails and GitHub emails you.
 
+## Phone notifications
+
+Each morning's briefing is pushed to your phone with [ntfy](https://ntfy.sh): install the ntfy app and
+subscribe to the topic stored in the `NTFY_TOPIC` repo secret. Treat the topic name like a password:
+anyone who knows it can read the notifications. Remove the secret to turn notifications off.
+
 ## Settings
 
 - **Models**: repo variable `LLM_MODELS` (Settings → Variables), comma-separated and tried in order. Default: `google/gemma-4-31b-it:free,openai/gpt-oss-120b`.

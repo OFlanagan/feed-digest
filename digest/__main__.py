@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
-from . import article, fetch, llm, prompts, resolve
+from . import article, fetch, llm, notify, prompts, resolve
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "items.json"      # full store, incl. raw text of not-yet-summarized items
@@ -168,6 +168,10 @@ def main() -> int:
     if brief:
         _write(OUT / "briefing.json", brief)
         old_brief = brief
+        since24 = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+        strong = sum(1 for it in summarized if _sort_key(it) >= since24 and (it.get("relevance") or 0) >= 7)
+        if notify.briefing(brief, strong):
+            log.info("sent briefing notification")
     since48 = (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
     top = sorted((it for it in summarized if _sort_key(it) >= since48),
                  key=lambda it: it.get("relevance", 0), reverse=True)[:40]
