@@ -3,6 +3,9 @@ name: digest
 on:
   schedule:
     - cron: "23 */4 * * *"   # every 4 hours (GitHub may start it a few minutes late)
+    # 6:10am Auckland for the morning briefing: 17:10 UTC in summer (NZDT), 18:10 UTC in winter (NZST).
+    # The run that isn't at 6am local is just an ordinary refresh.
+    - cron: "10 17,18 * * *"
   workflow_dispatch: {}       # "Run workflow" button in the Actions tab
 
 permissions:

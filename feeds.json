@@ -1,5 +1,5 @@
 {
-  "timezone": "UTC",
+  "timezone": "Pacific/Auckland",
   "briefing_hour": 6,
   "retention_days": 30,
   "max_age_days": 10,
