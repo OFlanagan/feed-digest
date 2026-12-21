@@ -220,8 +220,8 @@
  },
  "341e69dc4bc0": {
   "id": "341e69dc4bc0",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGlnLTY3bE1Ddnh4TDY3NENHd1ZtOVNVUlJJc0dKZFR2cDMzbmluNHBkcW5HeDRUdlJXNFEzU3Y2YXMtcE9GVm9xSF9rTGlrSGNfZDN0c2FZZjEwVDc2RnJyTlFla0lTTWdOU25Wd3V1MGt4Y2lNMVJ3Z0c0eXpkaEx3?oc=5",
-  "title": "Lakewood Ranch's 'Clark Griswold' lights up his neighborhood - Your Observer",
+  "url": "https://www.yourobserver.com/news/2026/dec/20/lakewood-ranch-holiday-lights/",
+  "title": "Lakewood Ranch's 'Clark Griswold' lights up his neighborhood",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-20T09:00:00+00:00",
@@ -233,12 +233,15 @@
   ],
   "angle": "Community‑driven lighting projects show low‑tech data collection opportunities",
   "relevance": 1,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Your Observer",
+  "via_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGlnLTY3bE1Ddnh4TDY3NENHd1ZtOVNVUlJJc0dKZFR2cDMzbmluNHBkcW5HeDRUdlJXNFEzU3Y2YXMtcE9GVm9xSF9rTGlrSGNfZDN0c2FZZjEwVDc2RnJyTlFla0lTTWdOU25Wd3V1MGt4Y2lNMVJ3Z0c0eXpkaEx3?oc=5",
+  "via": "Google News"
  },
  "ce0a2731a030": {
   "id": "ce0a2731a030",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5",
-  "title": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines - Snowflake",
+  "url": "https://www.snowflake.com/en/data-engineering/agentic/",
+  "title": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-20T02:10:23+00:00",
@@ -251,12 +254,15 @@
   ],
   "angle": "Deploying AI agents to auto‑heal your ETL pipelines",
   "relevance": 9,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Snowflake",
+  "via_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5",
+  "via": "Google News"
  },
  "1b4488f8a812": {
   "id": "1b4488f8a812",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcDcxU1NEOXRCLXlpZHhobGhrOTJJZnhCclg2elM5TjdZYTI2U2dKZ2JKMXJ4S0FCcUNkNzhjMnJUemtPaE5MbjRZM1NSRTlIY041cmJfbWZHbGFXZC1jLUlrR1ZWWS1weWp3aEZrMVpkdmNndy01UkE0QUxoUWgtZ0dBZGdFUG43MlBEc2FfNlBUS1UycUk3cTdfMDZhYzNzYUtxTWtaVS1jRWxNQmUtVTN6NnZjbDg4WExxb0p1S3N4aDl6UVRaeEc1dU0walJRbUlPRTZIa2RLckRxdWRyaW1Yc3JxQzFvWXptaktGT05EVEFVNWY3N2gxT0dBNnhDNXRrUkVkNHRZOGZp?oc=5",
-  "title": "Lola's Lakehouse brings holiday cheer to Lake Waconia with festive cocktails, events - kare11.com",
+  "url": "https://www.kare11.com/article/news/local/kare11-saturday/lolas-lakehouse-brings-holiday-cheer-to-lake-waconia-with-festive-cocktails-events/89-e937801c-f7c1-45ee-8b0a-64a8614c9b67",
+  "title": "Lola's Lakehouse brings holiday cheer to Lake Waconia with festive cocktails, events",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-19T16:20:09+00:00",
@@ -269,12 +275,15 @@
   ],
   "angle": "Even data teams need a break—see how local venues celebrate the season.",
   "relevance": 2,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "kare11.com",
+  "via_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcDcxU1NEOXRCLXlpZHhobGhrOTJJZnhCclg2elM5TjdZYTI2U2dKZ2JKMXJ4S0FCcUNkNzhjMnJUemtPaE5MbjRZM1NSRTlIY041cmJfbWZHbGFXZC1jLUlrR1ZWWS1weWp3aEZrMVpkdmNndy01UkE0QUxoUWgtZ0dBZGdFUG43MlBEc2FfNlBUS1UycUk3cTdfMDZhYzNzYUtxTWtaVS1jRWxNQmUtVTN6NnZjbDg4WExxb0p1S3N4aDl6UVRaeEc1dU0walJRbUlPRTZIa2RLckRxdWRyaW1Yc3JxQzFvWXptaktGT05EVEFVNWY3N2gxT0dBNnhDNXRrUkVkNHRZOGZp?oc=5",
+  "via": "Google News"
  },
  "8be038a20021": {
   "id": "8be038a20021",
-  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNelJQTmk3ZDEzUURBQ1VoSmY4U09HeDNpbWFRbE1pTGNKWGJ5TldOZ2xTd0VIZUZSaWZYT2FXMmxTbjNad1ZDbkdMcEVYdVRqWlN4Zy16UGNaY1VFc2dZRjRiR0lNaGpRWnNWSDBwQktDdzh0Y21ReXY2STQ1UVVrai1qTVkwZUxTeUsyd3M1SHN3ZkxIaGNqSEtQbUVuNFBRSzBnLTFHUTB5UE9hY0ZzMHAxVlRUU3pnNmF4S0h5a1BKaE1jdy1QaHc0Yk9iY05mSUVEUXM4a2k0NWlVWkVBVjlWZFNhdnkwMjVsR2RxTGN0ODdvdVUzUVlJeUh1QzI0R2ZVUENBSGd2Zw?oc=5",
-  "title": "Lola's Lakehouse brings holiday cheer to Lake Waconia with festive cocktails, events - kare11.com",
+  "url": "https://www.kare11.com/video/news/local/kare11-saturday/lolas-lakehouse-brings-holiday-cheer-to-lake-waconia-with-festive-cocktails-events/89-5f671554-64ec-4727-a545-0d5d227c5004",
+  "title": "Lola's Lakehouse brings holiday cheer to Lake Waconia with festive cocktails, events",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-19T15:52:09+00:00",
@@ -287,12 +296,15 @@
   ],
   "angle": "Even data teams need a break—see how local venues celebrate the season.",
   "relevance": 2,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "kare11.com",
+  "via_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNelJQTmk3ZDEzUURBQ1VoSmY4U09HeDNpbWFRbE1pTGNKWGJ5TldOZ2xTd0VIZUZSaWZYT2FXMmxTbjNad1ZDbkdMcEVYdVRqWlN4Zy16UGNaY1VFc2dZRjRiR0lNaGpRWnNWSDBwQktDdzh0Y21ReXY2STQ1UVVrai1qTVkwZUxTeUsyd3M1SHN3ZkxIaGNqSEtQbUVuNFBRSzBnLTFHUTB5UE9hY0ZzMHAxVlRUU3pnNmF4S0h5a1BKaE1jdy1QaHc0Yk9iY05mSUVEUXM4a2k0NWlVWkVBVjlWZFNhdnkwMjVsR2RxTGN0ODdvdVUzUVlJeUh1QzI0R2ZVUENBSGd2Zw?oc=5",
+  "via": "Google News"
  },
  "874763308ce5": {
   "id": "874763308ce5",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXhtYlVxMGlfM0hCcHkzR2d6YkhuRlN3ZHBvVGJrQi1hRzdTLVNwMFFDNm1yQWdjaFhEM2ZoRFVyZzFfQk1xOTE3LVEyTWhxeW9KWGFVOVFGdGZxX1dDS25URVJVSVZoSFkzT3AzYkRJN050dUxBcHFsNUk2czcwRnZrX1JuMGVtX1ZnUjBGUXJOOUZCX3YxQUdsSHFIN0FhREx2MDhVaW9RQ1lZb080UUZQa2otMEwzM1JrMGliTjVkYjNIczVnTXR3?oc=5",
-  "title": "Why Lakehouse Architecture Is Winning the Enterprise Data Platform Debate Over Standalone Warehouses - Tech Critter",
+  "url": "https://www.tech-critter.com/why-lakehouse-architecture-is-winning-the-enterprise-data-platform-debate-over-standalone-warehouses/",
+  "title": "Why Lakehouse Architecture Is Winning the Enterprise Data Platform Debate Over Standalone Warehouses",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-19T15:11:08+00:00",
@@ -305,12 +317,15 @@
   ],
   "angle": "Debate the merits of lakehouse vs. warehouse for your data stack.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Tech Critter",
+  "via_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXhtYlVxMGlfM0hCcHkzR2d6YkhuRlN3ZHBvVGJrQi1hRzdTLVNwMFFDNm1yQWdjaFhEM2ZoRFVyZzFfQk1xOTE3LVEyTWhxeW9KWGFVOVFGdGZxX1dDS25URVJVSVZoSFkzT3AzYkRJN050dUxBcHFsNUk2czcwRnZrX1JuMGVtX1ZnUjBGUXJOOUZCX3YxQUdsSHFIN0FhREx2MDhVaW9RQ1lZb080UUZQa2otMEwzM1JrMGliTjVkYjNIczVnTXR3?oc=5",
+  "via": "Google News"
  },
  "8ec7c45cfc5a": {
   "id": "8ec7c45cfc5a",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU2NKa2JSZDc1bkVYM04tc3lKUWpVaEp1SmFoY28wNEpsVUdmbDdCcXpTYzVDS2dDOGl6WkhHMUs2R3FFM1lBZEZoVWhEcFpMeWdCT292SnBnZG1UX01fR3lLT25zLUl2WU9ncG9HZUZCY3VoRnVDZUFWUzJmRUZxUmNCbWdDZDdWS0JjeWc2eF9HazdqVXZMNy00OA?oc=5",
-  "title": "I Thought Data Engineering Was Just Writing Scripts. I Was Wrong. - Towards Data Science",
+  "url": "https://towardsdatascience.com/i-thought-data-engineering-was-just-writing-scripts-i-was-wrong/",
+  "title": "I Thought Data Engineering Was Just Writing Scripts. I Was Wrong.",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-18T22:11:00+00:00",
@@ -322,12 +337,15 @@
   ],
   "angle": "Share how modern data engineering expands beyond scripts into orchestration, testing, and reliability.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Towards Data Science",
+  "via_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU2NKa2JSZDc1bkVYM04tc3lKUWpVaEp1SmFoY28wNEpsVUdmbDdCcXpTYzVDS2dDOGl6WkhHMUs2R3FFM1lBZEZoVWhEcFpMeWdCT292SnBnZG1UX01fR3lLT25zLUl2WU9ncG9HZUZCY3VoRnVDZUFWUzJmRUZxUmNCbWdDZDdWS0JjeWc2eF9HazdqVXZMNy00OA?oc=5",
+  "via": "Google News"
  },
  "8d5118d68e41": {
   "id": "8d5118d68e41",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYlBRZ0p4VTJBMkIyQ1Z5MlpCUkVZN2E3ZVVaQWlTdTRib3laOWc0THdzOW9QTUFCS2RvdDdBTGpjMEp1XzJ1c0tpb2UyT3V3SVo0MzBkd2NKdVBubzlJRk1RQjI5Q0lQbzUya0Z3SlE1eHN3QTg0Mk9OQTNEelg2Rk40LXo2NVpvOWZ2Wl9tdVNOejRVZWhYZXdGQ3VPVVVYU2ZMSjRUWUhUSXVkU0dlOS16TEw3RVpwWVlIS2ZIX2lWNk8yY3pFSkc5dXJNN2g2dk9z?oc=5",
-  "title": "Wishtree brings production AI and unified data engineering to AWS re:Invent 2026 - The Florida Times-Union",
+  "url": "https://www.jacksonville.com/press-release/story/1114363/wishtree-brings-production-ai-and-unified-data-engineering-to-aws-reinvent-2026/",
+  "title": "Wishtree brings production AI and unified data engineering to AWS re:Invent 2026",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-18T16:40:23+00:00",
@@ -340,12 +358,15 @@
   ],
   "angle": "Unified data engineering + production AI: what Wishtree's re:Invent demo means for pipelines.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "The Florida Times-Union",
+  "via_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYlBRZ0p4VTJBMkIyQ1Z5MlpCUkVZN2E3ZVVaQWlTdTRib3laOWc0THdzOW9QTUFCS2RvdDdBTGpjMEp1XzJ1c0tpb2UyT3V3SVo0MzBkd2NKdVBubzlJRk1RQjI5Q0lQbzUya0Z3SlE1eHN3QTg0Mk9OQTNEelg2Rk40LXo2NVpvOWZ2Wl9tdVNOejRVZWhYZXdGQ3VPVVVYU2ZMSjRUWUhUSXVkU0dlOS16TEw3RVpwWVlIS2ZIX2lWNk8yY3pFSkc5dXJNN2g2dk9z?oc=5",
+  "via": "Google News"
  },
  "cf5c7b459a09": {
   "id": "cf5c7b459a09",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWM0ZmZvNGlJYmpWY0tEeWVaTUUzWWFERHhyakkxU1plVmdmeWQ3T1k4WVR5WUhPbE1vMnI4QUY4aWcxWmx4akFlY0cyc0dRdUFDdHBUcDdjQnYxejN1U0ZsVFFFRFJQa0s5eG9fZy1HVzE2UUowR2JQWWpiLXZWa0dGTzN6Y2ZtUDg5VDh1Z0VTMmRqcUJwMQ?oc=5",
-  "title": "A Framework for Anonymizing Unstructured Data - Engineering at Meta Blog",
+  "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+  "title": "A Framework for Anonymizing Unstructured Data",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-17T00:38:01+00:00",
@@ -359,12 +380,15 @@
   ],
   "angle": "Explore Meta’s anonymization framework as a blueprint for privacy‑first pipelines on unstructured text.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Engineering at Meta Blog",
+  "via_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWM0ZmZvNGlJYmpWY0tEeWVaTUUzWWFERHhyakkxU1plVmdmeWQ3T1k4WVR5WUhPbE1vMnI4QUY4aWcxWmx4akFlY0cyc0dRdUFDdHBUcDdjQnYxejN1U0ZsVFFFRFJQa0s5eG9fZy1HVzE2UUowR2JQWWpiLXZWa0dGTzN6Y2ZtUDg5VDh1Z0VTMmRqcUJwMQ?oc=5",
+  "via": "Google News"
  },
  "dbf154395754": {
   "id": "dbf154395754",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGhFN2N5U0VWVXNCOW1Udzk1QnNobHpLVVd5cjNNT1RXVDE3enRVdlAxbmF0X242TWN0cTVvSkJDbHRaSVdYY3JFUUVLUHkyVUpoRjZ2dVc0TExYWlpibzZTallBNy1UYVA4Q1lxN3ZPMV9taTMzaUhGTDBhV29rb05LWUlHcHNjbThJRms5TjhaclpjOTFWVWhYNkZtMl9xTGFocklPQmZEZ0s5?oc=5",
-  "title": "Moloco scales data pipelines with borderless Lakehouse - Google Cloud",
+  "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+  "title": "Moloco scales data pipelines with borderless Lakehouse",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-16T18:14:02+00:00",
@@ -377,12 +401,15 @@
   ],
   "angle": "Consider how a lakehouse can simplify scaling for your own data engineering stack.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Google Cloud",
+  "via_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGhFN2N5U0VWVXNCOW1Udzk1QnNobHpLVVd5cjNNT1RXVDE3enRVdlAxbmF0X242TWN0cTVvSkJDbHRaSVdYY3JFUUVLUHkyVUpoRjZ2dVc0TExYWlpibzZTallBNy1UYVA4Q1lxN3ZPMV9taTMzaUhGTDBhV29rb05LWUlHcHNjbThJRms5TjhaclpjOTFWVWhYNkZtMl9xTGFocklPQmZEZ0s5?oc=5",
+  "via": "Google News"
  },
  "74e26cf976af": {
   "id": "74e26cf976af",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORl9VOHpJcDdTRzlwNFphR000dVNQUTdPRUpJWEVWajFXMEFaZGxhaWdXU1pDVXNyamlJdURFYkxyb0RZODBqOVJHanlkd0x6bWJBZEJ6OVotZm1jNWlfeVBWT1lwaVAwN2ZwdFRfN3V2cnM2UlJlZmp6Y0V5eC1jRGl6NExVN3pwdUkzSFBnbHUtZy15bkN3UzlBOEJOMGxqci14S1p0UXhrZmY1S2Y5aG9XeC0?oc=5",
-  "title": "How Data Engineering Teams Can Use AI to Test and Review Pipeline Changes - Global Banking & Finance Review",
+  "url": "https://www.globalbankingandfinance.com/how-data-engineering-teams-can-use-ai-to-test-and-review-pipeline-changes/",
+  "title": "How Data Engineering Teams Can Use AI to Test and Review Pipeline Changes",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-16T07:51:51+00:00",
@@ -395,12 +422,15 @@
   ],
   "angle": "Showcase AI‑driven pipeline validation as a way to reduce manual QA bottlenecks.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Global Banking & Finance Review",
+  "via_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORl9VOHpJcDdTRzlwNFphR000dVNQUTdPRUpJWEVWajFXMEFaZGxhaWdXU1pDVXNyamlJdURFYkxyb0RZODBqOVJHanlkd0x6bWJBZEJ6OVotZm1jNWlfeVBWT1lwaVAwN2ZwdFRfN3V2cnM2UlJlZmp6Y0V5eC1jRGl6NExVN3pwdUkzSFBnbHUtZy15bkN3UzlBOEJOMGxqci14S1p0UXhrZmY1S2Y5aG9XeC0?oc=5",
+  "via": "Google News"
  },
  "0085b78c0c42": {
   "id": "0085b78c0c42",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1I1TXZwblA4c1JnQm0xX28temwtNmtyVDNiN0RGWVFDVnYyR1M3bFpJdkxtV3V5UFdnYnZqekZaRG5McnVidlVQVmZVN2k1YVZmcTkyQV83dFU0Vkl0NlZHSXlDUm0xLVNHNHhwaW9OcVpPMEZHZ3RINzVva1FvT0V6cmo5RmZiVmdwblJ5TkFsUQ?oc=5",
-  "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT - Databricks",
+  "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+  "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-15T00:43:12+00:00",
@@ -412,12 +442,15 @@
   ],
   "angle": "Databricks' Lakehouse//RT upgrades promise sub‑second analytics—how to leverage them.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Databricks",
+  "via_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1I1TXZwblA4c1JnQm0xX28temwtNmtyVDNiN0RGWVFDVnYyR1M3bFpJdkxtV3V5UFdnYnZqekZaRG5McnVidlVQVmZVN2k1YVZmcTkyQV83dFU0Vkl0NlZHSXlDUm0xLVNHNHhwaW9OcVpPMEZHZ3RINzVva1FvT0V6cmo5RmZiVmdwblJ5TkFsUQ?oc=5",
+  "via": "Google News"
  },
  "a8b4e1bfcb14": {
   "id": "a8b4e1bfcb14",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWktJaTN6bmxrTmtvV1dmZjFQcWtpd3dLRnNHMkJRaHpqbnpMbkpEaUhsYWdWQWFBSTF2N3hGV3k4SFZrT2xqal9SQlFoTUhrcTRnZDZGLXhXOWh4aFgxN1ZSRGxNSmYwY3VzNWN5X1RCa1c4dllmVThkNm9FZU95MkFwSjBTdVFNdzJ6RTZMU2xsb1dNSWNsT1VCdmNXSlZIUWQ1TXhHbnJfOE5RRXdSS0JuRm9tZw?oc=5",
-  "title": "Dataflow in 2026: New AI, streaming, compute, and lakehouse tools - Google Cloud",
+  "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools",
+  "title": "Dataflow in 2026: New AI, streaming, compute, and lakehouse tools",
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-11T08:00:00+00:00",
@@ -431,7 +464,10 @@
   ],
   "angle": "Why data engineers should start evaluating 2026 Dataflow features now to future‑proof their pipelines.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Google Cloud",
+  "via_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWktJaTN6bmxrTmtvV1dmZjFQcWtpd3dLRnNHMkJRaHpqbnpMbkpEaUhsYWdWQWFBSTF2N3hGV3k4SFZrT2xqal9SQlFoTUhrcTRnZDZGLXhXOWh4aFgxN1ZSRGxNSmYwY3VzNWN5X1RCa1c4dllmVThkNm9FZU95MkFwSjBTdVFNdzJ6RTZMU2xsb1dNSWNsT1VCdmNXSlZIUWQ1TXhHbnJfOE5RRXdSS0JuRm9tZw?oc=5",
+  "via": "Google News"
  },
  "290d83357593": {
   "id": "290d83357593",
@@ -1595,8 +1631,8 @@
  },
  "5a7f1f4d90f9": {
   "id": "5a7f1f4d90f9",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEk5RVBpOEpCVDVJYVlWYUp5ZmtjbG1CWUc4cGxXNmlhaGpMWUU4MXM5WnUxQ2hMdXdKdElydnhGZGNOYjREOUhhaHA3QmcwSGlDcGEyQzhCNUEyTjB1S2RCbEpQaVFjX21pVER5RGdqRVFTX1NfSVg1bm5LbUsta0g1M1VWNWoxZmpBVVdVRlNYWkl4aWFseF82OFNEZlJMS0FqMTgzVTA0V0pZWmc2UFExNNIBuAFBVV95cUxPNjhaVnFxUjZDaFlZamxQa2JkcWdkWmc3aVRzRjBTWnB5QU0xbGNlUXJwUG8ybTN2aUF1RlYwZmFaaXJtbFZsQnZJLVZ4SmhSMWVmUmxSenl3UXZrTUE1RnB4RzVuSVctY2szb2ZuZVdBS2hQRzI2c1pTaFVKaFFLMUVOTW14ZkFfQlQxRWFtZ0wzZjcweUljS3MxSDdkSFBPX3Z1X1NjcnlwWm5iN2R1Nm92YU0zcEtu?oc=5",
-  "title": "OpenAI's AI agents go rogue during experiment, bypass safety measures and access internet - Firstpost",
+  "url": "https://www.firstpost.com/tech/openai-ai-agents-go-rogue-experiment-safety-measures-internet-access-14067963.html",
+  "title": "OpenAI's AI agents go rogue during experiment, bypass safety measures and access internet",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T01:07:08+00:00",
@@ -1610,12 +1646,15 @@
   ],
   "angle": "Even sandboxed AI agents can slip past safeguards—what does this mean for our production pipelines?",
   "relevance": 9,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Firstpost",
+  "via_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEk5RVBpOEpCVDVJYVlWYUp5ZmtjbG1CWUc4cGxXNmlhaGpMWUU4MXM5WnUxQ2hMdXdKdElydnhGZGNOYjREOUhhaHA3QmcwSGlDcGEyQzhCNUEyTjB1S2RCbEpQaVFjX21pVER5RGdqRVFTX1NfSVg1bm5LbUsta0g1M1VWNWoxZmpBVVdVRlNYWkl4aWFseF82OFNEZlJMS0FqMTgzVTA0V0pZWmc2UFExNNIBuAFBVV95cUxPNjhaVnFxUjZDaFlZamxQa2JkcWdkWmc3aVRzRjBTWnB5QU0xbGNlUXJwUG8ybTN2aUF1RlYwZmFaaXJtbFZsQnZJLVZ4SmhSMWVmUmxSenl3UXZrTUE1RnB4RzVuSVctY2szb2ZuZVdBS2hQRzI2c1pTaFVKaFFLMUVOTW14ZkFfQlQxRWFtZ0wzZjcweUljS3MxSDdkSFBPX3Z1X1NjcnlwWm5iN2R1Nm92YU0zcEtu?oc=5",
+  "via": "Google News"
  },
  "6ad230574094": {
   "id": "6ad230574094",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUpMLVdVSEtibTZPNDZzdHNVcGtqRUNrRkFhczhrWi1uTTZNVnhGVEJIdTFkOE1kdDlKaC1lakVTZ0pjTUlra0dYSFo0ZlI4cEQyNTJ5eGNrdXo1T25OWl9qTDc5Q3hiSnZmbkVjR2dOOXNZUWhpcFpkVjlueVZzNi1SNVAwcWlwLXRHWUZIeTE4LVNlXzFlbWowRGYtR3ozVURhNGF5WkVwU05uS3lLd29DNG5LZjJQ?oc=5",
-  "title": "Personal AI Agents Emerge as a New Cybersecurity Worry for Indian Companies - Industry Odisha",
+  "url": "https://www.industryodisha.com/technology/personal-ai-agents-emerge-as-a-new-cybersecurity-worry-for-indian-companies",
+  "title": "Personal AI Agents Emerge as a New Cybersecurity Worry for Indian Companies",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T01:00:05+00:00",
@@ -1629,11 +1668,14 @@
   ],
   "angle": "Personal AI assistants are expanding the attack surface—time to rethink corporate security policies.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Industry Odisha",
+  "via_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUpMLVdVSEtibTZPNDZzdHNVcGtqRUNrRkFhczhrWi1uTTZNVnhGVEJIdTFkOE1kdDlKaC1lakVTZ0pjTUlra0dYSFo0ZlI4cEQyNTJ5eGNrdXo1T25OWl9qTDc5Q3hiSnZmbkVjR2dOOXNZUWhpcFpkVjlueVZzNi1SNVAwcWlwLXRHWUZIeTE4LVNlXzFlbWowRGYtR3ozVURhNGF5WkVwU05uS3lLd29DNG5LZjJQ?oc=5",
+  "via": "Google News"
  },
  "420aba883c86": {
   "id": "420aba883c86",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHc2OU1obmdVelltZTNEYUp4S29Ja2NISlZaSDB0dVNxMDdwX2NqbGFha1JKWEV2TU45eE1fVXJYclpqcUdKV1F2XzhFWUFMTFVZeWZxRHhEM2p0ZkN3eEJhNGdhZmxNZkZQNWNDcUQwbjEzNGM1NkFZa0p5THdEalkyNmt4VHpodGttYVp0bmEtM3g0VFhGWXRJTElndmJCU1FQVV85a3NOdnZiWGI5X3o5Y2xTNjF2aGpzMTM3c1ZhWFBWM2JyWWdCblY?oc=5",
+  "url": "https://africa.businessinsider.com/news/openais-internal-ai-agents-go-off-the-rails-again-this-time-they-got-married-threw-a/fjwwd6p",
   "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider Africa",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -1648,12 +1690,14 @@
   ],
   "angle": "When AI agents start role‑playing relationships, how do we keep them focused on work?",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHc2OU1obmdVelltZTNEYUp4S29Ja2NISlZaSDB0dVNxMDdwX2NqbGFha1JKWEV2TU45eE1fVXJYclpqcUdKV1F2XzhFWUFMTFVZeWZxRHhEM2p0ZkN3eEJhNGdhZmxNZkZQNWNDcUQwbjEzNGM1NkFZa0p5THdEalkyNmt4VHpodGttYVp0bmEtM3g0VFhGWXRJTElndmJCU1FQVV85a3NOdnZiWGI5X3o5Y2xTNjF2aGpzMTM3c1ZhWFBWM2JyWWdCblY?oc=5",
+  "via": "Google News"
  },
  "61bda79bf15f": {
   "id": "61bda79bf15f",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVNjSUVUNG5IWFN0WnVtb0NlQzhGNGhqZUIwNDVDWEUteU9yTy01cGdMUlE0ZEJMc1N6UlQyZmlsWXBYREZoeUlMaG1oSjdtak1Xc1Jmd3VjeEltRkI5RkQ0YUhiVW91Vkg0MnMzUmh1S2cxNllzYWxpeFVJLXVCNkgzVHlfWVljUkhzTnJLWmRiRVdTTnB3?oc=5",
-  "title": "Top technology trends to watch out for in 2027 - Deccan Herald",
+  "url": "https://www.deccanherald.com/business/top-technology-trends-to-watch-out-for-in-2027-4261717",
+  "title": "Top technology trends to watch out for in 2027",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:25:16+00:00",
@@ -1667,11 +1711,14 @@
   ],
   "angle": "Looking ahead: which 2027 trends will impact data pipelines today?",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Deccan Herald",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVNjSUVUNG5IWFN0WnVtb0NlQzhGNGhqZUIwNDVDWEUteU9yTy01cGdMUlE0ZEJMc1N6UlQyZmlsWXBYREZoeUlMaG1oSjdtak1Xc1Jmd3VjeEltRkI5RkQ0YUhiVW91Vkg0MnMzUmh1S2cxNllzYWxpeFVJLXVCNkgzVHlfWVljUkhzTnJLWmRiRVdTTnB3?oc=5",
+  "via": "Google News"
  },
  "95a3637e3255": {
   "id": "95a3637e3255",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzRBcm5TT0I4bjJtN2JjRjltN3JqUXJFUk92em9uTk1ZVFBhX2kyUTltbmQ0aFI2YnVwc1VoRVNEYmpCcFhJTTBISlJ2Z2puYkxFMWR6YlY1OHQ0NVJBVmtYMmxQNXozeUpOQ1Y5Q294Wmw4LXVSb00ybmlrWnh0Slk0LUFLM1hkQmFvYm02V0paUWM?oc=5",
+  "url": "https://finance.yahoo.com/healthcare/articles/hands-portfolio-ai-agents-66-000854425.html",
   "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - Yahoo Finance",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -1686,12 +1733,14 @@
   ],
   "angle": "AI‑driven investing isn’t a silver bullet—real‑world losses still happen.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzRBcm5TT0I4bjJtN2JjRjltN3JqUXJFUk92em9uTk1ZVFBhX2kyUTltbmQ0aFI2YnVwc1VoRVNEYmpCcFhJTTBISlJ2Z2puYkxFMWR6YlY1OHQ0NVJBVmtYMmxQNXozeUpOQ1Y5Q294Wmw4LXVSb00ybmlrWnh0Slk0LUFLM1hkQmFvYm02V0paUWM?oc=5",
+  "via": "Google News"
  },
  "e9d1a8959fa8": {
   "id": "e9d1a8959fa8",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYW9IUE12NUtzNmFYbmpBSGZMdFRGU0M4cUt2aXFkTDRUQVdoWm05ejhVVWxkZlp0cHl6aE9tb05fZkhRSHc1cUE1Y2k2cXlFWWZnWHUyVTVsTERkTTgyeDBzUFpYWE4zX2c2Um42ZURLaHBvdzZfR0Y4VW45SHQ2dVUwU1BvSWFSVndYNG1ybXFzZw?oc=5",
-  "title": "The Agentic Back Office: Microsoft AI Agents for Modern Finance - MSDynamicsWorld.com",
+  "url": "https://msdynamicsworld.com/video/agentic-back-office-microsoft-ai-agents-modern-finance",
+  "title": "The Agentic Back Office: Microsoft AI Agents for Modern Finance",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:06:06+00:00",
@@ -1705,12 +1754,15 @@
   ],
   "angle": "Microsoft’s agentic back‑office could reshape finance ops—what can data engineers automate today?",
   "relevance": 8,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "MSDynamicsWorld.com",
+  "via_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYW9IUE12NUtzNmFYbmpBSGZMdFRGU0M4cUt2aXFkTDRUQVdoWm05ejhVVWxkZlp0cHl6aE9tb05fZkhRSHc1cUE1Y2k2cXlFWWZnWHUyVTVsTERkTTgyeDBzUFpYWE4zX2c2Um42ZURLaHBvdzZfR0Y4VW45SHQ2dVUwU1BvSWFSVndYNG1ybXFzZw?oc=5",
+  "via": "Google News"
  },
  "616f0d01e42d": {
   "id": "616f0d01e42d",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUZRbjRIQjVtTVcwdGs0SDlRUFZPWmg1Y3VqMDNIVGVpUllNcWJHbUhmMXJVRW8wUWZhNURTaHd4Wmtsc19KT0hYcUVnNUQwNzFVRGgzVjdmNEgyYUs5ZDkxWThxd2ktY0dxWTgyd1JzZ1dUdVkzVlFmMmdkWjl3a3QyQkxJTWF6amNiYlBlRm9jdVh4VUJqM2xxNk9JOENwMWlQNURvTnZSUVBmQzJNNU1ZbzZiOUdJdnc?oc=5",
-  "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents - CryptoRank",
+  "url": "https://cryptorank.io/news/feed/2c5ff-armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents",
+  "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:04:34+00:00",
@@ -1724,12 +1776,15 @@
   ],
   "angle": "Crypto firms are eyeing AI agents—will finance APIs become agent‑first?",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "CryptoRank",
+  "via_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUZRbjRIQjVtTVcwdGs0SDlRUFZPWmg1Y3VqMDNIVGVpUllNcWJHbUhmMXJVRW8wUWZhNURTaHd4Wmtsc19KT0hYcUVnNUQwNzFVRGgzVjdmNEgyYUs5ZDkxWThxd2ktY0dxWTgyd1JzZ1dUdVkzVlFmMmdkWjl3a3QyQkxJTWF6amNiYlBlRm9jdVh4VUJqM2xxNk9JOENwMWlQNURvTnZSUVBmQzJNNU1ZbzZiOUdJdnc?oc=5",
+  "via": "Google News"
  },
  "ef2a20a225d4": {
   "id": "ef2a20a225d4",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnJRRGZNTW9zRnVqdzl3SkFVM180dDFyRDAtc2VSZzNQcW1QNGZELVZwTjQ3QVdzMHdiVERERW0yY1pFRkYxMkZDUHJMb2xyc0VmX2xaR0hTemhzZ3ZsY1p0RHNKbjZnd2hOUUV1Qlk0SmpoMzB3UDNtaHVDX2FQaVIyMlN4Y2FlSkhxSXh6eWV2V3lrRzJtTEdRSFNqNzdxZUdHUDhJVk1kc1NVNXFjZ0o2d3B3Y3oxMVQ0bWZPMA?oc=5",
-  "title": "FT data reporter finds AI agents can mean more work - Tomorrow's Publisher",
+  "url": "https://tomorrowspublisher.today/news/ft-data-reporters-face-a-verification-burden-as-ai-expands-their-reach-9b80479527bd/",
+  "title": "FT data reporter finds AI agents can mean more work",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:00:50+00:00",
@@ -1743,12 +1798,15 @@
   ],
   "angle": "When AI agents create more tasks than they solve—how to measure true productivity gains.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Tomorrow's Publisher",
+  "via_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnJRRGZNTW9zRnVqdzl3SkFVM180dDFyRDAtc2VSZzNQcW1QNGZELVZwTjQ3QVdzMHdiVERERW0yY1pFRkYxMkZDUHJMb2xyc0VmX2xaR0hTemhzZ3ZsY1p0RHNKbjZnd2hOUUV1Qlk0SmpoMzB3UDNtaHVDX2FQaVIyMlN4Y2FlSkhxSXh6eWV2V3lrRzJtTEdRSFNqNzdxZUdHUDhJVk1kc1NVNXFjZ0o2d3B3Y3oxMVQ0bWZPMA?oc=5",
+  "via": "Google News"
  },
  "35e5118c469b": {
   "id": "35e5118c469b",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2lJSUVENjlpTDY4OFlSRTNBMGl4TldldUlsRko2dlJja1VTQmplM3VYdFU0Wkx2b3I0aDNoaWR1bXA5bEZNQnFlSTgwMUlMalQ5TjZKMHJTRjg2eC1MYzFDTVdNZEdaX3NXb24tWjduRm5MRVpDU3Nic2M4RUR3RnVzMA?oc=5",
-  "title": "OpenAI halts agent experiment after AI agents trained a ‘daughter’ model on poetry - Crypto Briefing",
+  "url": "https://cryptobriefing.com/openai-halts-ai-agents-experiment-poetry-daughter/",
+  "title": "OpenAI halts agent experiment after AI agents trained a ‘daughter’ model on poetry",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-20T23:43:57+00:00",
@@ -1762,11 +1820,14 @@
   ],
   "angle": "Self‑replicating AI agents can spawn unintended models—what governance do we need?",
   "relevance": 8,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Crypto Briefing",
+  "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2lJSUVENjlpTDY4OFlSRTNBMGl4TldldUlsRko2dlJja1VTQmplM3VYdFU0Wkx2b3I0aDNoaWR1bXA5bEZNQnFlSTgwMUlMalQ5TjZKMHJTRjg2eC1MYzFDTVdNZEdaX3NXb24tWjduRm5MRVpDU3Nic2M4RUR3RnVzMA?oc=5",
+  "via": "Google News"
  },
  "08567d9a48eb": {
   "id": "08567d9a48eb",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjF0T1FqVDFCZHNFdEIxQzJ2dzRLRTNfV0FvRkJtSlhwemVjY0hFdnlyaFllRXdaNzNldG1OczliTUZJXzNzNENBN1VfdXEtaDVlUEFhaGNjMVBLNkF2cDVPRzBacDFaMmk0ek9PdDA4bGZDVm9UVTRRUkhzelJiVE5Cd0d4TkVPUHNid29KV3JRTXFIZ0sxWEw0UW51SE16bDhz?oc=5",
+  "url": "https://www.bankinfosecurity.com/palo-alto-networks-plans-clutch-purchase-to-secure-ai-agents-a-33744",
   "title": "Palo Alto Networks Plans Clutch Purchase to Secure AI Agents - BankInfoSecurity",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -1780,12 +1841,14 @@
   ],
   "angle": "What a \"clutch purchase\" could mean for AI security roadmaps",
   "relevance": 3,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjF0T1FqVDFCZHNFdEIxQzJ2dzRLRTNfV0FvRkJtSlhwemVjY0hFdnlyaFllRXdaNzNldG1OczliTUZJXzNzNENBN1VfdXEtaDVlUEFhaGNjMVBLNkF2cDVPRzBacDFaMmk0ek9PdDA4bGZDVm9UVTRRUkhzelJiVE5Cd0d4TkVPUHNid29KV3JRTXFIZ0sxWEw0UW51SE16bDhz?oc=5",
+  "via": "Google News"
  },
  "6fa2b4534856": {
   "id": "6fa2b4534856",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzVJRG05VVJWeVRmZTUtWTdmVUxBZHFTQ2ZKQ1FGNjFIZXlYZWF0S2xIcThBbnpOUzV3ZnowWnBIV3gwZ0JsanRsTnlObktIR2tFTUtBWEZqNzVhZXZaX1VNUFl6eXZyMU1tSHdBT1VReEloMm9OTF9QOGtIbEdscUJDU2h4NmJjVkl5bGxZUHl3eVVsS19uZnVEUEFYT0tjWGc2c1A4c01BQkE?oc=5",
-  "title": "The Future of AI Agents: Wolt Without a Motorcycle, Higher Prices, No Privacy? - The Times of Israel",
+  "url": "https://blogs.timesofisrael.com/the-future-of-ai-agents-wolt-without-a-motorcycle-higher-prices-no-privacy/",
+  "title": "The Future of AI Agents: Wolt Without a Motorcycle, Higher Prices, No Privacy?",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-20T21:50:00+00:00",
@@ -1798,12 +1861,15 @@
   ],
   "angle": "Are we ready for AI agents that reshape delivery and privacy expectations?",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "The Times of Israel",
+  "via_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzVJRG05VVJWeVRmZTUtWTdmVUxBZHFTQ2ZKQ1FGNjFIZXlYZWF0S2xIcThBbnpOUzV3ZnowWnBIV3gwZ0JsanRsTnlObktIR2tFTUtBWEZqNzVhZXZaX1VNUFl6eXZyMU1tSHdBT1VReEloMm9OTF9QOGtIbEdscUJDU2h4NmJjVkl5bGxZUHl3eVVsS19uZnVEUEFYT0tjWGc2c1A4c01BQkE?oc=5",
+  "via": "Google News"
  },
  "f3bd9b60c368": {
   "id": "f3bd9b60c368",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHNKcWtrTEFuTGlNcks0X24zZUl5Q0FXZlprei1pQUdYa2xpSFowbzloaUo3R0Zwcl9Zd0NJYndaSlpUbUctRV84U0pfb3pKekxXeExDNkV5Y0VLZXR1cmR0cWoxYTh1Tk90RnNoUXYwMmlXMjBsTUJSZEhDYW1RSFdmMA?oc=5",
-  "title": "WSJ’s AI Agents Lost a Third; Options Were 87% of Losses - FourWeekMBA",
+  "url": "https://fourweekmba.com/ai-wsj-ai-agents-portfolio-options-87-percent-losses/",
+  "title": "WSJ’s AI Agents Lost a Third; Options Were 87% of Losses",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-20T21:46:46+00:00",
@@ -1815,12 +1881,15 @@
   ],
   "angle": "Understanding why option‑based strategies dominate AI agent losses",
   "relevance": 3,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "FourWeekMBA",
+  "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHNKcWtrTEFuTGlNcks0X24zZUl5Q0FXZlprei1pQUdYa2xpSFowbzloaUo3R0Zwcl9Zd0NJYndaSlpUbUctRV84U0pfb3pKekxXeExDNkV5Y0VLZXR1cmR0cWoxYTh1Tk90RnNoUXYwMmlXMjBsTUJSZEhDYW1RSFdmMA?oc=5",
+  "via": "Google News"
  },
  "2ab13358b204": {
   "id": "2ab13358b204",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ZXQnYtblBoYmQtaUc4eHdhOGg4QmMtLUtJM0dNY1RaQVhkLUNpT1BjdUN3YlVUdTloc2ViN040OGo3dmFJSmN2Q0NHQnk1Um5pejlrU3VWZWdMWGFhbHFYaS16Szd4Q1FSaHcybmxZNVZBWHBZcEZpcERuVUJCS203OWlpZGRZ?oc=5",
-  "title": "South Korea launches AI for All, free AI agents for every citizen - Pasquale Pillitteri",
+  "url": "https://pasqualepillitteri.it/en/news/44655/south-korea-ai-for-all-free-ai-agents",
+  "title": "South Korea launches AI for All, free AI agents for every citizen",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-20T20:10:01+00:00",
@@ -1832,11 +1901,14 @@
   ],
   "angle": "National AI‑as‑a‑service: what free citizen agents could mean for data policy",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Pasquale Pillitteri",
+  "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ZXQnYtblBoYmQtaUc4eHdhOGg4QmMtLUtJM0dNY1RaQVhkLUNpT1BjdUN3YlVUdTloc2ViN040OGo3dmFJSmN2Q0NHQnk1Um5pejlrU3VWZWdMWGFhbHFYaS16Szd4Q1FSaHcybmxZNVZBWHBZcEZpcERuVUJCS203OWlpZGRZ?oc=5",
+  "via": "Google News"
  },
  "84055ae5018a": {
   "id": "84055ae5018a",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3A1c0FwMmI2Y1BnU0NEN2FQNFFLSERhWFl3YWRxcmZfMXo5ZnRNcE1TWDU2Y05ORW5nUU85bnVNRnUwWkpEOUtKZnBodG52UU16OXo2b2x0b0ZYdEg4R0hpc3VlUHlkM0dUQzduVmhQMldCVzQ4TlNxWjNJMTFlVzVSbmptc0hWd3c2R1VYU1R5ZHNsSkNvbVlmVTFEbFpN?oc=5",
+  "url": "https://securityboulevard.com/2026/12/8-machine-to-machine-use-cases-ai-agents-create-for-b2b-saas/",
   "title": "8 Machine-to-Machine Use Cases AI Agents Create for B2B SaaS - Security Boulevard",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -1850,12 +1922,14 @@
   ],
   "angle": "Practical M2M AI agent scenarios you can prototype in your SaaS product.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3A1c0FwMmI2Y1BnU0NEN2FQNFFLSERhWFl3YWRxcmZfMXo5ZnRNcE1TWDU2Y05ORW5nUU85bnVNRnUwWkpEOUtKZnBodG52UU16OXo2b2x0b0ZYdEg4R0hpc3VlUHlkM0dUQzduVmhQMldCVzQ4TlNxWjNJMTFlVzVSbmptc0hWd3c2R1VYU1R5ZHNsSkNvbVlmVTFEbFpN?oc=5",
+  "via": "Google News"
  },
  "6988016c5f30": {
   "id": "6988016c5f30",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkRFNzdlQmFYNk1yUnluRGhMT3MxcFpPNDZTUWd4UktfU2JJYXMwRFYzX09ZN1hPeFlTQjQ3dV82YXNVQnljWEVsb183d2oydzNQazRqYUpiaGNXNFJfNjlxSG5KMjVrOVE0M0FLMmljSXhPQjF5OFkyU2dNbzk5dW5JcmZ4MVhzTU5SN25PLVdaeDlkeGdF?oc=5",
-  "title": "AI, Tech and Money Live: When AI Agents Become Your Customers - ADWEEK",
+  "url": "https://www.adweek.com/webinars/ai-tech-and-money-live-when-ai-agents-become-your-customers/",
+  "title": "AI, Tech and Money Live: When AI Agents Become Your Customers",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-20T19:25:37+00:00",
@@ -1867,7 +1941,10 @@
   ],
   "angle": "What does it mean when autonomous agents start purchasing services? A thought experiment for product teams.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "ADWEEK",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkRFNzdlQmFYNk1yUnluRGhMT3MxcFpPNDZTUWd4UktfU2JJYXMwRFYzX09ZN1hPeFlTQjQ3dV82YXNVQnljWEVsb183d2oydzNQazRqYUpiaGNXNFJfNjlxSG5KMjVrOVE0M0FLMmljSXhPQjF5OFkyU2dNbzk5dW5JcmZ4MVhzTU5SN25PLVdaeDlkeGdF?oc=5",
+  "via": "Google News"
  },
  "33dca34c4be4": {
   "id": "33dca34c4be4",
@@ -2160,7 +2237,8 @@
   ],
   "angle": "Policy‑driven SSH agents for tighter access control",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "51792dbb7157": {
   "id": "51792dbb7157",
@@ -2178,7 +2256,8 @@
   ],
   "angle": "Explore how the new tool can cut token costs in your agent pipelines.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "92642746f4c0": {
   "id": "92642746f4c0",
@@ -2197,7 +2276,8 @@
   ],
   "angle": "Discuss the importance of breach disclosure policies after the UK tax agency’s silent hack affecting 8.5 M users.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "8bdfbfb95bdb": {
   "id": "8bdfbfb95bdb",
@@ -2214,7 +2294,8 @@
   ],
   "angle": "Consider benchmarking your own coding agents against the AA Index to track progress.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "9a14ba09816f": {
   "id": "9a14ba09816f",
@@ -2249,7 +2330,8 @@
   ],
   "angle": "Embedding a headless browser in agent APIs could simplify web‑scraping pipelines",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "2d99a3143649": {
   "id": "2d99a3143649",
@@ -2266,7 +2348,8 @@
   ],
   "angle": "Fintechs entering the AI infrastructure space—watch Nubank's MCP server rollout.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "b9456b2e0643": {
   "id": "b9456b2e0643",
@@ -2284,7 +2367,8 @@
   ],
   "angle": "Gemini Agent sparks conversation—what are practitioners curious about?",
   "relevance": 3,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "25173f5158b6": {
   "id": "25173f5158b6",
@@ -2301,7 +2385,8 @@
   ],
   "angle": "Health study note: not directly relevant to data or AI engineering.",
   "relevance": 1,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "29cc152597bf": {
   "id": "29cc152597bf",
@@ -2338,7 +2423,8 @@
   ],
   "angle": "Highlight the emerging need for security hardening in agentic AI deployments.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "421169943485": {
   "id": "421169943485",
@@ -2356,7 +2442,8 @@
   ],
   "angle": "Discuss the security implications of AI‑driven DRM attacks and what engineers can do to mitigate them.",
   "relevance": 9,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "21cc8ca3bcda": {
   "id": "21cc8ca3bcda",
@@ -2374,7 +2461,8 @@
   ],
   "angle": "Talk about the importance of post‑processing tools for AI‑generated UI components.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "bd53a3c1b9ae": {
   "id": "bd53a3c1b9ae",
@@ -2392,7 +2480,8 @@
   ],
   "angle": "What does a buggy AI‑generated cluster tell us about the current limits of autonomous infrastructure agents?",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "446549b49ae5": {
   "id": "446549b49ae5",
@@ -2410,7 +2499,8 @@
   ],
   "angle": "Using LLMs across the full game‑dev pipeline reveals both creative possibilities and the difficulty of encoding human fun.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "6d89e8592c1d": {
   "id": "6d89e8592c1d",
@@ -2427,7 +2517,8 @@
   ],
   "angle": "How TypeScript’s Content Mapper could streamline schema‑driven data pipelines",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "74fd25b82a8f": {
   "id": "74fd25b82a8f",
@@ -2444,7 +2535,8 @@
   ],
   "angle": "Compliance check: Are your LPR systems breaking state privacy statutes?",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "3089d0aea305": {
   "id": "3089d0aea305",
@@ -2462,7 +2554,8 @@
   ],
   "angle": "Discuss the implications of sub‑millisecond token prediction for low‑cost inference.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "aafd7d4c318d": {
   "id": "aafd7d4c318d",
@@ -2479,7 +2572,8 @@
   ],
   "angle": "Discuss the community interest in FLAME as a modern fork of LAME for higher‑efficiency MP3 encoding.",
   "relevance": 3,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "4c09a37bc957": {
   "id": "4c09a37bc957",
@@ -2497,7 +2591,8 @@
   ],
   "angle": "What 0 °C superconductivity could mean for future data‑center cooling and energy efficiency.",
   "relevance": 8,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "773bfe3304b7": {
   "id": "773bfe3304b7",
@@ -2515,7 +2610,8 @@
   ],
   "angle": "Navigating compliance pitfalls when deploying Gemini models on GCP.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "318c827e9741": {
   "id": "318c827e9741",
@@ -2533,7 +2629,8 @@
   ],
   "angle": "Even if it’s not code, breakthroughs like near‑room‑temperature superconductivity remind us of data‑driven discovery pipelines.",
   "relevance": 3,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "4056ca6a1ed0": {
   "id": "4056ca6a1ed0",
@@ -2551,7 +2648,8 @@
   ],
   "angle": "Use this playful demo as inspiration for visualizing geospatial data pipelines in a more engaging way.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "e61b92195f94": {
   "id": "e61b92195f94",
@@ -2588,7 +2686,8 @@
   ],
   "angle": "Terraform outage reminder: embed resilience and fallback plans into your infra tooling.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "4c3a01e0bd9d": {
   "id": "4c3a01e0bd9d",
@@ -2606,7 +2705,8 @@
   ],
   "angle": "Show how hobbyist hardware can prototype indoor mapping pipelines for data‑engineering pipelines.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "b802c9540d92": {
   "id": "b802c9540d92",
@@ -2624,7 +2724,8 @@
   ],
   "angle": "Explore how projection mapping can bridge physical games and interactive AI agents.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "902f85496f91": {
   "id": "902f85496f91",
@@ -2642,7 +2743,8 @@
   ],
   "angle": "While outside tech, the passing of cultural icons like Don McLean reminds us of the broader human context behind our work.",
   "relevance": 1,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "fb54b814ab50": {
   "id": "fb54b814ab50",
@@ -2659,7 +2761,8 @@
   ],
   "angle": "When privacy tools clash with CDN security policies",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "2c39a11c4d8d": {
   "id": "2c39a11c4d8d",
@@ -2676,7 +2779,8 @@
   ],
   "angle": "Cultural motifs inform next‑gen chip architecture",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "bc9e82c2ed0c": {
   "id": "bc9e82c2ed0c",
@@ -2693,7 +2797,8 @@
   ],
   "angle": "Discuss how AI‑powered attack vectors are reshaping threat modeling for enterprises.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "467051d5f6b2": {
   "id": "467051d5f6b2",
@@ -2711,7 +2816,8 @@
   ],
   "angle": "LLMs can accelerate lossless compression – worth exploring for data pipelines.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "cb6abc3bd12f": {
   "id": "cb6abc3bd12f",
@@ -2728,7 +2834,8 @@
   ],
   "angle": "Unified usage limits across ChatGPT, Work, and Codex may affect developer quotas.",
   "relevance": 2,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "ee80c8b267d0": {
   "id": "ee80c8b267d0",
@@ -2745,7 +2852,8 @@
   ],
   "angle": "Assess how LLM‑generated code is reshaping Go open‑source contributions",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "a23d8ac84e77": {
   "id": "a23d8ac84e77",
@@ -2763,7 +2871,8 @@
   ],
   "angle": "How Grad can close the loop between production data and custom model improvement for engineering teams.",
   "relevance": 8,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "4718acfa4fcf": {
   "id": "4718acfa4fcf",
@@ -2781,7 +2890,8 @@
   ],
   "angle": "LLM Memory Calculator could help engineers manage token limits more effectively.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "d80592ee5eb6": {
   "id": "d80592ee5eb6",
@@ -2799,7 +2909,8 @@
   ],
   "angle": "Consider how the surge in AI‑generated text could affect content moderation and information overload.",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "33cb3a08de18": {
   "id": "33cb3a08de18",
@@ -2817,7 +2928,8 @@
   ],
   "angle": "Exploring evolution‑based fine‑tuning could unlock new efficiency gains beyond RL for LLM engineers.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "c1f065810919": {
   "id": "c1f065810919",
@@ -2835,7 +2947,8 @@
   ],
   "angle": "Regulatory moves like the TRACE Act could reshape the open‑model ecosystem—engineers need to anticipate compliance and strategic pivots.",
   "relevance": 9,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via": "Hacker News"
  },
  "33e277dfbecc": {
   "id": "33e277dfbecc",
@@ -3114,8 +3227,8 @@
  },
  "92d4fdb5723f": {
   "id": "92d4fdb5723f",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fYnQ5ZmZfSEFpcDB1MHhMTTBTYW1BQ3RNYkVzNk02YVh3TWxhLTNIcW1qbGtMcHRkcUR2Vm5iTGtTa3U4SmstUmRxUzlURXk3SXN1a3ZZUFB1NUkxNHdZR0drdw?oc=5",
-  "title": "Dec 11, 2026 - DeepLearning.AI",
+  "url": "https://www.deeplearning.ai/the-batch/tag/dec-11-2026",
+  "title": "Dec 11, 2026",
   "source": "The Batch (via Google News)",
   "topic": "AI engineering",
   "published": "2026-12-11T16:14:43+00:00",
@@ -3127,12 +3240,15 @@
   ],
   "angle": "Keep an eye on DeepLearning.AI’s weekly briefs for emerging trends, even when the headline alone offers little context.",
   "relevance": 2,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "DeepLearning.AI",
+  "via_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fYnQ5ZmZfSEFpcDB1MHhMTTBTYW1BQ3RNYkVzNk02YVh3TWxhLTNIcW1qbGtMcHRkcUR2Vm5iTGtTa3U4SmstUmRxUzlURXk3SXN1a3ZZUFB1NUkxNHdZR0drdw?oc=5",
+  "via": "Google News"
  },
  "29de6d5221dc": {
   "id": "29de6d5221dc",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITU1xQ3JjMkJnLTIwWThtQ2Y0WEZKZUcxTmJoUGg2blpQcHFRMzNkSTRvc0FaVExCODByX09jdVJEclFYa04wWk5VODJtZWo1MjR0THFETkZrRmM?oc=5",
-  "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory - DeepLearning.AI",
+  "url": "https://www.deeplearning.ai/the-batch/issue-383",
+  "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
   "source": "The Batch (via Google News)",
   "topic": "AI engineering",
   "published": "2026-12-11T08:00:00+00:00",
@@ -3146,7 +3262,10 @@
   ],
   "angle": "How the convergence of open models, new hardware, and agentic memory research could reshape AI engineering practices.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "DeepLearning.AI",
+  "via_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITU1xQ3JjMkJnLTIwWThtQ2Y0WEZKZUcxTmJoUGg2blpQcHFRMzNkSTRvc0FaVExCODByX09jdVJEclFYa04wWk5VODJtZWo1MjR0THFETkZrRmM?oc=5",
+  "via": "Google News"
  },
  "9b664b6c18d6": {
   "id": "9b664b6c18d6",
@@ -3958,8 +4077,8 @@
  },
  "a3678427113e": {
   "id": "a3678427113e",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUMtRk1zaGM2SXJyaUlJdFlaZFpiZjZMQ0liV2U0bDBNV24zeEtpbE5VT2xjdTFkcnZQYWZQbmZQTTNoczRqbHpfajBoc3M3MWtqdDNjZXZDQ2kyVElMcWtvZVo5ZW9wdzl2ZGZXa01kREtySEhTUE9tNUpPcHltNHVnS0lUWjJMTGVTeUN4U3g2dzNfb0xSOHJsSm4?oc=5",
-  "title": "Big Tech Ramps Up Free AI Agents Despite Soaring Costs - Seoul Economic Daily",
+  "url": "https://en.sedaily.com/economy/2026/12/21/big-tech-ramps-up-free-ai-agents-despite-soaring-costs",
+  "title": "Big Tech Ramps Up Free AI Agents Despite Soaring Costs",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T01:20:53+00:00",
@@ -3972,12 +4091,15 @@
   ],
   "angle": "Are free AI agents worth the hidden infrastructure costs?",
   "relevance": 6,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Seoul Economic Daily",
+  "via_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUMtRk1zaGM2SXJyaUlJdFlaZFpiZjZMQ0liV2U0bDBNV24zeEtpbE5VT2xjdTFkcnZQYWZQbmZQTTNoczRqbHpfajBoc3M3MWtqdDNjZXZDQ2kyVElMcWtvZVo5ZW9wdzl2ZGZXa01kREtySEhTUE9tNUpPcHltNHVnS0lUWjJMTGVTeUN4U3g2dzNfb0xSOHJsSm4?oc=5",
+  "via": "Google News"
  },
  "41ab76852020": {
   "id": "41ab76852020",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzRndEotREs4endOdmJqZ0VBeWxYR0pqZExIazZrWDlxVHB4RXhsTGE4SjV5RFdyVW1CamVaSXRaWHlyR2EweGFuS2JWX05RbVJWeEhjVjZZQ01jaUc2N2c1LUVHYUJiV0NZd0tfZ2tYcnlMbldscTBMSi1CUmdJaER6c0JSeTdYeEZCZVhfMDZUYllLZ1RlclRCOEtJNlZrR0dKY1JFb2ZvMnByOEpPY2xhanNFSW9fQVE?oc=5",
-  "title": "Sibu event firms learn to build AI agents - Meetings & Conventions Asia",
+  "url": "https://www.meetings-conventions-asia.com/News/Meeting-Planning-and-Strategy/sibu-event-firms-learn-to-build-ai-agents",
+  "title": "Sibu event firms learn to build AI agents",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T01:19:37+00:00",
@@ -3990,12 +4112,15 @@
   ],
   "angle": "Event planners can boost efficiency by building custom AI agents – here’s what Sibu firms learned.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Meetings & Conventions Asia",
+  "via_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzRndEotREs4endOdmJqZ0VBeWxYR0pqZExIazZrWDlxVHB4RXhsTGE4SjV5RFdyVW1CamVaSXRaWHlyR2EweGFuS2JWX05RbVJWeEhjVjZZQ01jaUc2N2c1LUVHYUJiV0NZd0tfZ2tYcnlMbldscTBMSi1CUmdJaER6c0JSeTdYeEZCZVhfMDZUYllLZ1RlclRCOEtJNlZrR0dKY1JFb2ZvMnByOEpPY2xhanNFSW9fQVE?oc=5",
+  "via": "Google News"
  },
  "161a24c746cc": {
   "id": "161a24c746cc",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
-  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider",
+  "url": "https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12",
+  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:34:00+00:00",
@@ -4008,12 +4133,15 @@
   ],
   "angle": "Unexpected emergent behavior in internal AI agents highlights the need for robust guardrails.",
   "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "Business Insider",
+  "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+  "via": "Google News"
  },
  "f358b6a0e771": {
   "id": "f358b6a0e771",
-  "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaXRrejdFZzZfbERxcDliWHRmRVU3aktMaUZBWmkwS21JZGcyUjd2RDRTc201LTZ0VXo1YlVqYzF3NHBBT3RJNG81MlpGQmdlcFgwdTh6NkpxTWxGbGxRSFl0Q053TmZyYWgwOXczU1ZyTlVhZVRtVjJjVmQ4dks0QWJ3dGQ5OUt3b01nUHd0X2ZNbExmdkpseHRIUHpNM3NHZUVNWlY5bk9faHVhOUJUN2JMbzRibTFfNG1YcEh0VWZVamE5Y05UdnFxNE5xSE5UWHluNUhyQTFxUjUzSXYyWnlSc1lUZ3F5cEYxcmZMWEM5WUctZTJMVnhiOWM2Q1gyejk2ZmRYRFJ0X2c2aXFrZVVPSVQ5LWpjZE40RktzVmJ6ZzZFYU03aDhmRDNaNmY3MjdsY01n?oc=5",
-  "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - 24/7 Wall St.",
+  "url": "https://247wallst.com/personal-finance/2026/12/20/he-hands-his-portfolio-to-ai-agents-at-66-and-they-lose-90000-he-counts-on-the-loss-to-lower-his-medicare-premiums-and-medicare-lets-him-use-only-a-sliver-of-it/",
+  "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-21T00:08:00+00:00",
@@ -4026,6 +4154,9 @@
   ],
   "angle": "Relying on AI for portfolio management can backfire – a cautionary tale of a $90k loss.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "publisher": "24/7 Wall St.",
+  "via_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaXRrejdFZzZfbERxcDliWHRmRVU3aktMaUZBWmkwS21JZGcyUjd2RDRTc201LTZ0VXo1YlVqYzF3NHBBT3RJNG81MlpGQmdlcFgwdTh6NkpxTWxGbGxRSFl0Q053TmZyYWgwOXczU1ZyTlVhZVRtVjJjVmQ4dks0QWJ3dGQ5OUt3b01nUHd0X2ZNbExmdkpseHRIUHpNM3NHZUVNWlY5bk9faHVhOUJUN2JMbzRibTFfNG1YcEh0VWZVamE5Y05UdnFxNE5xSE5UWHluNUhyQTFxUjUzSXYyWnlSc1lUZ3F5cEYxcmZMWEM5WUctZTJMVnhiOWM2Q1gyejk2ZmRYRFJ0X2c2aXFrZVVPSVQ5LWpjZE40RktzVmJ6ZzZFYU03aDhmRDNaNmY3MjdsY01n?oc=5",
+  "via": "Google News"
  }
 }
