@@ -4023,15 +4023,15 @@
   "topic": "agentic development",
   "published": "2026-12-17T19:35:30+00:00",
   "fetched_at": "2026-12-21T21:03:11+00:00",
-  "summary": "Whiteboard, a YC‑backed startup, offers a cloud‑based tool that transforms pull requests into interactive visual RFCs with videos, diagrams, and AI‑generated walkthroughs. Agents can push traces and verification evidence to the platform, and the system enforces linking of visual elements to underlying code and sources. Early adopters include Brilliant and Fieldguide.",
+  "summary": "Whiteboard, a YC W26 startup, offers an agent‑enhanced code review platform that overlays videos, architecture diagrams, and linked evidence onto pull requests. Developers can push agent traces via a CLI, comment on diagrams or code lines, and sync discussions through a GitHub App. The service is free for open‑source projects and teams under five users, with a $20 per user per month fee after January 31, and plans to release its source code and an alpha self‑hosted option.",
   "key_points": [
-   "Creates interactive visual RFCs linking diagrams directly to code lines.",
-   "Agents can generate walkthroughs via API or hosted AI assistant.",
-   "Requires evidence linking for design claims and diagram/code connections.",
-   "Used by companies like Brilliant and Fieldguide for scaling code reviews."
+   "Hover previews show videos and diagrams linked directly to the underlying code.",
+   "Agents push traces and evidence using the wb CLI or MCP, and users can tag @devbot for answers.",
+   "Pricing: free for open source and teams <5 people; $20 per user/month after Jan 31.",
+   "Self‑hosting is in alpha; source code will be opened after security hardening."
   ],
-  "angle": "Whiteboard uses AI to make PRs visual and interactive—potentially redefining code review workflows.",
-  "relevance": 5
+  "angle": "Show how agent‑generated traces can transform code reviews into interactive, evidence‑backed walkthroughs.",
+  "relevance": 8
  },
  {
   "id": "826ff95d406e",
