@@ -19,9 +19,9 @@ Cost: $0 hosting. Models are free (`:free` on OpenRouter), with a paid fallback 
 | `docs/data/briefing.json` | The latest daily briefing |
 | `docs/data/feed.xml` | RSS of the summarized stories |
 | `docs/data/status.json` | Per-feed health from the last run |
+| `state/items.json` | Internal store (keeps raw text until a story is summarized) |
 
 Stories from aggregators carry two links: `url` is the original article (Google News links are decoded to the publisher's URL), and `via_url` is the aggregator page (the Google News link, or the Hacker News discussion).
-| `state/items.json` | Internal store (keeps raw text until a story is summarized) |
 
 Stars and hidden stories are saved in your browser only.
 
