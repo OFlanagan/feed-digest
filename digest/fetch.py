@@ -56,6 +56,7 @@ def _hn(http: httpx.Client, feed: dict, max_age_days: int) -> list:
             "summary": f"{h.get('story_text') or ''} [{h.get('points')} points, "
                        f"{h.get('num_comments')} comments on HN: {hn_url}]",
             "published_parsed": time.gmtime(h["created_at_i"]),
+            "via_url": hn_url if h.get("url") else None,
         })
     return out
 
@@ -95,12 +96,20 @@ def fetch_all(cfg: dict) -> tuple[list[dict], dict]:
                 if not url or not title or (pub and pub < cutoff):
                     continue
                 content = e["content"][0].get("value", "") if e.get("content") else ""
-                items.append({
+                item = {
                     "id": item_id(url), "url": url, "title": title,
                     "source": feed["name"], "topic": feed.get("topic"),
                     "published": pub.isoformat(timespec="seconds") if pub else None,
                     "content": clean(content or e.get("summary", ""))[:6000],
-                })
+                }
+                if e.get("via_url"):                      # Hacker News: article + discussion thread
+                    item.update(via_url=e["via_url"], via="Hacker News")
+                publisher = (e.get("source") or {}).get("title")
+                if publisher and "news.google.com" in url:  # Google News: "Title - Publisher"
+                    item["publisher"] = publisher
+                    if title.endswith(f" - {publisher}"):
+                        item["title"] = title[: -len(publisher) - 3]
+                items.append(item)
                 kept += 1
             status[feed["name"]] = {"ok": True, "found": len(entries), "recent": kept, "at": now,
                                     **({"via": via} if via else {})}

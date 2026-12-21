@@ -28,6 +28,8 @@ button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .sub{color:var(--muted);font-size:12.5px;margin-bottom:6px}
 .sum{margin:4px 0}
 ul.kp{margin:6px 0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.links{display:flex;gap:14px;font-size:12.5px;margin:-2px 0 6px}
+.links a{color:var(--accent);text-decoration:none}.links a:hover{text-decoration:underline}
 .angle{font-size:13.5px;border-left:3px solid var(--accent2);padding-left:8px;margin-top:6px}
 .score{font-weight:600;font-size:13px;border-radius:999px;padding:2px 9px;height:fit-content;white-space:nowrap}
 .s-hi{background:color-mix(in srgb,var(--accent2) 22%,transparent);color:var(--accent2)}
@@ -122,7 +124,8 @@ function render(){
       <input type="checkbox" data-sel="${it.id}" ${selected.has(it.id)?'checked':''} aria-label="Select story">
       <div>
         <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
-        <div class="sub">${esc(it.source)} · ${esc(it.topic||'')} · ${ago(when(it))}</div>
+        <div class="sub">${it.publisher?`<strong>${esc(it.publisher)}</strong> · `:''}${esc(it.source)} · ${esc(it.topic||'')} · ${ago(when(it))}</div>
+        ${links(it)}
         <div class="sum">${esc(it.summary)}</div>
         ${(it.key_points||[]).length?`<ul class="kp">${it.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>`:''}
         ${it.angle?`<div class="angle">${esc(it.angle)}</div>`:''}
@@ -137,6 +140,13 @@ function render(){
   $('#selcount').textContent = `${selected.size} selected`;
 }
 
+function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch{return ''}}
+function links(it){
+  if(!it.via_url) return '';
+  const gn = /news\.google\.com/.test(it.url);   // not resolved yet: only the aggregator link exists
+  return `<div class="links">${gn ? '' : `<a href="${esc(it.url)}" target="_blank" rel="noopener">↗ ${esc(host(it.url))}</a>`}
+    <a href="${esc(it.via_url)}" target="_blank" rel="noopener">↗ ${esc(it.via)}${it.via==='Hacker News'?' discussion':''}</a></div>`;
+}
 function renderBrief(b){
   if(!b || !b.headline) return;
   const byUrl = {};
@@ -158,7 +168,7 @@ function renderStatus(s){
 function copyForClaude(){
   const pick = items.filter(it=>selected.has(it.id));
   const md = `Here are ${pick.length} news stories I want to use for a LinkedIn post:\n\n` + pick.map((it,i)=>
-    `${i+1}. **${it.title}** (${it.source}, ${when(it).toISOString().slice(0,10)})\n   ${it.url}\n   Summary: ${it.summary}\n` +
+    `${i+1}. **${it.title}** (${it.publisher||it.source}, ${when(it).toISOString().slice(0,10)})\n   ${it.url}\n` + (it.via_url?`   Via ${it.via}: ${it.via_url}\n`:'') + `   Summary: ${it.summary}\n` +
     (it.key_points||[]).map(k=>`   - ${k}`).join('\n') + (it.angle?`\n   Suggested angle: ${it.angle}`:'')).join('\n\n');
   navigator.clipboard.writeText(md).then(()=>toast('Copied: paste it into Claude'), ()=>toast('Copy failed'));
 }

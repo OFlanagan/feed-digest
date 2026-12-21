@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
-from . import fetch, llm, prompts
+from . import fetch, llm, prompts, resolve
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "items.json"      # full store, incl. raw text of not-yet-summarized items
@@ -91,8 +91,8 @@ def briefing(store: dict, cfg: dict, old: dict) -> dict | None:
 
 
 def public(it: dict) -> dict:
-    keys = ("id", "url", "title", "source", "topic", "published", "fetched_at",
-            "summary", "key_points", "angle", "relevance")
+    keys = ("id", "url", "title", "source", "publisher", "via", "via_url", "topic", "published",
+            "fetched_at", "summary", "key_points", "angle", "relevance")
     return {k: it.get(k) for k in keys}
 
 
@@ -100,6 +100,8 @@ def rss(items: list[dict]) -> str:
     entries = []
     for it in items:
         desc = f"{it['summary']}\n\nAngle: {it.get('angle', '')}\nRelevance: {it.get('relevance')}/10"
+        if it.get("via_url"):
+            desc += f"\nVia {it.get('via')}: {it['via_url']}"
         pub = it.get("published") or it.get("fetched_at")
         pubdate = datetime.fromisoformat(pub).strftime("%a, %d %b %Y %H:%M:%S +0000") if pub else ""
         entries.append(
@@ -124,7 +126,16 @@ def main() -> int:
         if it["id"] not in store:
             store[it["id"]] = {**it, "fetched_at": now_iso, "summary": None}
             new += 1
+        else:  # backfill fields added after a story was first stored
+            known = store[it["id"]]
+            for k in ("via", "via_url", "publisher"):
+                if it.get(k) and not known.get(k) and not (k.startswith("via") and known.get("via")):
+                    known[k] = it[k]
+            if it.get("publisher") and known["title"].endswith(f" - {it['publisher']}"):
+                known["title"] = it["title"]
     log.info("fetched %d candidates, %d new", len(items), new)
+    # publisher URLs for Google News items (new ones, plus a backlog of older ones per run)
+    resolve.resolve_google_news(sorted(store.values(), key=_sort_key, reverse=True))
 
     done = failed = 0
     old_brief = _load(OUT / "briefing.json", {})
