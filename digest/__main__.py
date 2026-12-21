@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
-from . import fetch, llm, prompts, resolve
+from . import article, fetch, llm, prompts, resolve
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "items.json"      # full store, incl. raw text of not-yet-summarized items
@@ -40,7 +40,7 @@ def _sort_key(it: dict) -> str:
 
 def summarize(store: dict) -> tuple[int, int, str | None]:
     pending = [it for it in store.values()
-               if it.get("summary") is None and it.get("attempts", 0) < MAX_ATTEMPTS]
+               if (it.get("summary") is None or it.get("resummarize")) and it.get("attempts", 0) < MAX_ATTEMPTS]
     pending.sort(key=_sort_key, reverse=True)
     pending = pending[:MAX_PER_RUN]
     done, failed, model_used = 0, 0, None
@@ -65,6 +65,7 @@ def summarize(store: dict) -> tuple[int, int, str | None]:
                       relevance=max(0, min(10, r.relevance)), model=model_used)
             it.pop("content", None)       # raw text no longer needed once summarized
             it.pop("attempts", None)
+            it.pop("resummarize", None)
             done += 1
     return done, failed, model_used
 
@@ -136,6 +137,15 @@ def main() -> int:
     log.info("fetched %d candidates, %d new", len(items), new)
     # publisher URLs for Google News items (new ones, plus a backlog of older ones per run)
     resolve.resolve_google_news(sorted(store.values(), key=_sort_key, reverse=True))
+    # article text for stories whose feed gave too little to summarize (new ones first, then a
+    # backlog of already-summarized aggregator stories, which are re-summarized from the article)
+    by_date = sorted(store.values(), key=_sort_key, reverse=True)
+    fresh = [it for it in by_date if it.get("summary") is None]
+    backlog = [it for it in by_date if it.get("summary") and it.get("via") and "article_text" not in it]
+    article.fetch_texts(fresh + backlog)
+    for it in backlog:
+        if it.get("article_text"):
+            it["resummarize"] = True
 
     done = failed = 0
     old_brief = _load(OUT / "briefing.json", {})
@@ -171,7 +181,7 @@ def main() -> int:
     _write(OUT / "status.json", {
         "last_run": now_iso, "feeds_ok": ok, "feeds_total": len(status), "new": new,
         "summarized": done, "failed": failed,
-        "pending": sum(1 for it in store.values() if it.get("summary") is None),
+        "pending": sum(1 for it in store.values() if it.get("summary") is None or it.get("resummarize")),
         "feeds": status})
     log.info("feeds ok %d/%d; wrote %d items", ok, len(status), len(summarized))
 

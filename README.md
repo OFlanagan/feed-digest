@@ -3,7 +3,7 @@
 A no-server news digest. Every 4 hours a GitHub Actions job:
 
 1. fetches the feeds in [`feeds.json`](feeds.json) (RSS/Atom plus Hacker News searches),
-2. summarizes new stories with an open model through OpenRouter (summary, key points, a 0–10 relevance score, a post angle),
+2. fetches the article text when a feed gives too little (Google News, Hacker News, title-only blogs), then summarizes new stories with an open model through OpenRouter (summary, key points, a 0–10 relevance score, a post angle),
 3. writes a daily briefing once a day (themes plus post ideas),
 4. commits the results to `docs/data/`, which GitHub Pages serves as a static site.
 
