@@ -151,7 +151,7 @@ function renderStatus(s){
   const d = new Date(s.last_run);
   $('#meta').textContent = `Updated ${ago(d)} · ${s.feeds_ok}/${s.feeds_total} feeds OK · ${items.length} stories` + (s.pending?` · ${s.pending} waiting for summary`:'');
   $('#feeds').innerHTML = Object.entries(s.feeds).sort().map(([n,f])=>
-    f.ok ? `<div>✓ ${esc(n)} <span style="opacity:.7">(${f.recent} recent)</span></div>`
+    f.ok ? `<div>✓ ${esc(n)} <span style="opacity:.7">(${f.recent} recent${f.via?", via backup feed":""})</span></div>`
          : `<div class="bad">✕ ${esc(n)}: ${esc(f.error)}</div>`).join('');
 }
 

@@ -70,9 +70,17 @@ def fetch_all(cfg: dict) -> tuple[list[dict], dict]:
         for feed in cfg["feeds"]:
             if feed.get("enabled") is False:
                 continue
+            via = None
             try:
                 fn = _hn if feed.get("type") == "hn" else _rss
-                entries = fn(http, feed, max_age)
+                try:
+                    entries = fn(http, feed, max_age)
+                except Exception:
+                    if not feed.get("fallback_url"):
+                        raise
+                    # e.g. Substack blocks cloud IPs; a Google News site search still lists the posts
+                    entries = _rss(http, {**feed, "url": feed["fallback_url"]}, max_age)
+                    via = "fallback"
             except Exception as e:  # one bad feed must not stop the rest
                 err = (f"HTTP {e.response.status_code} {e.response.reason_phrase}"
                        if isinstance(e, httpx.HTTPStatusError) else str(e).splitlines()[0][:120])
@@ -94,5 +102,6 @@ def fetch_all(cfg: dict) -> tuple[list[dict], dict]:
                     "content": clean(content or e.get("summary", ""))[:6000],
                 })
                 kept += 1
-            status[feed["name"]] = {"ok": True, "found": len(entries), "recent": kept, "at": now}
+            status[feed["name"]] = {"ok": True, "found": len(entries), "recent": kept, "at": now,
+                                    **({"via": via} if via else {})}
     return items, status

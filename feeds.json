@@ -17,7 +17,8 @@
     {
       "name": "Seattle Data Guy",
       "url": "https://seattledataguy.substack.com/feed",
-      "topic": "data engineering"
+      "topic": "data engineering",
+      "fallback_url": "https://news.google.com/rss/search?q=site:seattledataguy.substack.com&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Databricks Blog",
@@ -149,7 +150,7 @@
     },
     {
       "name": "Import AI (Jack Clark)",
-      "url": "https://importai.substack.com/feed",
+      "url": "https://jack-clark.net/feed/",
       "topic": "AI engineering"
     },
     {

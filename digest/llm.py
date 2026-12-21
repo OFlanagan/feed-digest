@@ -37,10 +37,15 @@ def _extract_json(text: str) -> str:
     return text[start:end + 1]
 
 
-def _post(http: httpx.Client, body: dict) -> httpx.Response:
-    for attempt in range(3):
+# Models that were rate-limited earlier in this run are skipped for the rest of it,
+# so a busy free model costs one quick request per run instead of a retry loop per batch.
+_benched: set[str] = set()
+
+
+def _post(http: httpx.Client, body: dict, retries: int) -> httpx.Response:
+    for attempt in range(retries + 1):
         r = http.post(f"{BASE_URL}/chat/completions", json=body)
-        if r.status_code in (429, 502, 503) and attempt < 2:
+        if r.status_code in (429, 502, 503) and attempt < retries:
             time.sleep(5 * (attempt + 1))
             continue
         return r
@@ -57,7 +62,9 @@ def ask(system: str, user: str, schema: Type[T], max_tokens: int = 8000) -> tupl
               f"{schema_json}")
     errors = []
     with httpx.Client(timeout=180, headers=headers) as http:
-        for model in MODELS:
+        active = [m for m in MODELS if m not in _benched] or MODELS[-1:]
+        for i, model in enumerate(active):
+            is_last = i == len(active) - 1
             messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
             fmt = {"type": "json_schema",
                    "json_schema": {"name": schema.__name__, "strict": False,
@@ -68,7 +75,8 @@ def ask(system: str, user: str, schema: Type[T], max_tokens: int = 8000) -> tupl
                 if fmt:
                     body["response_format"] = fmt
                 try:
-                    r = _post(http, body)
+                    # only back off and retry on the last model; otherwise move on at once
+                    r = _post(http, body, retries=2 if is_last else 0)
                 except httpx.HTTPError as e:
                     errors.append(f"{model}: {e}")
                     break
@@ -76,6 +84,11 @@ def ask(system: str, user: str, schema: Type[T], max_tokens: int = 8000) -> tupl
                     # some endpoints reject json_schema; fall back to the prompt-only contract
                     fmt = None
                     continue
+                if r.status_code == 429 and not is_last:
+                    log.info("%s is rate-limited; skipping it for the rest of this run", model)
+                    _benched.add(model)
+                    errors.append(f"{model}: rate-limited")
+                    break
                 if r.status_code >= 400:
                     errors.append(f"{model}: HTTP {r.status_code} {r.text[:200]}")
                     break
