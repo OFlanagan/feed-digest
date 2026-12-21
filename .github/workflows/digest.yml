@@ -1,0 +1,41 @@
+name: digest
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"   # every 4 hours (GitHub may start it a few minutes late)
+  workflow_dispatch: {}       # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write             # to commit the updated data files
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fetch, summarize, publish
+        env:
+          LLM_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://openrouter.ai/api/v1' }}
+          LLM_MODELS: ${{ vars.LLM_MODELS || 'google/gemma-4-31b-it:free,openai/gpt-oss-120b' }}
+        run: uv run python -m digest
+
+      - name: Commit data
+        if: always()          # save fetched items even if summarizing failed
+        run: |
+          git config user.name "feed-digest bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state docs/data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push

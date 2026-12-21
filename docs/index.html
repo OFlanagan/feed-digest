@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed digest</title>
+<link rel="alternate" type="application/rss+xml" title="Feed digest" href="data/feed.xml">
+<style>
+:root{--bg:#0d1117;--panel:#151b23;--line:#262f3a;--text:#e6edf3;--muted:#8b98a7;--accent:#5b8cff;--accent2:#2dd4bf;--star:#f5c451;--radius:10px}
+@media (prefers-color-scheme: light){:root{--bg:#f6f8fa;--panel:#fff;--line:#d8dee4;--text:#1f2328;--muted:#5d6874;--accent:#2f5fd0;--accent2:#0f8a7a;--star:#b7860b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+h1{font-size:18px;margin:0;font-weight:600}
+.meta{color:var(--muted);font-size:13px}
+main{max-width:1180px;margin:0 auto;padding:20px;display:grid;grid-template-columns:1fr 340px;gap:24px}
+@media (max-width:950px){main{grid-template-columns:1fr}aside{order:-1}}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+input,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+input[type=search]{flex:1;min-width:180px}
+button{cursor:pointer}button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:22px 1fr auto;gap:10px}
+.card input[type=checkbox]{align-self:start;margin-top:4px}
+.card.dim{opacity:.45}
+.card h3{margin:0 0 4px;font-size:15.5px;line-height:1.35}
+.card h3 a{color:var(--text);text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.sub{color:var(--muted);font-size:12.5px;margin-bottom:6px}
+.sum{margin:4px 0}
+ul.kp{margin:6px 0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.angle{font-size:13.5px;border-left:3px solid var(--accent2);padding-left:8px;margin-top:6px}
+.score{font-weight:600;font-size:13px;border-radius:999px;padding:2px 9px;height:fit-content;white-space:nowrap}
+.s-hi{background:color-mix(in srgb,var(--accent2) 22%,transparent);color:var(--accent2)}
+.s-mid{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
+.s-lo{background:color-mix(in srgb,var(--muted) 18%,transparent);color:var(--muted)}
+.acts{display:flex;gap:6px;margin-top:8px}
+.acts button{padding:2px 8px;font-size:12.5px}
+.on{color:var(--star);border-color:var(--star)}
+aside .box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px}
+aside h2{font-size:15px;margin:0 0 8px}
+aside h4{margin:10px 0 2px;font-size:14px}
+aside p{margin:2px 0 6px;font-size:13.5px}
+.idea{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.idea .hook{font-weight:600}
+.idea a{color:var(--muted);font-size:12.5px}
+.bar{position:sticky;bottom:12px;background:var(--panel);border:1px solid var(--accent);border-radius:var(--radius);padding:10px 14px;display:none;gap:10px;align-items:center;justify-content:space-between}
+.bar.show{display:flex}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+.feeds{font-size:12.5px;color:var(--muted);max-height:260px;overflow:auto}
+.feeds .bad{color:#e5534b}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13.5px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <h1>Feed digest</h1>
+  <span class="meta" id="meta">Loading…</span>
+  <span class="meta" style="margin-left:auto">
+    <a href="data/latest.json" style="color:var(--muted)">latest.json</a> ·
+    <a href="data/feed.xml" style="color:var(--muted)">RSS</a>
+  </span>
+</header>
+<main>
+  <section>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search titles, summaries, sources…">
+      <select id="topic"><option value="">All topics</option></select>
+      <select id="range">
+        <option value="1">Last 24 hours</option><option value="3" selected>Last 3 days</option>
+        <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+      </select>
+      <select id="minrel">
+        <option value="0">Any relevance</option><option value="5">5+</option>
+        <option value="7" selected>7+</option><option value="9">9+</option>
+      </select>
+      <select id="sort"><option value="rel">Most relevant</option><option value="new">Newest</option></select>
+      <select id="view"><option value="all">All</option><option value="starred">Starred</option><option value="hidden">Hidden</option></select>
+    </div>
+    <div id="count" class="meta" style="margin-bottom:8px"></div>
+    <div id="list"></div>
+    <div class="bar" id="bar">
+      <span id="selcount"></span>
+      <span style="display:flex;gap:8px">
+        <button id="clear">Clear</button>
+        <button class="primary" id="copy">Copy for Claude</button>
+      </span>
+    </div>
+  </section>
+  <aside>
+    <div class="box" id="brief"><h2>Today's briefing</h2><p class="meta">No briefing yet.</p></div>
+    <div class="box"><h2>Feeds</h2><div class="feeds" id="feeds"></div></div>
+  </aside>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const LS = {get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>localStorage.setItem(k,JSON.stringify(v))};
+let items = [], starred = new Set(LS.get('starred',[])), hidden = new Set(LS.get('hidden',[])), selected = new Set();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const when = it => new Date(it.published || it.fetched_at);
+function ago(d){const h=(Date.now()-d)/36e5;if(h<1)return Math.max(1,Math.round(h*60))+'m ago';if(h<48)return Math.round(h)+'h ago';return Math.round(h/24)+'d ago'}
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)}
+
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), topic=$('#topic').value, days=+$('#range').value,
+        min=+$('#minrel').value, view=$('#view').value, cutoff=Date.now()-days*864e5;
+  let rows = items.filter(it=>{
+    if(view==='starred' && !starred.has(it.id)) return false;
+    if(view==='hidden' ? !hidden.has(it.id) : hidden.has(it.id) && view!=='starred') return false;
+    if(view==='all' && when(it) < cutoff) return false;
+    if(topic && it.topic!==topic) return false;
+    if(view==='all' && (it.relevance??0) < min) return false;
+    if(q && !(it.title+' '+it.summary+' '+it.source+' '+(it.angle||'')).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  rows.sort($('#sort').value==='new' ? (a,b)=>when(b)-when(a) : (a,b)=>(b.relevance??0)-(a.relevance??0) || when(b)-when(a));
+  $('#count').textContent = `${rows.length} stor${rows.length===1?'y':'ies'}`;
+  $('#list').innerHTML = rows.length ? rows.map(it=>{
+    const r=it.relevance??0, cls=r>=8?'s-hi':r>=5?'s-mid':'s-lo';
+    return `<div class="card ${hidden.has(it.id)&&view!=='hidden'?'dim':''}">
+      <input type="checkbox" data-sel="${it.id}" ${selected.has(it.id)?'checked':''} aria-label="Select story">
+      <div>
+        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+        <div class="sub">${esc(it.source)} · ${esc(it.topic||'')} · ${ago(when(it))}</div>
+        <div class="sum">${esc(it.summary)}</div>
+        ${(it.key_points||[]).length?`<ul class="kp">${it.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>`:''}
+        ${it.angle?`<div class="angle">${esc(it.angle)}</div>`:''}
+        <div class="acts">
+          <button data-star="${it.id}" class="${starred.has(it.id)?'on':''}">${starred.has(it.id)?'★ Starred':'☆ Star'}</button>
+          <button data-hide="${it.id}">${hidden.has(it.id)?'Unhide':'Hide'}</button>
+        </div>
+      </div>
+      <span class="score ${cls}" title="Relevance">${r}/10</span>
+    </div>`}).join('') : '<div class="empty">No stories match these filters.</div>';
+  $('#bar').classList.toggle('show', selected.size>0);
+  $('#selcount').textContent = `${selected.size} selected`;
+}
+
+function renderBrief(b){
+  if(!b || !b.headline) return;
+  const byUrl = {};
+  $('#brief').innerHTML = `<h2>Briefing · ${esc(b.date)}</h2><p><strong>${esc(b.headline)}</strong></p>
+    ${(b.themes||[]).map(t=>`<h4>${esc(t.title)}</h4><p>${esc(t.summary)}</p>`).join('')}
+    <h4 style="margin-top:14px">Post ideas</h4>
+    ${(b.post_ideas||[]).map(p=>`<div class="idea"><div class="hook">${esc(p.hook)}</div><p>${esc(p.idea)}</p>
+      ${(p.sources||[]).map(s=>`<div><a href="${esc(s.url)}" target="_blank" rel="noopener">↗ ${esc(s.title)}</a></div>`).join('')}</div>`).join('')}`;
+}
+
+function renderStatus(s){
+  const d = new Date(s.last_run);
+  $('#meta').textContent = `Updated ${ago(d)} · ${s.feeds_ok}/${s.feeds_total} feeds OK · ${items.length} stories` + (s.pending?` · ${s.pending} waiting for summary`:'');
+  $('#feeds').innerHTML = Object.entries(s.feeds).sort().map(([n,f])=>
+    f.ok ? `<div>✓ ${esc(n)} <span style="opacity:.7">(${f.recent} recent)</span></div>`
+         : `<div class="bad">✕ ${esc(n)}: ${esc(f.error)}</div>`).join('');
+}
+
+function copyForClaude(){
+  const pick = items.filter(it=>selected.has(it.id));
+  const md = `Here are ${pick.length} news stories I want to use for a LinkedIn post:\n\n` + pick.map((it,i)=>
+    `${i+1}. **${it.title}** (${it.source}, ${when(it).toISOString().slice(0,10)})\n   ${it.url}\n   Summary: ${it.summary}\n` +
+    (it.key_points||[]).map(k=>`   - ${k}`).join('\n') + (it.angle?`\n   Suggested angle: ${it.angle}`:'')).join('\n\n');
+  navigator.clipboard.writeText(md).then(()=>toast('Copied: paste it into Claude'), ()=>toast('Copy failed'));
+}
+
+document.addEventListener('click', e=>{
+  const t=e.target;
+  if(t.dataset.star){starred.has(t.dataset.star)?starred.delete(t.dataset.star):starred.add(t.dataset.star);LS.set('starred',[...starred]);render()}
+  if(t.dataset.hide){hidden.has(t.dataset.hide)?hidden.delete(t.dataset.hide):hidden.add(t.dataset.hide);LS.set('hidden',[...hidden]);render()}
+});
+document.addEventListener('change', e=>{
+  const id=e.target.dataset.sel; if(!id) return;
+  e.target.checked?selected.add(id):selected.delete(id); render();
+});
+['#q','#topic','#range','#minrel','#sort','#view'].forEach(s=>$(s).addEventListener('input',render));
+$('#copy').onclick=copyForClaude;
+$('#clear').onclick=()=>{selected.clear();render()};
+
+(async()=>{
+  const bust='?t='+Math.floor(Date.now()/6e4);
+  const get=p=>fetch(p+bust).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [its, brief, status] = await Promise.all([get('data/items.json'), get('data/briefing.json'), get('data/status.json')]);
+  items = its || [];
+  [...new Set(items.map(i=>i.topic).filter(Boolean))].sort().forEach(t=>$('#topic').insertAdjacentHTML('beforeend',`<option>${esc(t)}</option>`));
+  renderBrief(brief); if(status) renderStatus(status); else $('#meta').textContent='No data yet';
+  render();
+})();
+</script>
+</body>
+</html>

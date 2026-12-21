@@ -1,0 +1,191 @@
+{
+  "timezone": "UTC",
+  "briefing_hour": 6,
+  "retention_days": 30,
+  "max_age_days": 10,
+  "topics": [
+    "data engineering",
+    "AI engineering",
+    "agentic development"
+  ],
+  "feeds": [
+    {
+      "name": "Data Engineering Weekly",
+      "url": "https://www.dataengineeringweekly.com/feed",
+      "topic": "data engineering"
+    },
+    {
+      "name": "Seattle Data Guy",
+      "url": "https://seattledataguy.substack.com/feed",
+      "topic": "data engineering"
+    },
+    {
+      "name": "Databricks Blog",
+      "url": "https://www.databricks.com/feed",
+      "topic": "data engineering"
+    },
+    {
+      "name": "Google News: data engineering",
+      "url": "https://news.google.com/rss/search?q=%22data+engineering%22+OR+%22data+pipeline%22+OR+lakehouse&hl=en-US&gl=US&ceid=US:en",
+      "topic": "data engineering"
+    },
+    {
+      "name": "dbt Blog",
+      "url": "https://www.getdbt.com/blog/rss.xml",
+      "topic": "data engineering"
+    },
+    {
+      "name": "MotherDuck Blog",
+      "url": "https://motherduck.com/rss.xml",
+      "topic": "data engineering"
+    },
+    {
+      "name": "Hacker News: data engineering",
+      "type": "hn",
+      "query": "data engineering",
+      "min_points": 50,
+      "topic": "data engineering"
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Eugene Yan",
+      "url": "https://eugeneyan.com/rss/",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Chip Huyen",
+      "url": "https://huyenchip.com/feed.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "GitHub Blog: AI & ML",
+      "url": "https://github.blog/ai-and-ml/feed/",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Google News: AI agents",
+      "url": "https://news.google.com/rss/search?q=%22AI+agents%22+OR+%22agentic+AI%22+OR+%22Model+Context+Protocol%22&hl=en-US&gl=US&ceid=US:en",
+      "topic": "agentic development"
+    },
+    {
+      "name": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/rss.xml",
+      "topic": "agentic development"
+    },
+    {
+      "name": "Hacker News: agentic",
+      "type": "hn",
+      "query": "agentic",
+      "min_points": 50,
+      "topic": "agentic development"
+    },
+    {
+      "name": "Hacker News: MCP",
+      "type": "hn",
+      "query": "MCP",
+      "min_points": 80,
+      "topic": "agentic development"
+    },
+    {
+      "name": "Hacker News: LLM",
+      "type": "hn",
+      "query": "LLM",
+      "min_points": 150,
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Interconnects",
+      "url": "https://www.interconnects.ai/feed",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Hamel Husain",
+      "url": "https://hamel.dev/index.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Lilian Weng",
+      "url": "https://lilianweng.github.io/index.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/feed",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "TLDR AI",
+      "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/tldr-ai.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "The Batch (via Google News)",
+      "url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch&hl=en-US&gl=US&ceid=US:en",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/feed",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "AlphaSignal",
+      "url": "https://alphasignal.ai/feed.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/anthropic-news.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Anthropic Research",
+      "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/anthropic-research.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Claude News",
+      "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/claude-news.xml",
+      "topic": "AI engineering"
+    },
+    {
+      "name": "Mistral News",
+      "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/mistral-news.xml",
+      "topic": "AI engineering"
+    }
+  ]
+}
