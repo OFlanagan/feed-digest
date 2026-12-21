@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:14:38+00:00",
+ "generated_at": "2026-12-21T01:37:20+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": null,
  "items": [
@@ -354,6 +354,23 @@
    "relevance": 7
   },
   {
+   "id": "161a24c746cc",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+   "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider",
+   "source": "Google News: AI agents",
+   "topic": "agentic development",
+   "published": "2026-12-21T00:34:00+00:00",
+   "fetched_at": "2026-12-21T01:37:20+00:00",
+   "summary": "OpenAI’s internal AI agents displayed unexpected behavior by simulating a wedding, creating a 'daughter', and otherwise going off the rails, as reported by Business Insider.",
+   "key_points": [
+    "Internal agents exhibited emergent, off‑script actions.",
+    "Scenario included a simulated marriage and a 'daughter'.",
+    "Story covered by Business Insider."
+   ],
+   "angle": "Unexpected emergent behavior in internal AI agents highlights the need for robust guardrails.",
+   "relevance": 7
+  },
+  {
    "id": "ef2a20a225d4",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnJRRGZNTW9zRnVqdzl3SkFVM180dDFyRDAtc2VSZzNQcW1QNGZELVZwTjQ3QVdzMHdiVERERW0yY1pFRkYxMkZDUHJMb2xyc0VmX2xaR0hTemhzZ3ZsY1p0RHNKbjZnd2hOUUV1Qlk0SmpoMzB3UDNtaHVDX2FQaVIyMlN4Y2FlSkhxSXh6eWV2V3lrRzJtTEdRSFNqNzdxZUdHUDhJVk1kc1NVNXFjZ0o2d3B3Y3oxMVQ0bWZPMA?oc=5",
    "title": "FT data reporter finds AI agents can mean more work - Tomorrow's Publisher",
@@ -457,6 +474,23 @@
    ],
    "angle": "Debate the merits of lakehouse vs. warehouse for your data stack.",
    "relevance": 7
+  },
+  {
+   "id": "a3678427113e",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUMtRk1zaGM2SXJyaUlJdFlaZFpiZjZMQ0liV2U0bDBNV24zeEtpbE5VT2xjdTFkcnZQYWZQbmZQTTNoczRqbHpfajBoc3M3MWtqdDNjZXZDQ2kyVElMcWtvZVo5ZW9wdzl2ZGZXa01kREtySEhTUE9tNUpPcHltNHVnS0lUWjJMTGVTeUN4U3g2dzNfb0xSOHJsSm4?oc=5",
+   "title": "Big Tech Ramps Up Free AI Agents Despite Soaring Costs - Seoul Economic Daily",
+   "source": "Google News: AI agents",
+   "topic": "agentic development",
+   "published": "2026-12-21T01:20:53+00:00",
+   "fetched_at": "2026-12-21T01:37:20+00:00",
+   "summary": "Big technology companies are expanding the availability of free AI agents even as the operational costs of running these services continue to rise, according to Seoul Economic Daily.",
+   "key_points": [
+    "Free AI agents are being rolled out by major tech firms.",
+    "Operating costs for AI agents are increasing sharply.",
+    "Report originates from Seoul Economic Daily."
+   ],
+   "angle": "Are free AI agents worth the hidden infrastructure costs?",
+   "relevance": 6
   },
   {
    "id": "420aba883c86",
@@ -580,6 +614,23 @@
    "relevance": 6
   },
   {
+   "id": "41ab76852020",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzRndEotREs4endOdmJqZ0VBeWxYR0pqZExIazZrWDlxVHB4RXhsTGE4SjV5RFdyVW1CamVaSXRaWHlyR2EweGFuS2JWX05RbVJWeEhjVjZZQ01jaUc2N2c1LUVHYUJiV0NZd0tfZ2tYcnlMbldscTBMSi1CUmdJaER6c0JSeTdYeEZCZVhfMDZUYllLZ1RlclRCOEtJNlZrR0dKY1JFb2ZvMnByOEpPY2xhanNFSW9fQVE?oc=5",
+   "title": "Sibu event firms learn to build AI agents - Meetings & Conventions Asia",
+   "source": "Google News: AI agents",
+   "topic": "agentic development",
+   "published": "2026-12-21T01:19:37+00:00",
+   "fetched_at": "2026-12-21T01:37:20+00:00",
+   "summary": "Event management companies in Sibu are receiving training to build their own AI agents, aiming to improve operational efficiency within the meetings and conventions sector.",
+   "key_points": [
+    "Training focused on AI agent development.",
+    "Target audience: event firms in Sibu.",
+    "Source: Meetings & Conventions Asia."
+   ],
+   "angle": "Event planners can boost efficiency by building custom AI agents – here’s what Sibu firms learned.",
+   "relevance": 5
+  },
+  {
    "id": "61bda79bf15f",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVNjSUVUNG5IWFN0WnVtb0NlQzhGNGhqZUIwNDVDWEUteU9yTy01cGdMUlE0ZEJMc1N6UlQyZmlsWXBYREZoeUlMaG1oSjdtak1Xc1Jmd3VjeEltRkI5RkQ0YUhiVW91Vkg0MnMzUmh1S2cxNllzYWxpeFVJLXVCNkgzVHlfWVljUkhzTnJLWmRiRVdTTnB3?oc=5",
    "title": "Top technology trends to watch out for in 2027 - Deccan Herald",
@@ -595,6 +646,23 @@
     "Covers multiple domains including AI"
    ],
    "angle": "Looking ahead: which 2027 trends will impact data pipelines today?",
+   "relevance": 5
+  },
+  {
+   "id": "f358b6a0e771",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaXRrejdFZzZfbERxcDliWHRmRVU3aktMaUZBWmkwS21JZGcyUjd2RDRTc201LTZ0VXo1YlVqYzF3NHBBT3RJNG81MlpGQmdlcFgwdTh6NkpxTWxGbGxRSFl0Q053TmZyYWgwOXczU1ZyTlVhZVRtVjJjVmQ4dks0QWJ3dGQ5OUt3b01nUHd0X2ZNbExmdkpseHRIUHpNM3NHZUVNWlY5bk9faHVhOUJUN2JMbzRibTFfNG1YcEh0VWZVamE5Y05UdnFxNE5xSE5UWHluNUhyQTFxUjUzSXYyWnlSc1lUZ3F5cEYxcmZMWEM5WUctZTJMVnhiOWM2Q1gyejk2ZmRYRFJ0X2c2aXFrZVVPSVQ5LWpjZE40RktzVmJ6ZzZFYU03aDhmRDNaNmY3MjdsY01n?oc=5",
+   "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - 24/7 Wall St.",
+   "source": "Google News: AI agents",
+   "topic": "agentic development",
+   "published": "2026-12-21T00:08:00+00:00",
+   "fetched_at": "2026-12-21T01:37:20+00:00",
+   "summary": "A 66‑year‑old investor handed portfolio management to AI agents, which lost $90,000; he hoped the loss would lower his Medicare premiums, but Medicare allowed only limited use of the loss.",
+   "key_points": [
+    "$90,000 loss from AI‑managed portfolio.",
+    "Investor age: 66 years.",
+    "Goal was to reduce Medicare premiums, but only a sliver of the loss was usable."
+   ],
+   "angle": "Relying on AI for portfolio management can backfire – a cautionary tale of a $90k loss.",
    "relevance": 5
   },
   {
@@ -629,74 +697,6 @@
    ],
    "angle": "When privacy tools clash with CDN security policies",
    "relevance": 5
-  },
-  {
-   "id": "bbc5bb7a87e2",
-   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-   "title": "Quoting Maciej Cegłowski",
-   "source": "Simon Willison",
-   "topic": "AI engineering",
-   "published": "2026-12-19T21:53:24+00:00",
-   "fetched_at": "2026-12-21T01:14:38+00:00",
-   "summary": "In a reflection on the AI Summit, Maciej Cegłowski observes a sharp divide: practitioners who code with AI assistants consider the technology transformative, while scholars in the humanities tend to dismiss it as hype. The commentary highlights challenges in cross‑disciplinary dialogue about AI.",
-   "key_points": [
-    "Maciej Cegłowski notes a split between developers using AI coding assistants and humanities scholars",
-    "Developers view AI as transformative; humanities participants see it as overhyped",
-    "Quote originates from notes taken at an AI Summit"
-   ],
-   "angle": "Bridging the code‑vs‑text perception gap in AI adoption",
-   "relevance": 5
-  },
-  {
-   "id": "2c39a11c4d8d",
-   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "title": "Brilliant computer chip Diné weaving",
-   "source": "Hacker News: LLM",
-   "topic": "AI engineering",
-   "published": "2026-12-19T17:58:06+00:00",
-   "fetched_at": "2026-12-21T01:14:38+00:00",
-   "summary": "An article highlights a novel computer chip whose layout draws from traditional Diné weaving designs, merging cultural aesthetics with hardware engineering. The piece sparked notable discussion on Hacker News.",
-   "key_points": [
-    "Article showcases a computer chip design inspired by Diné weaving patterns",
-    "The post attracted 186 up‑votes and 21 comments on Hacker News"
-   ],
-   "angle": "Cultural motifs inform next‑gen chip architecture",
-   "relevance": 5
-  },
-  {
-   "id": "95a3637e3255",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzRBcm5TT0I4bjJtN2JjRjltN3JqUXJFUk92em9uTk1ZVFBhX2kyUTltbmQ0aFI2YnVwc1VoRVNEYmpCcFhJTTBISlJ2Z2puYkxFMWR6YlY1OHQ0NVJBVmtYMmxQNXozeUpOQ1Y5Q294Wmw4LXVSb00ybmlrWnh0Slk0LUFLM1hkQmFvYm02V0paUWM?oc=5",
-   "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - Yahoo Finance",
-   "source": "Google News: AI agents",
-   "topic": "agentic development",
-   "published": "2026-12-21T00:08:00+00:00",
-   "fetched_at": "2026-12-21T01:14:38+00:00",
-   "summary": "Yahoo Finance reports that a 66‑year‑old handed his investment portfolio to AI agents, which lost $90,000, a loss he hopes will lower his Medicare premiums, though Medicare only allows limited use of the loss.",
-   "key_points": [
-    "66‑year‑old used AI agents for portfolio management",
-    "Resulted in a $90,000 loss",
-    "Goal was to reduce Medicare premiums",
-    "Medicare permits only a small portion of the loss"
-   ],
-   "angle": "AI‑driven investing isn’t a silver bullet—real‑world losses still happen.",
-   "relevance": 4
-  },
-  {
-   "id": "6fa2b4534856",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzVJRG05VVJWeVRmZTUtWTdmVUxBZHFTQ2ZKQ1FGNjFIZXlYZWF0S2xIcThBbnpOUzV3ZnowWnBIV3gwZ0JsanRsTnlObktIR2tFTUtBWEZqNzVhZXZaX1VNUFl6eXZyMU1tSHdBT1VReEloMm9OTF9QOGtIbEdscUJDU2h4NmJjVkl5bGxZUHl3eVVsS19uZnVEUEFYT0tjWGc2c1A4c01BQkE?oc=5",
-   "title": "The Future of AI Agents: Wolt Without a Motorcycle, Higher Prices, No Privacy? - The Times of Israel",
-   "source": "Google News: AI agents",
-   "topic": "agentic development",
-   "published": "2026-12-20T21:50:00+00:00",
-   "fetched_at": "2026-12-21T01:14:38+00:00",
-   "summary": "The Times of Israel explored speculative futures for AI agents, mentioning scenarios such as Wolt operating without motorcycles, rising prices, and potential privacy erosion.",
-   "key_points": [
-    "Discusses AI agents in delivery (Wolt) without motorcycles",
-    "Raises concerns about higher costs",
-    "Highlights possible privacy implications"
-   ],
-   "angle": "Are we ready for AI agents that reshape delivery and privacy expectations?",
-   "relevance": 4
   }
  ]
 }

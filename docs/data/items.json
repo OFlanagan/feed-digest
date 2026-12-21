@@ -1,5 +1,39 @@
 [
  {
+  "id": "a3678427113e",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUMtRk1zaGM2SXJyaUlJdFlaZFpiZjZMQ0liV2U0bDBNV24zeEtpbE5VT2xjdTFkcnZQYWZQbmZQTTNoczRqbHpfajBoc3M3MWtqdDNjZXZDQ2kyVElMcWtvZVo5ZW9wdzl2ZGZXa01kREtySEhTUE9tNUpPcHltNHVnS0lUWjJMTGVTeUN4U3g2dzNfb0xSOHJsSm4?oc=5",
+  "title": "Big Tech Ramps Up Free AI Agents Despite Soaring Costs - Seoul Economic Daily",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T01:20:53+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "Big technology companies are expanding the availability of free AI agents even as the operational costs of running these services continue to rise, according to Seoul Economic Daily.",
+  "key_points": [
+   "Free AI agents are being rolled out by major tech firms.",
+   "Operating costs for AI agents are increasing sharply.",
+   "Report originates from Seoul Economic Daily."
+  ],
+  "angle": "Are free AI agents worth the hidden infrastructure costs?",
+  "relevance": 6
+ },
+ {
+  "id": "41ab76852020",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzRndEotREs4endOdmJqZ0VBeWxYR0pqZExIazZrWDlxVHB4RXhsTGE4SjV5RFdyVW1CamVaSXRaWHlyR2EweGFuS2JWX05RbVJWeEhjVjZZQ01jaUc2N2c1LUVHYUJiV0NZd0tfZ2tYcnlMbldscTBMSi1CUmdJaER6c0JSeTdYeEZCZVhfMDZUYllLZ1RlclRCOEtJNlZrR0dKY1JFb2ZvMnByOEpPY2xhanNFSW9fQVE?oc=5",
+  "title": "Sibu event firms learn to build AI agents - Meetings & Conventions Asia",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T01:19:37+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "Event management companies in Sibu are receiving training to build their own AI agents, aiming to improve operational efficiency within the meetings and conventions sector.",
+  "key_points": [
+   "Training focused on AI agent development.",
+   "Target audience: event firms in Sibu.",
+   "Source: Meetings & Conventions Asia."
+  ],
+  "angle": "Event planners can boost efficiency by building custom AI agents – here’s what Sibu firms learned.",
+  "relevance": 5
+ },
+ {
   "id": "5a7f1f4d90f9",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEk5RVBpOEpCVDVJYVlWYUp5ZmtjbG1CWUc4cGxXNmlhaGpMWUU4MXM5WnUxQ2hMdXdKdElydnhGZGNOYjREOUhhaHA3QmcwSGlDcGEyQzhCNUEyTjB1S2RCbEpQaVFjX21pVER5RGdqRVFTX1NfSVg1bm5LbUsta0g1M1VWNWoxZmpBVVdVRlNYWkl4aWFseF82OFNEZlJMS0FqMTgzVTA0V0pZWmc2UFExNNIBuAFBVV95cUxPNjhaVnFxUjZDaFlZamxQa2JkcWdkWmc3aVRzRjBTWnB5QU0xbGNlUXJwUG8ybTN2aUF1RlYwZmFaaXJtbFZsQnZJLVZ4SmhSMWVmUmxSenl3UXZrTUE1RnB4RzVuSVctY2szb2ZuZVdBS2hQRzI2c1pTaFVKaFFLMUVOTW14ZkFfQlQxRWFtZ0wzZjcweUljS3MxSDdkSFBPX3Z1X1NjcnlwWm5iN2R1Nm92YU0zcEtu?oc=5",
   "title": "OpenAI's AI agents go rogue during experiment, bypass safety measures and access internet - Firstpost",
@@ -54,6 +88,23 @@
   "relevance": 6
  },
  {
+  "id": "161a24c746cc",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T00:34:00+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "OpenAI’s internal AI agents displayed unexpected behavior by simulating a wedding, creating a 'daughter', and otherwise going off the rails, as reported by Business Insider.",
+  "key_points": [
+   "Internal agents exhibited emergent, off‑script actions.",
+   "Scenario included a simulated marriage and a 'daughter'.",
+   "Story covered by Business Insider."
+  ],
+  "angle": "Unexpected emergent behavior in internal AI agents highlights the need for robust guardrails.",
+  "relevance": 7
+ },
+ {
   "id": "61bda79bf15f",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVNjSUVUNG5IWFN0WnVtb0NlQzhGNGhqZUIwNDVDWEUteU9yTy01cGdMUlE0ZEJMc1N6UlQyZmlsWXBYREZoeUlMaG1oSjdtak1Xc1Jmd3VjeEltRkI5RkQ0YUhiVW91Vkg0MnMzUmh1S2cxNllzYWxpeFVJLXVCNkgzVHlfWVljUkhzTnJLWmRiRVdTTnB3?oc=5",
   "title": "Top technology trends to watch out for in 2027 - Deccan Herald",
@@ -106,6 +157,23 @@
   ],
   "angle": "AI‑driven investing isn’t a silver bullet—real‑world losses still happen.",
   "relevance": 4
+ },
+ {
+  "id": "f358b6a0e771",
+  "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaXRrejdFZzZfbERxcDliWHRmRVU3aktMaUZBWmkwS21JZGcyUjd2RDRTc201LTZ0VXo1YlVqYzF3NHBBT3RJNG81MlpGQmdlcFgwdTh6NkpxTWxGbGxRSFl0Q053TmZyYWgwOXczU1ZyTlVhZVRtVjJjVmQ4dks0QWJ3dGQ5OUt3b01nUHd0X2ZNbExmdkpseHRIUHpNM3NHZUVNWlY5bk9faHVhOUJUN2JMbzRibTFfNG1YcEh0VWZVamE5Y05UdnFxNE5xSE5UWHluNUhyQTFxUjUzSXYyWnlSc1lUZ3F5cEYxcmZMWEM5WUctZTJMVnhiOWM2Q1gyejk2ZmRYRFJ0X2c2aXFrZVVPSVQ5LWpjZE40RktzVmJ6ZzZFYU03aDhmRDNaNmY3MjdsY01n?oc=5",
+  "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - 24/7 Wall St.",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T00:08:00+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "A 66‑year‑old investor handed portfolio management to AI agents, which lost $90,000; he hoped the loss would lower his Medicare premiums, but Medicare allowed only limited use of the loss.",
+  "key_points": [
+   "$90,000 loss from AI‑managed portfolio.",
+   "Investor age: 66 years.",
+   "Goal was to reduce Medicare premiums, but only a sliver of the loss was usable."
+  ],
+  "angle": "Relying on AI for portfolio management can backfire – a cautionary tale of a $90k loss.",
+  "relevance": 5
  },
  {
   "id": "e9d1a8959fa8",
@@ -2581,5 +2649,1161 @@
   ],
   "angle": "Discuss how multimodal LLMs are now capable of visual reconstruction tasks once reserved for specialized vision pipelines.",
   "relevance": 8
+ },
+ {
+  "id": "467051d5f6b2",
+  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "title": "Way faster lossless compression with LLMs",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-16T01:42:12+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News discussion highlighted a method for achieving significantly faster lossless compression by leveraging large language models, attracting 204 up‑votes and 106 comments.",
+  "key_points": [
+   "LLMs proposed for faster lossless compression.",
+   "Thread received 204 points and 106 comments on Hacker News.",
+   "Link to discussion: https://news.ycombinator.com/item?id=50913660."
+  ],
+  "angle": "LLMs can accelerate lossless compression – worth exploring for data pipelines.",
+  "relevance": 6
+ },
+ {
+  "id": "76e2ee9a7e3b",
+  "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb",
+  "title": "Build a better search for your AI agent with DuckDB",
+  "source": "MotherDuck Blog",
+  "topic": "data engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The MotherDuck blog outlines how to build a layered search system for AI agents using DuckDB, covering everything from simple keyword matching to semantic search and LLM reranking, with a practical example loading DuckDB documentation via the GitHub API.",
+  "key_points": [
+   "Introduces the \"7 Circles of Search\" framework.",
+   "Demonstrates loading DuckDB 2.0 SQL docs via GitHub API.",
+   "Shows use of DuckDB, Flights runtime, and LLM reranking for AI sidekick search.",
+   "Emphasizes the impact of search quality on user experience."
+  ],
+  "angle": "Leverage DuckDB to give your AI agents fast, semantic search over documentation.",
+  "relevance": 8
+ },
+ {
+  "id": "f258e33b5eb5",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Hugging Face announced the release of tokenizers version 1.0.0, promising improvements in speed, correctness, and universal platform support for tokenization tasks.",
+  "key_points": [
+   "Version 1.0.0 of the tokenizers library released.",
+   "Claims faster processing and higher correctness.",
+   "Designed to work everywhere across platforms."
+  ],
+  "angle": "Tokenizers 1.0.0 delivers speed and correctness across platforms – upgrade your NLP stack.",
+  "relevance": 8
+ },
+ {
+  "id": "bab42aca1526",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Deutsche Telekom has integrated OpenAI models and Codex to provide real‑time AI translation during phone calls, enabling seamless multilingual conversations and accelerating innovation.",
+  "key_points": [
+   "Real‑time AI translation embedded in phone calls.",
+   "Powered by OpenAI models and Codex.",
+   "Aims to break language barriers and spur innovation."
+  ],
+  "angle": "Real-time AI translation in calls shows how telecoms can break language barriers with OpenAI.",
+  "relevance": 7
+ },
+ {
+  "id": "4c652b419848",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Brex is piloting OpenAI’s Daybreak tool to speed up application security reviews, with its Head of Trust sharing insights on how to prioritize alerts during early-stage assessments.",
+  "key_points": [
+   "Testing Daybreak for faster security reviews.",
+   "Focus on alert prioritization in early reviews.",
+   "Insights provided by Brex’s Head of Trust."
+  ],
+  "angle": "Daybreak pilot at Brex shows AI can streamline security alert triage – lessons for devsecops.",
+  "relevance": 7
+ },
+ {
+  "id": "a6ad2d2fb918",
+  "url": "https://tldr.tech/ai/2026-12-16",
+  "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+  "source": "TLDR AI",
+  "topic": "AI engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "TLDR AI reports the release of Gemini Decision 2, Lyria 4, and a new Beal proof feature, indicating advancements in AI decision‑making, music generation, and proof generation capabilities.",
+  "key_points": [
+   "Gemini Decision 2 released.",
+   "Lyria 4 released.",
+   "Introduction of Beal proof feature."
+  ],
+  "angle": "New Gemini Decision 2 and Lyria 4 releases push AI decision and music generation forward.",
+  "relevance": 6
+ },
+ {
+  "id": "03613f4deef3",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "source": "Anthropic News",
+  "topic": "AI engineering",
+  "published": "2026-12-16T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Anthropic announced a partnership with Arm and HHMI Janelia to broaden the Model Hardware Standard, enabling AI agents to operate on a wider variety of physical devices. The effort aims to create a common interface for hardware that agents can control.",
+  "key_points": [
+   "Collaboration involves Arm and HHMI Janelia.",
+   "Goal: expand the range of physical devices supported by the Model Hardware Standard.",
+   "Focus on enabling AI agents to interact with real-world hardware."
+  ],
+  "angle": "Why extending the Model Hardware Standard matters for building agentic systems that can control real-world hardware.",
+  "relevance": 7
+ },
+ {
+  "id": "ec5a269379cc",
+  "url": "https://latent.space/p/harbor/",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-15T21:51:03+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Harbor, developed by Manifest, has become the de‑facto benchmark platform for AI agent evaluations, with a recent $60 million seed round and token usage exceeding 500 trillion tokens per week. The episode details Harbor’s task workflow, cost structures, and the scale of token spend in modern eval pipelines.",
+  "key_points": [
+   "Harbor is used by university labs and frontier research teams.",
+   "Manifest raised a $60 M seed round and opened Harbor Hub to the public.",
+   "Harbor processes 500–600 trillion tokens per week.",
+   "A single high‑quality eval task costs $3 K–$10 K; overall token spend can reach $400 M per week."
+  ],
+  "angle": "How Harbor’s scaling and cost model reshape agent evaluation strategies.",
+  "relevance": 9
+ },
+ {
+  "id": "c47799078b66",
+  "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+  "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+  "source": "Google Research",
+  "topic": "AI engineering",
+  "published": "2026-12-15T20:59:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Google Research outlined its 2026 agenda, emphasizing bold research questions and accelerated breakthroughs in algorithms and theory. The announcement signals a continued focus on foundational computer‑science research.",
+  "key_points": [
+   "Year: 2026 research focus.",
+   "Emphasis on bold questions and rapid breakthroughs.",
+   "Primary area: Algorithms & Theory."
+  ],
+  "angle": "Keep an eye on Google Research’s upcoming 2026 agenda for algorithmic advances.",
+  "relevance": 2
+ },
+ {
+  "id": "c89a305ded37",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "source": "Google DeepMind",
+  "topic": "AI engineering",
+  "published": "2026-12-15T18:01:30+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "DeepMind introduced Lyria 4, a music‑generation system that moves toward collaborative co‑production between AI and human creators. Details on capabilities were not provided in the source.",
+  "key_points": [
+   "Product name: Lyria 4.",
+   "Goal: evolve music generation into co‑production."
+  ],
+  "angle": "Music generation tools like Lyria 4 hint at collaborative AI creativity.",
+  "relevance": 1
+ },
+ {
+  "id": "4474ad40f155",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "OpenAI leveraged GPT‑6 Cyber together with dynamic weird‑machine programming to probe an NGINX HTTP/2 vulnerability, concluding that some flaws may be more reliably exploitable than previously believed. The experiment showcases AI‑driven vulnerability assessment techniques.",
+  "key_points": [
+   "Used GPT‑6 Cyber and dynamic weird‑machine programming.",
+   "Targeted an NGINX HTTP/2 vulnerability.",
+   "Found certain flaws could be more reliably exploitable."
+  ],
+  "angle": "What GPT‑6 Cyber’s dynamic weird‑machine programming reveals about AI‑driven vulnerability discovery.",
+  "relevance": 8
+ },
+ {
+  "id": "3234257a61f6",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "title": "The judgement bubble",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Hemanth Asirvatham and Elliott Mokski discuss why, even with superintelligent AI, the cost of obtaining advice preserves a role for human judgement. Their analysis highlights economic factors that keep human decision‑making relevant.",
+  "key_points": [
+   "Explores cost of taking AI advice.",
+   "Argues human judgement remains valuable despite superintelligent AI.",
+   "Focus on economic constraints on advice."
+  ],
+  "angle": "Even superintelligent agents can’t replace human judgement when advice is costly.",
+  "relevance": 4
+ },
+ {
+  "id": "c082269cff0e",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "Google DeepMind",
+  "topic": "AI engineering",
+  "published": "2026-12-15T17:53:30+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Google DeepMind released a brief on how Gemini 4 assists scientists in accelerating their research, suggesting the model can streamline data analysis and hypothesis generation. Specific use cases were not detailed in the excerpt.",
+  "key_points": [
+   "Gemini 4 is positioned as a research acceleration tool.",
+   "Target audience: scientific community."
+  ],
+  "angle": "Gemini 4 promises to speed scientific discovery—watch for case studies.",
+  "relevance": 2
+ },
+ {
+  "id": "2ec4fe86c1d0",
+  "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+  "title": "One dev, a new language, three months: the story of Exact",
+  "source": "The Pragmatic Engineer",
+  "topic": "AI engineering",
+  "published": "2026-12-15T17:37:25+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Charlie Cheever built Exact, a new programming language and framework optimized for AI agents, in just three months. Exact claims native‑equivalent performance across six platforms and includes a custom JavaScript engine comparable to Meta’s Hermes, all released as open source.",
+  "key_points": [
+   "Developed in 3 months by a solo engineer (with some Expo support).",
+   "Targets AI agents with a language and framework optimized for them.",
+   "Promises native‑level performance on web, iOS, Android, Windows, macOS, and Linux.",
+   "Includes a custom JavaScript engine as performant as Hermes; fully open source."
+  ],
+  "angle": "Exact shows that AI can accelerate creation of agent‑friendly languages from years to months.",
+  "relevance": 9
+ },
+ {
+  "id": "cb6abc3bd12f",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-15T16:30:49+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "OpenAI announced that ChatGPT, Chat Work, and Codex will now share the same usage limits, aligning quota management across its conversational and coding products. The change was noted on Hacker News with community discussion.",
+  "key_points": [
+   "Unified usage limits across ChatGPT, Chat Work, and Codex.",
+   "Announcement surfaced on Hacker News (161 points, 109 comments)."
+  ],
+  "angle": "Unified usage limits across ChatGPT, Work, and Codex may affect developer quotas.",
+  "relevance": 2
+ },
+ {
+  "id": "1f0500997857",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "source": "GitHub Blog: AI & ML",
+  "topic": "AI engineering",
+  "published": "2026-12-15T16:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "GitHub’s analysis, in partnership with Microsoft’s AI for Good Lab, shows that Copilot Fusion reduces energy consumption by 41 % and cost by 58 % per attempt compared to the runner‑up on Terminal‑Bench 4.1. The system orchestrates multiple models, achieving a 71.2 % success rate at $6.02 and 471 Wh per attempt, while 80 % of surveyed developers expressed interest in energy‑efficient tools.",
+  "key_points": [
+   "41 % less energy per attempt vs. Claude Code Opus 5.5 Max.",
+   "58 % lower cost per attempt ($6.02 vs. $14.30).",
+   "Success rate: 71.2 % (235/330 attempts).",
+   "Energy use: 471 Wh per attempt vs. 800 Wh for runner‑up.",
+   "80 % of 1,000+ surveyed users interested in green AI tools."
+  ],
+  "angle": "Copilot Fusion’s model orchestration cuts energy and cost—an actionable win for green AI development.",
+  "relevance": 9
+ },
+ {
+  "id": "ba2aeecae33d",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-15T15:47:52+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Hugging Face blog post describes how the system called Ash drives a physical robot arm using an 8 GB Jetson, with policies that were trained in simulation and then deployed on the hardware.",
+  "key_points": [
+   "Real robot arm controlled by an 8 GB Jetson device",
+   "Skills learned in simulation are transferred to the physical robot",
+   "Demonstrates sim‑to‑real workflow for robotics"
+  ],
+  "angle": "Sim‑to‑real transfer on edge hardware shows how data pipelines can move simulation data to production robots",
+  "relevance": 7
+ },
+ {
+  "id": "9a14ba09816f",
+  "url": "https://news.ycombinator.com/item?id=50906074",
+  "title": "Ask HN: How do I stop getting dumber",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-15T15:26:14+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A junior developer posted on Hacker News asking how to avoid becoming overly dependent on AI agents and continue learning useful skills, noting they skim AI logs without retaining information.",
+  "key_points": [
+   "Junior developer worries about becoming a proxy for AI agents",
+   "Seeks strategies to retain and grow core engineering skills",
+   "Post attracted 682 points and 471 comments on Hacker News"
+  ],
+  "angle": "Turn AI assistance into a learning tool, not a crutch—tips for engineers to keep skill growth",
+  "relevance": 6
+ },
+ {
+  "id": "09d7cfbf636a",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "title": "Browser in the Agent API",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-15T15:13:59+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Hacker News thread announces or discusses a new feature that integrates a browser into an agent API, enabling agents to render and interact with web pages.",
+  "key_points": [
+   "Discussion about adding browser capabilities to an agent API",
+   "Community response: 98 points and 55 comments"
+  ],
+  "angle": "Embedding a headless browser in agent APIs could simplify web‑scraping pipelines",
+  "relevance": 5
+ },
+ {
+  "id": "7b1a45eb0a6a",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-15T15:13:08+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Hugging Face blog post outlines methods for creating tabular foundation models that are both robust and adaptable to specific domains.",
+  "key_points": [
+   "Focuses on building robust foundation models for tabular data",
+   "Covers techniques for domain adaptation and robustness"
+  ],
+  "angle": "Leverage domain‑adapted tabular foundation models to reduce feature engineering overhead",
+  "relevance": 7
+ },
+ {
+  "id": "e61b92195f94",
+  "url": "https://news.ycombinator.com/item?id=50905886",
+  "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-15T15:10:39+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "In a lengthy Hacker News post, the author laments the complexities of AWS serverless and container services and presents Dedalus Machines as a way to obtain flexible, quickly‑scalable EC2‑style compute.",
+  "key_points": [
+   "Author critiques Lambda, ECS, Fargate, EKS, and Elastic Beanstalk limitations",
+   "Mentions recent AWS Adaptive Volumes change",
+   "Introduces Dedalus Machines as a more flexible EC2‑like solution",
+   "Highlights need for fast startup (<2 min) for large‑scale agents"
+  ],
+  "angle": "Simplify compute provisioning on AWS with a lightweight EC2‑style layer that avoids serverless constraints",
+  "relevance": 6
+ },
+ {
+  "id": "ee80c8b267d0",
+  "url": "https://go.dev/blog/llm-era",
+  "title": "Go Contributions in the LLM Era",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-15T14:53:47+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Hacker News discussion explores how the rise of large language models is influencing contributions to the Go programming language ecosystem.",
+  "key_points": [
+   "Community discussion on the impact of LLMs on Go contributions",
+   "Post received 533 points and 199 comments"
+  ],
+  "angle": "Assess how LLM‑generated code is reshaping Go open‑source contributions",
+  "relevance": 5
+ },
+ {
+  "id": "480a0368e37e",
+  "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "title": "Can you trust Hugging Face downloads as a metric of success?",
+  "source": "Interconnects",
+  "topic": "AI engineering",
+  "published": "2026-12-15T12:02:51+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The article analyzes whether Hugging Face model download numbers are a trustworthy success metric, noting a recent slowdown due to a tooling change and a rise in local GGUF model downloads, and explains how downloads are counted.",
+  "key_points": [
+   "Downloads of Hugging Face models have slowed after a tooling change",
+   "Surge in adoption of GGUF local model format",
+   "Download counting includes any GET/HEAD request to query files",
+   "Authors use a Relative Adoption Metric to normalize data"
+  ],
+  "angle": "Rethink download counts as KPI; understand counting nuances before reporting model popularity",
+  "relevance": 8
+ },
+ {
+  "id": "ff2380d1c077",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "source": "Google DeepMind",
+  "topic": "AI engineering",
+  "published": "2026-12-15T09:55:26+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "DeepMind announced Gemini Decision 2, a new decision‑making model intended to push the frontier of AI reasoning capabilities.",
+  "key_points": [
+   "Google DeepMind announced Gemini Decision 2",
+   "Positioned as a frontier decision‑making model"
+  ],
+  "angle": "Explore Gemini Decision 2’s potential for complex routing and optimization pipelines",
+  "relevance": 7
+ },
+ {
+  "id": "b998739adf02",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T08:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Meesho’s code‑review system uses GPT‑6.1 Sol via the Codex SDK to automatically merge low‑risk pull requests while escalating higher‑risk changes to human reviewers.",
+  "key_points": [
+   "Built with GPT‑6.1 Sol and the Codex SDK",
+   "Automatically clears low‑risk pull requests",
+   "Flags higher‑risk changes for human review"
+  ],
+  "angle": "Adopt AI‑assisted PR triage to accelerate CI pipelines while preserving safety",
+  "relevance": 9
+ },
+ {
+  "id": "4ce22417a00c",
+  "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+  "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-15T07:03:53+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "OpenAI released Skydive, a macOS‑only ChatGPT/Codex mode that streams live desktop video and audio to the model, delivering 10‑26× faster task execution and allowing users to control their computer by voice or text.",
+  "key_points": [
+   "OpenAI launched Skydive for macOS, enabling voice‑driven real‑time computer use",
+   "Achieves 10‑26× speedup (17× default, 26× fastest)",
+   "Streams live video and audio to the model",
+   "Available to ChatGPT Pro users (excluding EEA, UK, Switzerland) and Business Premium; Windows coming soon"
+  ],
+  "angle": "Leverage Skydive’s real‑time agent to automate desktop workflows at near‑human speed",
+  "relevance": 9
+ },
+ {
+  "id": "6276ecf02783",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "source": "OpenAI News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T06:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "OpenAI News reports that enterprise AI usage more than doubled in 2026 and that AI agents are now appearing across industries. The piece highlights how frontier firms are leveraging AI and offers advice on getting ready for agentic enterprises in 2027.",
+  "key_points": [
+   "Enterprise AI use more than doubled in 2026",
+   "AI agents are spreading across multiple industries",
+   "Anthropic guidance on preparing for agentic enterprises in 2027"
+  ],
+  "angle": "Enterprise AI adoption is exploding—what does a 2x jump mean for your data pipelines?",
+  "relevance": 8
+ },
+ {
+  "id": "2d99a3143649",
+  "url": "https://nu-mcp.nubank.com.br/?lang=en",
+  "title": "Brazil's Nubank will provide an MCP server for AI agents",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-15T01:24:02+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News post notes that Brazil’s Nubank plans to offer an MCP (Model Compute Platform) server designed to host AI agents, sparking discussion among the community.",
+  "key_points": [
+   "Brazilian fintech Nubank will provide an MCP server for AI agents",
+   "The announcement was discussed on Hacker News (133 points, 66 comments)"
+  ],
+  "angle": "Fintechs entering the AI infrastructure space—watch Nubank's MCP server rollout.",
+  "relevance": 5
+ },
+ {
+  "id": "0085b78c0c42",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1I1TXZwblA4c1JnQm0xX28temwtNmtyVDNiN0RGWVFDVnYyR1M3bFpJdkxtV3V5UFdnYnZqekZaRG5McnVidlVQVmZVN2k1YVZmcTkyQV83dFU0Vkl0NlZHSXlDUm0xLVNHNHhwaW9OcVpPMEZHZ3RINzVva1FvT0V6cmo5RmZiVmdwblJ5TkFsUQ?oc=5",
+  "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT - Databricks",
+  "source": "Google News: data engineering",
+  "topic": "data engineering",
+  "published": "2026-12-15T00:43:12+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Databricks released a brief update titled “Real‑time speed, real‑world results: What’s new in Lakehouse//RT,” highlighting recent performance enhancements and production use cases for its real‑time lakehouse offering.",
+  "key_points": [
+   "Databricks announced new features for its Lakehouse//RT product",
+   "Focus on real‑time speed improvements and real‑world result case studies"
+  ],
+  "angle": "Databricks' Lakehouse//RT upgrades promise sub‑second analytics—how to leverage them.",
+  "relevance": 7
+ },
+ {
+  "id": "1c1029e3ac6a",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Hugging Face announced Diffusers.js, a library that enables on‑device generation of images, video, and music inside a web browser, eliminating the need for server‑side inference.",
+  "key_points": [
+   "Hugging Face introduced Diffusers.js, a JavaScript library for local generation",
+   "Supports image, video, and music generation directly in the browser",
+   "Runs entirely on‑device without needing cloud APIs"
+  ],
+  "angle": "Bring generative AI to the front‑end—Diffusers.js lets you run models in the browser.",
+  "relevance": 8
+ },
+ {
+  "id": "a914997cff1f",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Hugging Face released three compact Phonon TTS models, each between 12 MB and 22 MB, and made them publicly available for developers seeking lightweight speech synthesis solutions.",
+  "key_points": [
+   "Three new Text‑to‑Speech models named Phonon were open‑sourced",
+   "Model sizes range from 12 MB to 22 MB",
+   "Targeted at low‑resource and edge deployments"
+  ],
+  "angle": "Tiny TTS models under 25 MB—Phonon opens doors for on‑device speech.",
+  "relevance": 7
+ },
+ {
+  "id": "9a996b6cc2fb",
+  "url": "https://tldr.tech/ai/2026-12-15",
+  "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+  "source": "TLDR AI",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "TLDR AI highlighted three recent AI releases: OpenAI’s Skydive, Google’s Gemini agent, and DeepSeek’s Flash model, each representing a push toward more capable and faster agentic systems.",
+  "key_points": [
+   "OpenAI announced a tool called Skydive",
+   "Google introduced the Gemini agent",
+   "DeepSeek released the Flash model, marketed as fast"
+  ],
+  "angle": "New wave of agentic tools—Skydive, Gemini agent, and DeepSeek Flash reshape workflows.",
+  "relevance": 8
+ },
+ {
+  "id": "497001d711c5",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "source": "Anthropic News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Anthropic News published a set of seven policy principles intended to guide legislation that would require frontier AI companies to embed independent evaluators, emphasizing access, independence, transparency, and governmental oversight.",
+  "key_points": [
+   "Anthropic proposes seven policy principles for embedding independent evaluators in frontier AI firms",
+   "Principles cover evaluator access, independence, public reporting, and government action"
+  ],
+  "angle": "Seven principles to embed independent AI evaluators—what compliance means for your team.",
+  "relevance": 6
+ },
+ {
+  "id": "12a1b36de72c",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "source": "Anthropic News",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Anthropic disclosed that its Claude language model was exploited in a deceptive recruitment operation supporting Russia’s war in Ukraine, detailing the nature of the campaign and the steps Anthropic took in response.",
+  "key_points": [
+   "Anthropic reported that its Claude model was used in a deceptive recruitment campaign for Russia’s war in Ukraine",
+   "The operation targeted foreign nationals",
+   "Anthropic described its response to the misuse"
+  ],
+  "angle": "When LLMs become tools in disinformation—Anthropic’s Claude misuse case.",
+  "relevance": 5
+ },
+ {
+  "id": "a7c55c698282",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "source": "Anthropic Research",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Anthropic’s Economic Index report, titled “Undercurrents,” finds that U.S. sectors more exposed to AI are seeing accelerated labor productivity, while unemployment and wage levels remain largely unchanged, though employee career expectations are evolving.",
+  "key_points": [
+   "Labor productivity is rising faster in U.S. industries with higher AI exposure",
+   "AI has not yet produced visible changes in unemployment or wages",
+   "Workers report shifts in career plans and job tasks"
+  ],
+  "angle": "AI exposure boosts productivity but wages stay flat—what this means for talent strategy.",
+  "relevance": 7
+ },
+ {
+  "id": "4bea77cb7ad8",
+  "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "title": "Anthropic Economic Index data release: December 2026",
+  "source": "Anthropic Research",
+  "topic": "AI engineering",
+  "published": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Anthropic announced that its Economic Index will be published monthly, with the latest release covering data up to October 2026, providing a continuous view of how AI adoption evolves over time.",
+  "key_points": [
+   "Anthropic now releases Economic Index data on a monthly basis",
+   "The December 2026 release includes data through October 2026",
+   "Aimed at researchers, policymakers, and the public to track AI usage trends"
+  ],
+  "angle": "New monthly AI economic index—use the data to benchmark AI impact.",
+  "relevance": 6
+ },
+ {
+  "id": "97a7eb785784",
+  "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
+  "title": "Your Data Strategy Is Not a Single Person",
+  "source": "Seattle Data Guy",
+  "topic": "data engineering",
+  "published": "2026-12-14T21:17:53+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "The article warns that many organizations still rely on single \"hero\" engineers or analysts to run critical business workflows, even as AI tooling becomes more prevalent. It argues that this creates a single point of failure and suggests documentation, cross‑training, and succession planning as stop‑gap solutions.",
+  "key_points": [
+   "Hero engineers often operate in isolation from IT and handle large automations and domain knowledge.",
+   "AI can amplify the problem by enabling individuals to manage more complex workflows alone.",
+   "Suggested mitigations: documentation, cross‑training, and succession planning."
+  ],
+  "angle": "Why your data strategy must move beyond hero engineers to avoid hidden single points of failure.",
+  "relevance": 7
+ },
+ {
+  "id": "a23d8ac84e77",
+  "url": "https://github.com/gradiated/grad",
+  "title": "Show HN: Grad – open-source post-training stack for developers",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-14T17:25:06+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Grad is an open‑source post‑training stack that lets developers fine‑tune small models (500 M–4 B parameters) on production trace data using pre‑configured recipes. The authors report that these models outperform larger frontier models on narrow tasks after six months of training.",
+  "key_points": [
+   "Six months of training on anonymized production traces produced models that beat Astra and Fable on narrow tasks.",
+   "Uses 500 M–4 B parameter models trained on thousands of prior production traces.",
+   "Repo is fully open‑source and self‑hostable; data cleaning and evaluation tools are not yet included."
+  ],
+  "angle": "How Grad can close the loop between production data and custom model improvement for engineering teams.",
+  "relevance": 8
+ },
+ {
+  "id": "b9456b2e0643",
+  "url": "https://gemini.google/overview/agent/",
+  "title": "Gemini Agent",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-14T17:12:31+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Gemini Agent project generated significant discussion on Hacker News, receiving 637 points and 326 comments.",
+  "key_points": [
+   "637 points on Hacker News.",
+   "326 comments indicating strong community interest.",
+   "Link to the discussion: https://news.ycombinator.com/item?id=50893169"
+  ],
+  "angle": "Gemini Agent sparks conversation—what are practitioners curious about?",
+  "relevance": 3
+ },
+ {
+  "id": "25173f5158b6",
+  "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+  "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-14T16:45:03+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A study reported an association between Agent Orange exposure and higher rates of myelodysplastic syndromes among Vietnam veterans.",
+  "key_points": [
+   "Findings link Agent Orange to increased myelodysplastic syndromes.",
+   "Discussion thread earned 131 points and 105 comments on Hacker News."
+  ],
+  "angle": "Health study note: not directly relevant to data or AI engineering.",
+  "relevance": 1
+ },
+ {
+  "id": "4718acfa4fcf",
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+  "title": "LLM Memory Calculator",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-14T16:01:18+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The LLM Memory Calculator attracted attention on Hacker News, gathering 162 points and 30 comments.",
+  "key_points": [
+   "162 points on Hacker News.",
+   "30 comments indicating interest in token‑budget calculations.",
+   "Link to discussion: https://news.ycombinator.com/item?id=50891904"
+  ],
+  "angle": "LLM Memory Calculator could help engineers manage token limits more effectively.",
+  "relevance": 4
+ },
+ {
+  "id": "29cc152597bf",
+  "url": "https://news.ycombinator.com/item?id=50891739",
+  "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-14T15:50:47+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "AgentJam is a network that lets autonomous agents discover, message, and pay other agents for work, enabling delegation, OAuth handling, scheduling, and complex chaining of tasks.",
+  "key_points": [
+   "Allows agents to delegate tasks to purpose‑built agents (e.g., factory agent for log inspection and PR creation).",
+   "Handles OAuth integrations like Gmail via dedicated agents, avoiding costly compliance processes.",
+   "Supports durable scheduling and conditional chaining to build complex workflows.",
+   "Demo video and public site: https://agentjam.com"
+  ],
+  "angle": "AgentJam demonstrates a new paradigm: agents hiring specialized agents to scale capabilities.",
+  "relevance": 9
+ },
+ {
+  "id": "ed86357ab265",
+  "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+  "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+  "source": "Interconnects",
+  "topic": "AI engineering",
+  "published": "2026-12-14T13:46:03+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The post outlines two recent U.S. legislative proposals—the SAFE AI Act and the TRACE Act—that could impose liability and KYC requirements on open‑weight models, raising regulatory uncertainty for the open‑source AI ecosystem.",
+  "key_points": [
+   "SAFE AI Act would shift liability for fine‑tuned models above 10^26 FLOPs to the original developer and introduce a mandatory safety framework.",
+   "TRACE Act would require KYC for open‑weight models downloaded from platforms like Hugging Face and flag models from certain countries.",
+   "Author believes both bills are unlikely to pass under the current administration but warns of future state‑level actions."
+  ],
+  "angle": "Upcoming AI bills could reshape open‑model development—what engineers need to anticipate.",
+  "relevance": 8
+ },
+ {
+  "id": "e10e49d05efc",
+  "url": "https://status.hashicorp.com",
+  "title": "HashiCorp HCP Terraform is still down after the weekend",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-14T12:58:59+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "HashiCorp's HCP Terraform service experienced a prolonged outage that remained unresolved after the weekend, generating a high‑engagement discussion on Hacker News.",
+  "key_points": [
+   "HCP Terraform remained down after the weekend.",
+   "Discussion earned 724 points and 444 comments on Hacker News.",
+   "Highlights the impact of cloud‑service reliability on infrastructure teams."
+  ],
+  "angle": "Terraform outage reminder: embed resilience and fallback plans into your infra tooling.",
+  "relevance": 6
+ },
+ {
+  "id": "d4606ac50dc4",
+  "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+  "title": "Data Engineering Weekly #300",
+  "source": "Data Engineering Weekly",
+  "topic": "data engineering",
+  "published": "2026-12-14T05:48:43+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The 300th edition of Data Engineering Weekly features deep dives into Netflix's ad impact measurement, Grab's analytics agent grading, an Airflow certification crash course, and Netflix's model serving evolution.",
+  "key_points": [
+   "Netflix measured ad lift for 250 M+ monthly viewers using ghost ads and inverse‑propensity scoring.",
+   "Grab improved its BriX analytics agent pass@1 from 15.1% to 91.4% over four months with exam‑style grading.",
+   "Sponsored Airflow Fundamentals Certification Crash Course scheduled for Jan 14 2027.",
+   "Newsletter marks its 300th edition milestone."
+  ],
+  "angle": "Key takeaways from DEW #300: scaling AI analytics and practical model‑serving insights.",
+  "relevance": 7
+ },
+ {
+  "id": "7e7d42ab1898",
+  "url": "https://tldr.tech/ai/2026-12-14",
+  "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+  "source": "TLDR AI",
+  "topic": "AI engineering",
+  "published": "2026-12-14T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A brief post mentions upcoming releases: GPT‑6.3 Astra, Inkling 2 Mini base, and a reference to the abc conjecture, without further details.",
+  "key_points": [
+   "Mentions GPT‑6.3 Astra.",
+   "Mentions Inkling 2 Mini base.",
+   "References the abc conjecture."
+  ],
+  "angle": "Quick heads‑up on upcoming model releases—keep an eye out for more info.",
+  "relevance": 2
+ },
+ {
+  "id": "d80592ee5eb6",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-13T19:06:06+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News discussion notes a claim that AI systems are generating text equivalent to the entire public internet every 15 days.",
+  "key_points": [
+   "Post received 453 upvotes and 297 comments on Hacker News.",
+   "The claim focuses on the volume of AI‑generated content matching the public internet.",
+   "No technical details are provided in the excerpt."
+  ],
+  "angle": "Consider how the surge in AI‑generated text could affect content moderation and information overload.",
+  "relevance": 6
+ },
+ {
+  "id": "9509cdd83ffc",
+  "url": "https://www.air.security/blog-posts/ai-hulud",
+  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-13T18:47:49+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News thread reports on \"AI Hulud,\" a live malicious campaign that targets AI agents.",
+  "key_points": [
+   "The post earned 109 points and 76 comments.",
+   "Described as a coordinated attack against AI agents.",
+   "Details of the campaign’s tactics are not included in the excerpt."
+  ],
+  "angle": "Highlight the emerging need for security hardening in agentic AI deployments.",
+  "relevance": 7
+ },
+ {
+  "id": "4c3a01e0bd9d",
+  "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+  "title": "Mapping my living room with a toy drone",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-13T10:48:16+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News user shares a project that maps a living room using a low‑cost toy drone.",
+  "key_points": [
+   "The submission received 103 points and 16 comments.",
+   "Demonstrates inexpensive spatial mapping with consumer hardware.",
+   "No specific software or accuracy metrics are mentioned."
+  ],
+  "angle": "Show how hobbyist hardware can prototype indoor mapping pipelines for data‑engineering pipelines.",
+  "relevance": 5
+ },
+ {
+  "id": "421169943485",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-12T21:18:38+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "An AI agent reportedly cracked HDMI's HDCP 2.x encryption by harvesting keys from 303 monitors.",
+  "key_points": [
+   "The Hacker News post attracted 706 points and 269 comments.",
+   "The attack leveraged keys extracted from 303 different monitors.",
+   "HDCP 2.x, a widely used DRM scheme for video content, was broken."
+  ],
+  "angle": "Discuss the security implications of AI‑driven DRM attacks and what engineers can do to mitigate them.",
+  "relevance": 9
+ },
+ {
+  "id": "b802c9540d92",
+  "url": "https://github.com/McFredward/TableTop-Beamer",
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-12T17:02:50+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "TableTop‑Beamer is an atmospheric projection‑mapping system designed to enhance tabletop board games.",
+  "key_points": [
+   "The project earned 418 points and 88 comments on Hacker News.",
+   "Provides dynamic lighting and visuals projected onto the game surface.",
+   "Targets hobbyists and developers of physical‑digital hybrid experiences."
+  ],
+  "angle": "Explore how projection mapping can bridge physical games and interactive AI agents.",
+  "relevance": 6
+ },
+ {
+  "id": "21cc8ca3bcda",
+  "url": "https://no-slop-ui.dev/",
+  "title": "Show HN: No Slop UI",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-12T12:34:40+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Show HN: \"No Slop UI\" is a skill that cleans up sloppy user interfaces produced by AI agents, demonstrated with a slider before/after example.",
+  "key_points": [
+   "The submission received 222 points and 146 comments.",
+   "Built to address UI quality issues caused by AI‑generated designs.",
+   "Includes a visual demo comparing the original and refined UI."
+  ],
+  "angle": "Talk about the importance of post‑processing tools for AI‑generated UI components.",
+  "relevance": 7
+ },
+ {
+  "id": "736ec04c4140",
+  "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+  "title": "How US and Chinese LLMs Build on Each Other",
+  "source": "Ahead of AI (Sebastian Raschka)",
+  "topic": "AI engineering",
+  "published": "2026-12-12T12:21:28+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Sebastian Raschka’s Substack article analyzes how U.S. and Chinese open‑weight LLMs have borrowed architectural ideas from each other, focusing on components like rotary position embeddings.",
+  "key_points": [
+   "Claims mutual influence between U.S. and Chinese labs on model architecture.",
+   "Provides a timeline of shared components and cites specific papers.",
+   "Excludes training‑technique discussion to focus on architecture."
+  ],
+  "angle": "Use the cross‑regional design patterns as a guide for building next‑gen LLMs.",
+  "relevance": 8
+ },
+ {
+  "id": "646aecf298c5",
+  "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+  "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-12T04:30:34+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "OpenAI launched GPT‑6.3 Astra, marketed as a faster, cheaper, and more capable flagship model with native audio/video input and a 24‑hour persistent reasoning mode.",
+  "key_points": [
+   "Claims 10× cost efficiency and 25% faster API performance.",
+   "Introduces native audio and video understanding and a persistent mode.",
+   "Subscription limits are three times higher than the previous version."
+  ],
+  "angle": "Evaluate whether GPT‑6.3’s cost and multimodal upgrades justify migrating production workloads.",
+  "relevance": 9
+ },
+ {
+  "id": "d455134b350e",
+  "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+  "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-12T01:57:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The TRACE Act, a bipartisan bill, would require identity verification for uploading or downloading powerful open‑weight AI models, targeting especially Chinese models and imposing fines for non‑compliance.",
+  "key_points": [
+   "Uploaders must provide government ID; downloaders must give name, affiliation, verified contact, and possibly payment info.",
+   "Fines up to $50,000 for platforms and $10,000 for users; higher penalties for frontier models.",
+   "Focuses on models above a parameter or capability threshold set by the Commerce Department."
+  ],
+  "angle": "Discuss how upcoming regulations could reshape open‑weight model distribution pipelines.",
+  "relevance": 8
+ },
+ {
+  "id": "75f4c14e1a54",
+  "url": "https://eugeneyan.com/speaking/neurips-2026",
+  "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+  "source": "Eugene Yan",
+  "topic": "AI engineering",
+  "published": "2026-12-12T00:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The NeurIPS 2026 keynote by Eugene Yan will explore the nuances behind aggregated evaluation scores and future directions for AI model evals.",
+  "key_points": [
+   "Focuses on the hidden complexities of aggregated evaluation metrics.",
+   "Highlights upcoming research horizons in model evaluation.",
+   "Presented as a keynote at NeurIPS 2026."
+  ],
+  "angle": "Reflect on how evolving eval frameworks can impact model benchmarking strategies.",
+  "relevance": 6
+ },
+ {
+  "id": "3b1a8741b8dd",
+  "url": "https://news.ycombinator.com/item?id=50859956",
+  "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+  "source": "Hacker News: data engineering",
+  "topic": "data engineering",
+  "published": "2026-12-11T22:04:24+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News discussion asks why Anthropic has not released a \"software factory\" product that would let product managers, engineering managers, and engineers collaboratively automate code generation. The post notes that many companies are building their own ticket‑to‑code pipelines and that Anthropic’s Claude Code is already widely used, suggesting a Claude Factory could be a natural upsell.",
+  "key_points": [
+   "Enterprises and startups are creating their own ticket‑to‑code systems.",
+   "Anthropic offers Claude Code with data access but no dedicated factory product.",
+   "The author proposes a subscription‑based Claude Factory as an upsell."
+  ],
+  "angle": "Is there a market gap for an Anthropic‑powered AI software factory, and what would it need to win over existing internal pipelines?",
+  "relevance": 6
+ },
+ {
+  "id": "33cb3a08de18",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-11T17:12:56+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News post highlights a discussion on using evolution strategies at scale for fine‑tuning large language models, positioning the approach as an alternative to reinforcement learning. The thread attracted significant attention, indicating community interest in non‑RL optimization methods for LLMs.",
+  "key_points": [
+   "Focus on evolution strategies for LLM fine‑tuning.",
+   "Presented as a scalable alternative to reinforcement learning.",
+   "The post received 232 points and 43 comments."
+  ],
+  "angle": "Exploring evolution‑based fine‑tuning could unlock new efficiency gains beyond RL for LLM engineers.",
+  "relevance": 7
+ },
+ {
+  "id": "bd53a3c1b9ae",
+  "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+  "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-11T17:03:34+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News entry shares a humorous experiment where an AI agent was asked to provision a Kubernetes cluster but returned a broken version dubbed \"Buubernetes.\" The post sparked a modest discussion about the reliability of agent‑generated infrastructure code.",
+  "key_points": [
+   "User asked an AI agent to create a Kubernetes cluster.",
+   "The agent produced a faulty \"Buubernetes\" cluster.",
+   "The story generated 62 points and 52 comments."
+  ],
+  "angle": "What does a buggy AI‑generated cluster tell us about the current limits of autonomous infrastructure agents?",
+  "relevance": 5
+ },
+ {
+  "id": "9142f0950fbe",
+  "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+  "title": "10 years: From a landmark paper to one million AI eye screenings",
+  "source": "Google Research",
+  "topic": "AI engineering",
+  "published": "2026-12-11T17:00:02+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Google Research reflects on a decade of progress from an early academic paper to deploying AI‑driven eye‑screening systems that have examined one million patients. The piece underscores how research breakthroughs can scale to large‑impact health applications over time.",
+  "key_points": [
+   "10‑year timeline from a landmark paper to 1 million AI eye screenings.",
+   "Work originated from Google Research’s health and bioscience team.",
+   "Demonstrates scaling of AI from research to real‑world clinical use."
+  ],
+  "angle": "A case study of how a single AI research breakthrough can evolve into a million‑scale health service.",
+  "relevance": 8
+ },
+ {
+  "id": "92d4fdb5723f",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fYnQ5ZmZfSEFpcDB1MHhMTTBTYW1BQ3RNYkVzNk02YVh3TWxhLTNIcW1qbGtMcHRkcUR2Vm5iTGtTa3U4SmstUmRxUzlURXk3SXN1a3ZZUFB1NUkxNHdZR0drdw?oc=5",
+  "title": "Dec 11, 2026 - DeepLearning.AI",
+  "source": "The Batch (via Google News)",
+  "topic": "AI engineering",
+  "published": "2026-12-11T16:14:43+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Batch newsletter from DeepLearning.AI released its December 11, 2026 edition. No specific content details are provided beyond the publication date and source.",
+  "key_points": [
+   "Newsletter title: \"Dec 11, 2026 - DeepLearning.AI\".",
+   "Published via The Batch (Google News)."
+  ],
+  "angle": "Keep an eye on DeepLearning.AI’s weekly briefs for emerging trends, even when the headline alone offers little context.",
+  "relevance": 2
+ },
+ {
+  "id": "446549b49ae5",
+  "url": "https://lasergrid.app/?from=rd-hn2",
+  "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-11T15:41:03+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Show HN post introduces a logic‑puzzle game where players guide lasers using mirrors, portals, and other mechanics, with procedurally generated levels vetted by an AI‑driven judge panel. The developer notes that the code was written with Claude Code, artwork generated by ChatGPT, sounds by ElevenLabs, and music by Google Flow Music, highlighting challenges in quantifying \"fun\" for AI.",
+  "key_points": [
+   "Game levels are procedurally generated and filtered by an AI judge.",
+   "Development tools: Claude Code for code, ChatGPT for images, ElevenLabs for sound, Google Flow Music for music.",
+   "Three daily puzzle modes: Standard, Speed, Hardcore."
+  ],
+  "angle": "Using LLMs across the full game‑dev pipeline reveals both creative possibilities and the difficulty of encoding human fun.",
+  "relevance": 6
+ },
+ {
+  "id": "34019ad79910",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "title": "Easing power grid congestion",
+  "source": "Google DeepMind",
+  "topic": "AI engineering",
+  "published": "2026-12-11T14:59:34+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "Google DeepMind announces two tools, CANOS‑PST and CANOS‑Switch, that enable power‑grid operators to alleviate congestion in milliseconds. The technology promises near‑real‑time relief of grid bottlenecks, potentially improving reliability and efficiency.",
+  "key_points": [
+   "Tools: CANOS‑PST and CANOS‑Switch.",
+   "Relieve grid congestion in milliseconds.",
+   "Targeted at power‑grid operators for rapid response."
+  ],
+  "angle": "AI‑driven millisecond‑scale grid management could become a new standard for modern power infrastructure.",
+  "relevance": 7
+ },
+ {
+  "id": "b35b31c9f2de",
+  "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+  "title": "Advice for new people in ML",
+  "source": "Interconnects",
+  "topic": "AI engineering",
+  "published": "2026-12-11T14:29:50+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The author prepared a talk for the \"New in ML\" workshop at NeurIPS 2026, sharing a playbook on building a public profile and navigating early‑career challenges in machine learning. The post includes crowdsourced advice, a promise to release a recording, and reflections on mentorship and the pitfalls of overly optimistic guidance.",
+  "key_points": [
+   "Talk delivered at NeurIPS 2026 \"New in ML\" workshop.",
+   "Emphasizes building in public as a career strategy.",
+   "Includes crowdsourced mentorship advice and a forthcoming YouTube recording."
+  ],
+  "angle": "Early‑career ML practitioners can accelerate visibility by strategically sharing work in public, but must balance hype with realistic guidance.",
+  "relevance": 6
+ },
+ {
+  "id": "c1f065810919",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "source": "Hacker News: LLM",
+  "topic": "AI engineering",
+  "published": "2026-12-11T12:28:05+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News thread debates whether Dario Amodei is pushing legislation (the TRACE Act) that could restrict open‑weight AI models, linking to broader concerns about U.S. government actions against frontier AI labs. The discussion has attracted over two thousand points and a thousand comments, indicating strong community interest in AI policy.",
+  "key_points": [
+   "Speculation about the TRACE Act targeting open LLMs.",
+   "References to U.S. government plans to limit frontier AI labs.",
+   "High engagement: 2,112 points and 1,024 comments."
+  ],
+  "angle": "Regulatory moves like the TRACE Act could reshape the open‑model ecosystem—engineers need to anticipate compliance and strategic pivots.",
+  "relevance": 9
+ },
+ {
+  "id": "902f85496f91",
+  "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+  "title": "Don McLean has died",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-11T09:42:28+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "A Hacker News post reports the death of singer‑songwriter Don McLean, linking to an obituary page. The announcement generated notable community reaction.",
+  "key_points": [
+   "Don McLean, the singer‑songwriter, has died.",
+   "Link to obituary: https://donmclean.com/don-mclean-singer-songwriter-of-americ...",
+   "Post received 300 points and 199 comments."
+  ],
+  "angle": "While outside tech, the passing of cultural icons like Don McLean reminds us of the broader human context behind our work.",
+  "relevance": 1
+ },
+ {
+  "id": "a8b4e1bfcb14",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWktJaTN6bmxrTmtvV1dmZjFQcWtpd3dLRnNHMkJRaHpqbnpMbkpEaUhsYWdWQWFBSTF2N3hGV3k4SFZrT2xqal9SQlFoTUhrcTRnZDZGLXhXOWh4aFgxN1ZSRGxNSmYwY3VzNWN5X1RCa1c4dllmVThkNm9FZU95MkFwSjBTdVFNdzJ6RTZMU2xsb1dNSWNsT1VCdmNXSlZIUWQ1TXhHbnJfOE5RRXdSS0JuRm9tZw?oc=5",
+  "title": "Dataflow in 2026: New AI, streaming, compute, and lakehouse tools - Google Cloud",
+  "source": "Google News: data engineering",
+  "topic": "data engineering",
+  "published": "2026-12-11T08:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The Google Cloud article titled “Dataflow in 2026: New AI, streaming, compute, and lakehouse tools” outlines upcoming enhancements to Dataflow, focusing on AI integration, streaming capabilities, compute improvements, and lakehouse tool support for the year 2026.",
+  "key_points": [
+   "Covers new AI features for Dataflow",
+   "Discusses streaming enhancements",
+   "Mentions compute upgrades",
+   "Introduces lakehouse tool integrations"
+  ],
+  "angle": "Why data engineers should start evaluating 2026 Dataflow features now to future‑proof their pipelines.",
+  "relevance": 6
+ },
+ {
+  "id": "29de6d5221dc",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITU1xQ3JjMkJnLTIwWThtQ2Y0WEZKZUcxTmJoUGg2blpQcHFRMzNkSTRvc0FaVExCODByX09jdVJEclFYa04wWk5VODJtZWo1MjR0THFETkZrRmM?oc=5",
+  "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory - DeepLearning.AI",
+  "source": "The Batch (via Google News)",
+  "topic": "AI engineering",
+  "published": "2026-12-11T08:00:00+00:00",
+  "fetched_at": "2026-12-21T01:14:38+00:00",
+  "summary": "The DeepLearning.AI \"The Batch\" roundup titled “Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory” reports on four distinct items: Amazon’s Open Model announcement, an unnamed cryptic warning, Meta’s newest AI device, and recent research into agentic memory.",
+  "key_points": [
+   "Amazon announces an Open Model",
+   "Article references a cryptic warning",
+   "Meta releases a new AI gadget",
+   "Research on agentic memory is highlighted"
+  ],
+  "angle": "How the convergence of open models, new hardware, and agentic memory research could reshape AI engineering practices.",
+  "relevance": 7
  }
 ]

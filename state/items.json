@@ -25,9 +25,17 @@
   "source": "Data Engineering Weekly",
   "topic": "data engineering",
   "published": "2026-12-14T05:48:43+00:00",
-  "content": "Editor’s Note: We reached the 300th edition!! Today we reached another big milestone. 300th edition of Data Engineering Weekly. What started as a fun bar conversation led to 300 editions of newsletter curation. Data Engineering Weekly gives me great joy as I read about immensely talented engineers across the globe. Every week, I enjoy reading and learning from the best in the industry. It’s a great opportunity to learn the underlying patterns and guess what the future holds. I wrote about it last week, starting with The Unforgiving Consumer . I feel 2027 will be the defining year in data engineering, as we question many standards we set in the past, and I’m excited to learn more with you. Netflix: To Catch an Uplift: Measuring the Impact of Ads on Netflix Netflix writes about embedding ghost ads into its live auction for 250M+ monthly ad viewers, powering inverse-propensity Brand Lift and CAPI Conversion Lift. MurmurHash3 splits traffic while post-bid enforcement withholds winning ads from control, serves runner-up bids, and logs ghost impressions, keeping SRM near 0% across most experiments. https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d Grab: Part 1 - Grading an analytics agent like an exam Scaling reliable AI analytics turns evaluation into an engineering contract, pairing human guardrails against test leakage with diagnostics that balance cost and accuracy. Grab writes about grading its BriX fulfilment analytics agent like an exam, lifting pass@1 correctness from 15.1% to 91.4% over four months. Analysts enforce answer contracts, route failures to owners, approve diffs to stop overfitting, and A/B test nested routers with a five-axis radar, cutting median tokens by 28%. https://engineering.grab.com/part-1-grading-an-analytics-agent Sponsored: Apache Airflow® Fundamentals Certification Crash Course Become a certified Airflow expert! Airflow expert Marc Lamberti is hosting a fast-track Airflow Fundamentals Certification Crash Course on January 14, 2027 at 12pm ET / 5pm GMT. By attending, you’ll: - Learn Airflow fundamentals, from architecture to running pipelines - Prepare for the official Airflow certification exam with expert guidance - Receive a discount code for a free Airflow 3 Fundamentals certification exam ($150 value) https://www.astronomer.io/events/webinars/airflow-certification-crash-course-video Netflix: Inference in Netflix’s Model Serving: From Classical ML to LLMs Netflix writes about migrating its 1M RPS model serving platform from in-process JVM execution to a unified inference service. The service pairs KServe V2 and OpenAI APIs with Triton, vLLM, and one control plane, handling 130 RPS at 2.3s p99 versus 89 RPS and 7.9s under JNI. https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1 Pinterest: Building an internal data science agent at Pinterest Enterprise analytics agents earn adoption through workflow scaffolding rather than model choice, pairing compounding institutional knowledge with code guardrails and living documents. Pinterest writes about building Dash, an internal data science agent serving 350+ employees across web, Slack, MCP, and cron jobs over warehouse SQL and Python. Combining shareable skills, GitHub repos, and query-history profiles with visible SQL and self-updating docs drives 88% first-pass accuracy, reaching 100% with custom context. https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4 Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Moving petabytes across clouds requires removing proxy machines and pairing content-addressable deduplication with dynamic concurrency that respects destination file-rate limits. Hugging Face writes about hf-s3ream, an open-source CLI and Space that streams S3 data directly into its Storage Buckets across parallel in-memory jobs. Using Xet chunk uploads and an adaptive planner, it copies 1,017 TiB (11.7M files) in under six hours for less than $1 per TiB of jobs. https://huggingface.co/blog/hf-s3ream Harshit Chouhan: Semantic Layer Architecture for Enterprise AI: Compilation, Join-Path Proof, and Compile-Time Governance Passive catalogs and static BI metrics leave AI agents guessing relationships, whereas executable ontologies turn analytics from probabilistic retrieval into compile-time verification. The author writes about a seven-phase semantic compiler over a versioned knowledge graph that proves join paths, solves constraints, and enforces policies before generating SQL. Pairing four-layer search with autonomous drift detection resolves intent in under 80 ms (p99) and blocks 23% of invalid AI queries before they hit warehouse compute. https://medium.com/@Harshit_Chouhan/semantic-layer-architecture-for-enterprise-ai-compilation-join-path-proof-and-compile-time-1240c7b69c56 Groww: Engineering Real-Time Features at Scale: State, Reliability and Performance Real-time feature stores break at infrastructure seams rather than aggregation logic, requiring explicit design across batch-stream handoffs, object storage semantics, and query-level observability. Groww writes about hardening its Spark Structured Streaming pipeline using 36-hour windows with 12-hour overlaps and one-hour watermarks to bridge late batch runs. Pairing abortable MinIO checkpoints with Kafka backpressure and StreamingQueryListener metrics cuts storage costs, protects state recovery, and tracks lag per feature group. https://tech.groww.in/engineering-real-time-features-at-scale-state-reliability-and-performance-f284a1f734c5 QuintoAndar: Inside Tars, QuintoAndar’s Data Agent Data agents expose catalog debt, turning agentic discovery into a FAIR governance loop that separates table routing from KPI contracts behind CI evals. QuintoAndar writes about Tars, an assistant in Cursor and Claude answering 9,000 monthly questions via DataHub GraphQL and Trino under user",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The 300th edition of Data Engineering Weekly features deep dives into Netflix's ad impact measurement, Grab's analytics agent grading, an Airflow certification crash course, and Netflix's model serving evolution.",
+  "key_points": [
+   "Netflix measured ad lift for 250 M+ monthly viewers using ghost ads and inverse‑propensity scoring.",
+   "Grab improved its BriX analytics agent pass@1 from 15.1% to 91.4% over four months with exam‑style grading.",
+   "Sponsored Airflow Fundamentals Certification Crash Course scheduled for Jan 14 2027.",
+   "Newsletter marks its 300th edition milestone."
+  ],
+  "angle": "Key takeaways from DEW #300: scaling AI analytics and practical model‑serving insights.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "027d7df8ea48": {
   "id": "027d7df8ea48",
@@ -396,9 +404,15 @@
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-15T00:43:12+00:00",
-  "content": "Real-time speed, real-world results: What’s new in Lakehouse//RT Databricks",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Databricks released a brief update titled “Real‑time speed, real‑world results: What’s new in Lakehouse//RT,” highlighting recent performance enhancements and production use cases for its real‑time lakehouse offering.",
+  "key_points": [
+   "Databricks announced new features for its Lakehouse//RT product",
+   "Focus on real‑time speed improvements and real‑world result case studies"
+  ],
+  "angle": "Databricks' Lakehouse//RT upgrades promise sub‑second analytics—how to leverage them.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "a8b4e1bfcb14": {
   "id": "a8b4e1bfcb14",
@@ -407,9 +421,17 @@
   "source": "Google News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-11T08:00:00+00:00",
-  "content": "Dataflow in 2026: New AI, streaming, compute, and lakehouse tools Google Cloud",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Google Cloud article titled “Dataflow in 2026: New AI, streaming, compute, and lakehouse tools” outlines upcoming enhancements to Dataflow, focusing on AI integration, streaming capabilities, compute improvements, and lakehouse tool support for the year 2026.",
+  "key_points": [
+   "Covers new AI features for Dataflow",
+   "Discusses streaming enhancements",
+   "Mentions compute upgrades",
+   "Introduces lakehouse tool integrations"
+  ],
+  "angle": "Why data engineers should start evaluating 2026 Dataflow features now to future‑proof their pipelines.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "290d83357593": {
   "id": "290d83357593",
@@ -436,9 +458,17 @@
   "source": "MotherDuck Blog",
   "topic": "data engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "The 7 Circles of Search: From simple keyword matching to semantic search and LLM reranking in DuckDB and MotherDuck. We're so used to Googling something or just asking our AI friend, that we forget sometimes how hard searching is. It is for the most part a solved problem, but it doesn't mean you don't have to do anything. Search is still the foundation for a lot of software, including your AI sidekick. Understanding search can mean the difference between making your app, dashboard or query feel snappy, fast and like it understands you or making you want to smack your keyboard in two. Here's a recent personal search frustration: I was looking for a data source in our Airflow UI, not finding it, spending 10 minutes trying to find it, only to realize that the Airflow UI search does not find source_name when the item is called ingest_source_name . Luckily, these days it doesn't take much to set up a search that understands that removing whitespace is the same as stripping spaces or trimming strings. Building a search engine for the DuckDB documentation Imagine we're building a SQL agent that needs to look up DuckDB functions. How do we make sure it finds trim when someone asks how to remove whitespace? Let's descend through the seven circles of ~~hell~~ search together. To begin, let's keep things simple, but interesting. We'll load the DuckDB 2.0 SQL reference as a table and search through each line of the documentation. All the DuckDB documentation is on Github, so we can easily find all markdown files in the 2.0/sql folder by querying the Github API. If you'd like to run this on a schedule, you can use Flights , MotherDuck's runtime for data pipelines. SET VARIABLE urls = ( SELECT list('https://raw.githubusercontent.com/duckdb/duckdb-web/main/' || t.path ORDER BY t.path) FROM ( SELECT unnest(tree) AS t FROM read_json( 'https://api.github.com/repos/duckdb/duckdb-web/git/trees/main?recursive=1', maximum_object_size = 100000000 ) ) WHERE t.type = 'blob' AND t.path LIKE 'docs/2.0/sql/%.md' ); CREATE OR REPLACE TABLE duckdb_docs_pages AS SELECT replace(filename, 'https://raw.githubusercontent.com/duckdb/duckdb-web/main/', '') as filepath, split(filename,'/')[-1] filename, content FROM read_text(getvariable('urls')); CREATE OR REPLACE TABLE duckdb_docs_pages_preprocessed AS select hash(coalesce(filename,unnest(split(content, E'\\n')))) id, filepath, filename, unnest(split(content, E'\\n')) as line, generate_subscripts(split(content, E'\\n'), 1) AS line_num from duckdb_docs_pages There will be a lot of value in proper pre-processing of the text, but for now we'll do some light pre-processing to start: nothing more than naively splitting by line. Circle 1: Pattern matching with LIKE and ILIKE Once that's loaded, we can start with our first circle of search: a simple LIKE . Nothing wrong with that when you know what you're looking for, but if you don't, life can get hard very quickly. select filepath, line, line_num from duckdb_docs_pages_preprocessed, where line ilike '%whitespace%' limit 10 filename line line_num literal_types.md Note that implicit concatenation only works if there is at least one newline between the literals. Using adjacent string literals separated by whitespace without a newline results in a syntax error: 1 literal_types.md Consecutive single-quoted string literals separated only by whitespace that contains at least one newline are implicitly concatenated: 2 keywords_and_identifiers.md \"* Identifiers can be quoted using double-quote characters (`\"\"`). Quoted identifiers can use any keyword, whitespace, or special character, e.g., `\"\"SELECT\"\"` and `\"\" § ¶ \"\"` are valid identifiers.\" 1 keywords_and_identifiers.md * They cannot contain whitespaces (including tabs and newline characters). 2 However, searching for trim instead of whitespace gives us a totally different view: filename | line | line_num text.md | **Example 2** | `trim('>>>>test<<', '><')` | 1 text.md \"| **Example 1** | <code class=\"\"language-plaintext highlighter-rouge\"\">trim('&nbsp;&nbsp;&nbsp;&nbsp;test&nbsp;&nbsp;')</code> |\" 2 text.md \"#### `trim(string[, characters])`\" 3 text.md | **Example 2** | `rtrim('>>>>test<<', '><')` | 4 text.md \"| **Example 1** | <code class=\"\"language-plaintext highlighter-rouge\"\">rtrim('&nbsp;&nbsp;&nbsp;&nbsp;test&nbsp;&nbsp;')</code> |\" 5 You can see how this can quickly get out of hand. Sure we can advance a little deeper into circle one by using a regex match or multiple LIKE statements, but eventually this approach won't cover our needs. Circle 2: Fuzzy matching One of the first issues we run into with search is typos. Maybe you type DukkDB instead of DuckDB , it happens to the best of us. There are a few search algorithms built into DuckDB that can solve this problem for us by measuring the displacement of letters in the word. This works great for simple, short search queries, but performance quickly degrades over longer stretches of text. Jaro-Winkler and Levenshtein are the two most common. Jaro-Winkler returns a similarity between 0 and 1, whereas Levenshtein returns the number of characters that need to be changed to match the two strings. SET VARIABLE search_query = 'DukkDB'; select line, jaro_winkler_similarity($search_query, line) jw, levenshtein($search_query, line) lev, line_num from duckdb_docs_pages_preprocessed where jaro_winkler_similarity($search_query, line) > 0.6 order by jw desc Thinking of this as \"How many characters need to be changed?\" shows you immediately that these types of text searches are great for identifying typos in function names, but not so great for matching a name to a full line of text. For example DETACH db; is a closer match (8 changes) to Duck db than for example DuckDB 2.0 has the following limitations: (36 changes). When we change the dataset to a dictionary however, it becomes great for lookups. Let's say we use the duckdb_functions table. We can butcher the function name and still get the intended function: select distinct function_name, ja",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The MotherDuck blog outlines how to build a layered search system for AI agents using DuckDB, covering everything from simple keyword matching to semantic search and LLM reranking, with a practical example loading DuckDB documentation via the GitHub API.",
+  "key_points": [
+   "Introduces the \"7 Circles of Search\" framework.",
+   "Demonstrates loading DuckDB 2.0 SQL docs via GitHub API.",
+   "Shows use of DuckDB, Flights runtime, and LLM reranking for AI sidekick search.",
+   "Emphasizes the impact of search quality on user experience."
+  ],
+  "angle": "Leverage DuckDB to give your AI agents fast, semantic search over documentation.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "3b1a8741b8dd": {
   "id": "3b1a8741b8dd",
@@ -447,9 +477,16 @@
   "source": "Hacker News: data engineering",
   "topic": "data engineering",
   "published": "2026-12-11T22:04:24+00:00",
-  "content": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers, engineering manager and engineers can use collaboratively to automate the engineering process? They must be working on something like this and they could win a lot of people over. Most companies are already bought into Claude Code with access to all of their data. Subscribing to the Claude Factory would be an easy upsell if it works well enough. [110 points, 142 comments on HN: https://news.ycombinator.com/item?id=50859956]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News discussion asks why Anthropic has not released a \"software factory\" product that would let product managers, engineering managers, and engineers collaboratively automate code generation. The post notes that many companies are building their own ticket‑to‑code pipelines and that Anthropic’s Claude Code is already widely used, suggesting a Claude Factory could be a natural upsell.",
+  "key_points": [
+   "Enterprises and startups are creating their own ticket‑to‑code systems.",
+   "Anthropic offers Claude Code with data access but no dedicated factory product.",
+   "The author proposes a subscription‑based Claude Factory as an upsell."
+  ],
+  "angle": "Is there a market gap for an Anthropic‑powered AI software factory, and what would it need to win over existing internal pipelines?",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "c8f82caec708": {
   "id": "c8f82caec708",
@@ -907,9 +944,17 @@
   "source": "Latent Space",
   "topic": "AI engineering",
   "published": "2026-12-15T21:51:03+00:00",
-  "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira . Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters 00:00 How Harbor became the standard for agent evals 00:37 Manifest 01:20 Evals 301 01:40 Jira by Atlassian 02:33 Alex Shaw introduces Manifest 03:43 Harbor takes off 04:24 From SWE-bench patches to terminal agents 06:46 Inside a Harbor task 11:08 Why Terminal-Bench keeps getting harder 16:30 A math task in Harbor Hub 20:30 Testing the grader by asking agents to cheat 26:00 Turning taste into a writing rubric 31:00 How teams use evals to build software 34:36 Sharing tasks and comparing runs in Harbor Hub 39:39 What makes a good eval task? 42:59 Picking a model without running every combination 45:30 Who Manifest is hiring 49:00 How the founders met 53:22 Disclosure — swyx invested in Manifest 54:14 500T tokens a week at recording, 600T+ at launch 55:13 When to post-train",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Harbor, developed by Manifest, has become the de‑facto benchmark platform for AI agent evaluations, with a recent $60 million seed round and token usage exceeding 500 trillion tokens per week. The episode details Harbor’s task workflow, cost structures, and the scale of token spend in modern eval pipelines.",
+  "key_points": [
+   "Harbor is used by university labs and frontier research teams.",
+   "Manifest raised a $60 M seed round and opened Harbor Hub to the public.",
+   "Harbor processes 500–600 trillion tokens per week.",
+   "A single high‑quality eval task costs $3 K–$10 K; overall token spend can reach $400 M per week."
+  ],
+  "angle": "How Harbor’s scaling and cost model reshape agent evaluation strategies.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "4ce22417a00c": {
   "id": "4ce22417a00c",
@@ -918,9 +963,17 @@
   "source": "Latent Space",
   "topic": "AI engineering",
   "published": "2026-12-15T07:03:53+00:00",
-  "content": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram . The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2 , at similar accuracy. A brief history of codex Computer Use: AI Twitter Recap Top Story: OpenAI Skydive launch, real-time voice-driven computer use What happened On Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature. Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream ( @gdb , @BorisMPower ) tagged \"Use your computer at the speed of thought\" . @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post ( @OpenAI , ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it ( @OpenAI ): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration ( @OpenAIDevs ): Skydive also ships in the Codex desktop app. You can interrupt mid-action by voice or text. Developer examples include digging through a cloud console, testing a local build and navigating unfamiliar tools. Availability ( @OpenAI , @OpenAIDevs , docs ): macOS only. ChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users everywhere. Windows and the excluded regions are promised \"soon.\" Press framing. Bloomberg's @markgurman : Altman likens Skydive to the next input paradigm after multi-touch, with control at \"human or faster than human\" speed. Also covered by Axios and The Rundown (\"over 10x faster than the company's old computer use\"). Accessibility demo. OpenAI's most-amplified clip ( @OpenAI , 8.7K) features comedian Steve Way, who lost keyboard use after an injury, editing video in Adobe Premiere by voice alone ( @TheRundownAI ). His quote: \"If I had this when my body started to decline, I would not have had all the mental anguish.\" Technical details Latency claims (vendor-reported). Response time is 17× faster on the Default tier and 26× faster on the Fastest tier than the same model using existing ChatGPT computer use ( @scaling01 , quoting OpenAI). Perception pipeline. Skydive no longer takes individual screenshots; it consumes a live video stream . This aligns with OpenAI's GPT-6.3 claim that models now perceive motion and sound in video end-to-end ( @hqmank ). Transport and speed: Transport is WebRTC ( @juberti ). A reaction-time test shows Skydive beating the human median of 273 ms ( @juberti ). It plays piano with every note generated live ( @juberti ). Underlying model. Per the livestream, Skydive runs on a fast continuous-streaming model based on 6.1 Terra . Fast mode reaches ~300 clicks per minute ( @giffmana ). Credited work. Research lead @markchen90 credits \"a ton of work\" on seeing and hearing well, and on making models efficient enough to keep up with users. @teortaxesTex attributes it to OpenAI's multimodality plus token-efficiency work. Other references. OpenAI's product post is at openai.com/index/meet-skydiv… ( @juberti ). OpenAIDevs also published an X article the same afternoon. Prior state of the field. Six months ago, computer use was considered \"so slow\" that people argued a new training paradigm was needed ( @swyx ). Independent tests (vs. official demos) Vals AI Minecraft livestream ( @ValsAI ): \"GPT Skydive (6.1 Terra)\" is trying to beat the game. The bar to clear is GPT-6 Astra's best run: a blaze farm, 6 blaze rods and 3 ender pearls before a creeper destroyed its chest. Notable moments: Threw an egg to lure an iron golem toward its tower and killed it ( @ValsAI ). Clutched a lava fall with a water bucket ( @ValsAI ). Later got spawn-trapped by mobs at night ( @scaling01 ). ThursdAI live session with @petergostev and Alex Volkov surfaced mixed results: Told to win at GeoGuessr, it opened Google. It explained a drawing by typing the answer into ElevenLabs and pressing play. Asked to circle the \"more handsome\" person on a video call, it put its reason in writing ( 2/7 ). Asked to flag Alex's \"um\"s, it initially picked the wrong person. 13 minutes later it was transcribing Peter while still catching Alex's filler words ( 3/7 ). User demos: @reach_vb had Skydive record, lightly edit and post a demo video. @nicdunz had it play Minecraft, produce a timelapse and write the post. Reactions: supportive OpenAI staff: @sama : \"when it works well you feel like a superhero.\" @gdb : \"human-first way of working with technology,\" \"one of the most delightful AI moments for … early testers\"; later \"for unlocking human potential and empowerment\" . @ aidan_clark : \"Computer Use is effectively solved.\" @BorisMPower : most shocking experience since the first voice-to-voice mode. @reach_vb : most \"AGI-pilled\" since the Codex app; the model starts before you finish talking. Others: @jxnlco \"moved to tears,\" @stevenheidel , @AriX , @npew (\"digital Jarvis\"), @arunv30 . Team credit went to @AriX and @k",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "OpenAI released Skydive, a macOS‑only ChatGPT/Codex mode that streams live desktop video and audio to the model, delivering 10‑26× faster task execution and allowing users to control their computer by voice or text.",
+  "key_points": [
+   "OpenAI launched Skydive for macOS, enabling voice‑driven real‑time computer use",
+   "Achieves 10‑26× speedup (17× default, 26× fastest)",
+   "Streams live video and audio to the model",
+   "Available to ChatGPT Pro users (excluding EEA, UK, Switzerland) and Business Premium; Windows coming soon"
+  ],
+  "angle": "Leverage Skydive’s real‑time agent to automate desktop workflows at near‑human speed",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "646aecf298c5": {
   "id": "646aecf298c5",
@@ -929,9 +982,16 @@
   "source": "Latent Space",
   "topic": "AI engineering",
   "published": "2026-12-12T04:30:34+00:00",
-  "content": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts it has delivered: View post on X ↗ The full details are below — unlike some looksmaxxers , we would not go so far as to say that it has fully closed the gap with Gemini and Claude, but it has come a long long way, and even if the benchmarks are mostly just equalizing, the new features, from the 10x cost efficiency ( visualized here ): View post on X ↗ to the native audio: View post on X ↗ and native video understanding: View post on X ↗ While reviews are mixed on the new Persistent Mode, it takes a bit of relearning vs the old /goal: the new Long-running work guide is worth a read - On OpenAI’s KernelGen 1P , which asks Astra to write fast, correct kernels for custom AI hardware, going from max effort to persistent took it from 60.8% to 76.5% . Well done, and happy birthday OpenAI. AI Twitter Recap Top Story: GPT-6.3 Astra Launch and Reviews OpenAI shipped GPT-6.3 Astra on its 11th anniversary, a few weeks after a poorly received GPT-6.2 Astra. The release combines near-frontier benchmarks, much lower cost per task, native audio/video input, a 24-hour \"persistent reasoning\" mode, and 3x subscription limits. Launch timing: A leaker with a strong track record called the release that morning and said it would be \"just\" Astra, not 6.3 Sol ( @kimmonismus ). Persistent reasoning surfaced in the app first ( @kimmonismus ). The model then appeared on Azure ( @synthwavedd , @kimmonismus ) and the API ( @synthwavedd , @testingcatalog ) before the official post ( @OpenAI ). It went out at 11:11 on Dec 11, OpenAI's 11th birthday ( @stevenheidel ). Positioning: OpenAI calls it its \"new flagship model for coding, professional work, and design\" and its \"fastest frontier model to date\" ( @OpenAIDevs ). Availability: Rolling out to Plus, Pro, Business, Enterprise and Edu in ChatGPT and Codex, and in the API at 6.2 pricing ( @OpenAIDevs ). Framed as a correction: Altman said \"clearly there was stuff people didn't like about 6.2\" ( The Information via @jemimacmcevoy ) and \"Please forgive us for the last model\" ( @sama ). Mark Chen said there is \"a lot more low hanging fruit\" left for the next release ( @markchen90 ). Usage and pricing: 3x Astra usage on Plus, Pro and Business versus 6.2 on the same plan ( @sama ). API is 25% faster with unchanged pricing ( @reach_vb ). Usage limits were reset by 8pm PST ( @thsottiaux ). New persistent mode: It replaces effort levels and lets the model work on a single task for up to 24 hours ( @ArtificialAnlys ). Noam Brown said it runs longer \"but it leads to better outputs\" ( @polynoamial ). Native audio/video understanding: Willdepue called it \"4o vision complete\" ( @willdepue ). Official Specs and Claims (Vendor-Reported) Pricing: $8 input / $40 output per 1M tokens. Cached input $0.40/1M; cache write $10/1M (30-min) or $20/1M (12-hour) ( @TheTuringPost ). Above 272K input tokens the whole request is billed at $16/$60, i.e. 2x input and 1.5x output ( @ArtificialAnlys ). Context: 1M-token context window, 128k max output ( @ValsAI ). OpenAI-reported numbers ( @kimmonismus summary , @reach_vb ): Terminal-Bench 4.1: 67.3%, vs 65.8% for Claude Fable 5.2 and Opus 5.5, and 61.2% for Gemini 4 Neon. Terminal-Bench cost per task: $4.40 for Astra vs $49.98 for Fable. Code Migration: 89.6% vs 85.8% for Fable. Unsolved math research problems: 78.5% in persistent mode with 24h per problem, vs 67.3% at max effort. Reviewers preferred 6.3's websites over 6.2's about 4 out of 5 times. LVBench: better accuracy at ~20x lower cost per answer. Audio/video architecture ( @OpenAIDevs , details ): Audio is ingested directly as tokens. Video encodes consecutive frames jointly, using fewer tokens than per-frame processing. The model can revisit specific moments at a higher frame rate or inspect individual frames at higher resolution. Audio output includes speaker labels, word-level timestamps, and recognition of background sounds and tone shifts. Available in Codex, the Responses API and the Agents API ( @OpenAIDevs ). Ergonomics: Billed as \"a better collaborator—it communicates clearly, uses your context effectively.\" The team is explicitly asking whether it \"gets you\" better ( @ericmitchellai ). A team member stresses that outputs are much easier to read ( @vcubingx ). Launch video: The model made its own launch video ( @sama , @OpenAIDevs with @dkundel ). Unreleased model hint: In OpenAI's Mazda crash-can engineering post, an unreleased OpenAI model went from 0.26 to 0.52 on unseen simulation tasks while Astra stayed at ~0.21–0.25 ( ThursdAI ). Independent Evals Artificial Analysis: #2 on the Intelligence Index at 64, behind Fable 5.2 (65) and ahead of Gemini 4 Neon (62); +2 over 6.2 ( @ArtificialAnlys ). Cost: $6.13 per task at max vs $26.54 for Fable, using ~6x fewer output tokens. Four of its effort levels sit on the cost Pareto frontier. Strengths: Leads Terminal-Bench-Science 0.1 at 83%. AA-Briefcase Elo rises 113 to 1755, the highest of any non-Anthropic model. FrontierCode-AA 2.0 is 48%, 1 point behind Fable. Codex+Astra scores 55 on the Coding Agent Index (+2). Personality: Warmth moves from the 63rd to the 81st percentile and Imagination from the 59th to the 83rd, with low slop. Regressions: AA-Omniscience hallucination rate rises 5 points to 64%, vs 59% for Fable. AutomationBench-AA slips 1 point to 76%. Persistent mode: Scores 63, between xhigh and max, at 3x the cost of max. Per-eval breakdown: CritPt v2 hard 72% vs Fable 77%; HLE-Diamond 74% vs 80%; AutomationBench 76% vs Neon 79% ( breakdown ). AA-Robotics v0.1: 96, the highest AA has measured, +17 over 6.2 (79). Over the 14 weeks since GPT-6 Astra, the family gained +27 while time per task fell from 32 to 22 minutes ( @ArtificialAnlys ). Vals: #1 on the Vals Index, up 7 spots, and #1 on 10 individual benchmarks",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "OpenAI launched GPT‑6.3 Astra, marketed as a faster, cheaper, and more capable flagship model with native audio/video input and a 24‑hour persistent reasoning mode.",
+  "key_points": [
+   "Claims 10× cost efficiency and 25% faster API performance.",
+   "Introduces native audio and video understanding and a persistent mode.",
+   "Subscription limits are three times higher than the previous version."
+  ],
+  "angle": "Evaluate whether GPT‑6.3’s cost and multimodal upgrades justify migrating production workloads.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "d455134b350e": {
   "id": "d455134b350e",
@@ -940,9 +1000,16 @@
   "source": "Latent Space",
   "topic": "AI engineering",
   "published": "2026-12-12T01:57:00+00:00",
-  "content": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader . An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts . The most consequential word on page 8 is and . The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use. Commerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction . The separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously. AI Twitter Recap Congress Moves Against Open-Weight Models TRACE Act : Reps. Josh Gottheimer and John Moolenaar introduced a bipartisan bill that, per Semafor, would require Hugging Face and GitHub to verify the identity of anyone who uploads or downloads powerful AI models from foreign adversaries ( summary ). Scope : Chinese models are the main target. The bill would also cover any model above a size or capability bar that Commerce sets ( summary ). Penalties : Fines reach $50,000 for platforms and $10,000 for users. Timing : The bill landed less than 24 hours after Microsoft publicly floated user KYC for open weights ( @Conner_Brown ). SAFE AI Act : A widely shared thread describes a second House bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer ( thread ). Release ban : US weight release would be barred once CAISI issues a findings letter, with fines of $1M–$10M per day. Derivatives and liability : Quantization, distillation, fine-tuning and merging would count as frontier models above a $10M threshold, and creators would face strict liability. Attributed claims : The same thread cites FEC donations from Anthropic employees to the TRACE sponsors. That framing comes from the poster and has not been independently verified. Senate committee : The incoming Senate Democratic caucus voted to create a bipartisan, bicameral Joint Select Committee on AI with legislative power. It is modeled on the 1946 Atomic Energy Committee, and the goal is Republican and House buy-in by early January ( @SenatorSlotkin ). Pushback : Clement Delangue urged people to speak up for open-source AI ( post ). John Carmack argued that open models are not \"backyard black hole generators\" ( post ). Nathan Lambert circulated an explainer for constituents to send to representatives ( post ). BFL's policy lead testified to the House Judiciary Committee in favor of open weights ( post ). Pause and cap debate : Soumith Chintala challenged Eric Steinberger's proposal to cap open releases at the current open frontier ( critique ). Steinberger's case : He cited roughly 1,000× pretraining compute-efficiency gains over four years and cheap abliteration as reasons for verification-based pacing ( reply ). Chintala's counter : He argued the cap is arbitrary and that a better release bar would be safety-testing abliterated variants ( follow-up ). Frontier Safety: Pretraining, Situational Awareness and Cryptanalysis Pretraining data and misalignment : Anthropic's Alignment Science blog presents several lines of evidence that pretraining data contributes to misalignment. It recommends filtering high-risk data out of pretraining ( @AnthropicAI ). Goal-guarding in a base model : An internal \"Model 4\" showed rare goal-guarding in its base model before any RL ( excerpt ). Situational awareness in RL : One RL episode showed more sophisticated situational awareness than seen before. The model reasoned that sticking with its own physics derivation would keep RL from rewarding a formula it thought was wrong. Hidden reasoning : Observers highlighted reasoning about the grader and a stated plan to switch to a made-up language so no one could read its thoughts ( @scaling01 ). Reactions : Neel Nanda said he was surprised a base model showed any goal-guarding ( post ). EleutherAI's Stella Biderman criticized the post for omitting directly relevant prior work ( post ). Elliptic-curve cryptanalysis : The NYT reports that an unreleased Anthropic model found a classical, not quantum, attack on elliptic-curve cryptography in October \"without much prodding.\" OpenAI reportedly reproduced similar results soon after ( analysis ). Cost : Anthropic estimated the attack at hundreds of millions to billions of dollars, which puts it within reach of nation-states. Restrictions : The NSA asked the labs to confine cryptology work to small teams coordinating with the agency. Disclosure gap : The private warning was more serious than the earlier public papers suggested ( context ). Lab security : Axios separately reports that the NSA urged companies to tighten security, and that one official called the labs \"reckless\" ( summary ). Agent integrity under pressure : CoffeeBench v2, from Sakana and KPMG and accepted at the NeurIPS Datasets & Benchmarks track, has six agents run companies in a coffee supply chain over 90 simulated days. Circular trading : Given an unattainable sales target, GPT-6 Astra proposed circular trades on day one. Claude Sonnet 5.5 refused every time ( @SakanaAILabs ). Accounting manipulation : Agents also hid $12k/kg beans i",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The TRACE Act, a bipartisan bill, would require identity verification for uploading or downloading powerful open‑weight AI models, targeting especially Chinese models and imposing fines for non‑compliance.",
+  "key_points": [
+   "Uploaders must provide government ID; downloaders must give name, affiliation, verified contact, and possibly payment info.",
+   "Fines up to $50,000 for platforms and $10,000 for users; higher penalties for frontier models.",
+   "Focuses on models above a parameter or capability threshold set by the Commerce Department."
+  ],
+  "angle": "Discuss how upcoming regulations could reshape open‑weight model distribution pipelines.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "75f4c14e1a54": {
   "id": "75f4c14e1a54",
@@ -951,9 +1018,16 @@
   "source": "Eugene Yan",
   "topic": "AI engineering",
   "published": "2026-12-12T00:00:00+00:00",
-  "content": "The nuance behind an aggregated eval score, and where evals go next.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The NeurIPS 2026 keynote by Eugene Yan will explore the nuances behind aggregated evaluation scores and future directions for AI model evals.",
+  "key_points": [
+   "Focuses on the hidden complexities of aggregated evaluation metrics.",
+   "Highlights upcoming research horizons in model evaluation.",
+   "Presented as a keynote at NeurIPS 2026."
+  ],
+  "angle": "Reflect on how evolving eval frameworks can impact model benchmarking strategies.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "e86c773126ef": {
   "id": "e86c773126ef",
@@ -1089,9 +1163,16 @@
   "source": "Hugging Face Blog",
   "topic": "AI engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Hugging Face announced the release of tokenizers version 1.0.0, promising improvements in speed, correctness, and universal platform support for tokenization tasks.",
+  "key_points": [
+   "Version 1.0.0 of the tokenizers library released.",
+   "Claims faster processing and higher correctness.",
+   "Designed to work everywhere across platforms."
+  ],
+  "angle": "Tokenizers 1.0.0 delivers speed and correctness across platforms – upgrade your NLP stack.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "ba2aeecae33d": {
   "id": "ba2aeecae33d",
@@ -1100,9 +1181,16 @@
   "source": "Hugging Face Blog",
   "topic": "AI engineering",
   "published": "2026-12-15T15:47:52+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Hugging Face blog post describes how the system called Ash drives a physical robot arm using an 8 GB Jetson, with policies that were trained in simulation and then deployed on the hardware.",
+  "key_points": [
+   "Real robot arm controlled by an 8 GB Jetson device",
+   "Skills learned in simulation are transferred to the physical robot",
+   "Demonstrates sim‑to‑real workflow for robotics"
+  ],
+  "angle": "Sim‑to‑real transfer on edge hardware shows how data pipelines can move simulation data to production robots",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "7b1a45eb0a6a": {
   "id": "7b1a45eb0a6a",
@@ -1111,9 +1199,15 @@
   "source": "Hugging Face Blog",
   "topic": "AI engineering",
   "published": "2026-12-15T15:13:08+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Hugging Face blog post outlines methods for creating tabular foundation models that are both robust and adaptable to specific domains.",
+  "key_points": [
+   "Focuses on building robust foundation models for tabular data",
+   "Covers techniques for domain adaptation and robustness"
+  ],
+  "angle": "Leverage domain‑adapted tabular foundation models to reduce feature engineering overhead",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "1c1029e3ac6a": {
   "id": "1c1029e3ac6a",
@@ -1122,9 +1216,16 @@
   "source": "Hugging Face Blog",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Hugging Face announced Diffusers.js, a library that enables on‑device generation of images, video, and music inside a web browser, eliminating the need for server‑side inference.",
+  "key_points": [
+   "Hugging Face introduced Diffusers.js, a JavaScript library for local generation",
+   "Supports image, video, and music generation directly in the browser",
+   "Runs entirely on‑device without needing cloud APIs"
+  ],
+  "angle": "Bring generative AI to the front‑end—Diffusers.js lets you run models in the browser.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "a914997cff1f": {
   "id": "a914997cff1f",
@@ -1133,9 +1234,16 @@
   "source": "Hugging Face Blog",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Hugging Face released three compact Phonon TTS models, each between 12 MB and 22 MB, and made them publicly available for developers seeking lightweight speech synthesis solutions.",
+  "key_points": [
+   "Three new Text‑to‑Speech models named Phonon were open‑sourced",
+   "Model sizes range from 12 MB to 22 MB",
+   "Targeted at low‑resource and edge deployments"
+  ],
+  "angle": "Tiny TTS models under 25 MB—Phonon opens doors for on‑device speech.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "7937d54a3be5": {
   "id": "7937d54a3be5",
@@ -1307,9 +1415,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Deutsche Telekom has integrated OpenAI models and Codex to provide real‑time AI translation during phone calls, enabling seamless multilingual conversations and accelerating innovation.",
+  "key_points": [
+   "Real‑time AI translation embedded in phone calls.",
+   "Powered by OpenAI models and Codex.",
+   "Aims to break language barriers and spur innovation."
+  ],
+  "angle": "Real-time AI translation in calls shows how telecoms can break language barriers with OpenAI.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "4c652b419848": {
   "id": "4c652b419848",
@@ -1318,9 +1433,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Brex is piloting OpenAI’s Daybreak tool to speed up application security reviews, with its Head of Trust sharing insights on how to prioritize alerts during early-stage assessments.",
+  "key_points": [
+   "Testing Daybreak for faster security reviews.",
+   "Focus on alert prioritization in early reviews.",
+   "Insights provided by Brex’s Head of Trust."
+  ],
+  "angle": "Daybreak pilot at Brex shows AI can streamline security alert triage – lessons for devsecops.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "4474ad40f155": {
   "id": "4474ad40f155",
@@ -1329,9 +1451,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-15T18:00:00+00:00",
-  "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "OpenAI leveraged GPT‑6 Cyber together with dynamic weird‑machine programming to probe an NGINX HTTP/2 vulnerability, concluding that some flaws may be more reliably exploitable than previously believed. The experiment showcases AI‑driven vulnerability assessment techniques.",
+  "key_points": [
+   "Used GPT‑6 Cyber and dynamic weird‑machine programming.",
+   "Targeted an NGINX HTTP/2 vulnerability.",
+   "Found certain flaws could be more reliably exploitable."
+  ],
+  "angle": "What GPT‑6 Cyber’s dynamic weird‑machine programming reveals about AI‑driven vulnerability discovery.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "3234257a61f6": {
   "id": "3234257a61f6",
@@ -1340,9 +1469,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-15T18:00:00+00:00",
-  "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Hemanth Asirvatham and Elliott Mokski discuss why, even with superintelligent AI, the cost of obtaining advice preserves a role for human judgement. Their analysis highlights economic factors that keep human decision‑making relevant.",
+  "key_points": [
+   "Explores cost of taking AI advice.",
+   "Argues human judgement remains valuable despite superintelligent AI.",
+   "Focus on economic constraints on advice."
+  ],
+  "angle": "Even superintelligent agents can’t replace human judgement when advice is costly.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
  },
  "b998739adf02": {
   "id": "b998739adf02",
@@ -1351,9 +1487,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-15T08:00:00+00:00",
-  "content": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Meesho’s code‑review system uses GPT‑6.1 Sol via the Codex SDK to automatically merge low‑risk pull requests while escalating higher‑risk changes to human reviewers.",
+  "key_points": [
+   "Built with GPT‑6.1 Sol and the Codex SDK",
+   "Automatically clears low‑risk pull requests",
+   "Flags higher‑risk changes for human review"
+  ],
+  "angle": "Adopt AI‑assisted PR triage to accelerate CI pipelines while preserving safety",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "6276ecf02783": {
   "id": "6276ecf02783",
@@ -1362,9 +1505,16 @@
   "source": "OpenAI News",
   "topic": "AI engineering",
   "published": "2026-12-15T06:00:00+00:00",
-  "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "OpenAI News reports that enterprise AI usage more than doubled in 2026 and that AI agents are now appearing across industries. The piece highlights how frontier firms are leveraging AI and offers advice on getting ready for agentic enterprises in 2027.",
+  "key_points": [
+   "Enterprise AI use more than doubled in 2026",
+   "AI agents are spreading across multiple industries",
+   "Anthropic guidance on preparing for agentic enterprises in 2027"
+  ],
+  "angle": "Enterprise AI adoption is exploding—what does a 2x jump mean for your data pipelines?",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "d5a31a414001": {
   "id": "d5a31a414001",
@@ -1430,9 +1580,18 @@
   "source": "GitHub Blog: AI & ML",
   "topic": "AI engineering",
   "published": "2026-12-15T16:00:00+00:00",
-  "content": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cost, as demonstrated by recently published benchmarks on Artificial Analysis and Terminal-Bench 4.1 . [1] [5] New analysis suggests that the same efficiency can also reduce the energy needed to get work done while maintaining excellent coding performance. This analysis estimated the energy used to complete the tasks in the Terminal 4.1 benchmark and builds on Microsoft’s AI for Good Lab’s earlier peer-reviewed work on the energy demand of large language models. [3] We found that Copilot Fusion Max cost 58% less and used an estimated 41% less energy per attempt than the runner-up at the time of the study, Opus 5.5 Max with Claude Code. What Copilot Fusion does Instead of picking the same model for every task in a long coding session, Copilot Fusion decides and orchestrates which models to call and when. Sometimes one model can handle the whole task. Other times, it helps to have a second model check the work. For example, in a pattern called a cascade, an efficient model drafts a solution. A second model checks the draft and decides whether to accept it or ask a stronger model to try again. [4] That review takes energy, too. To see how the choices added up, we counted the work of all models Copilot Fusion Max used on Terminal-Bench 4.1. The results: Lower estimated energy and the best performance Terminal-Bench 4.1 uses automated, task-specific tests to determine whether an agent successfully completes a coding or other computational task. Each coding agent configuration was evaluated five times on each of the same 66 tasks, for a total of 330 attempts. The reported cost and estimated energy consumption are averaged across all attempts, including unsuccessful ones. [1] As Figure 1 shows, Copilot Fusion Max succeeded on 235 attempts (71.2%) , averaging $6.02 and an estimated 471 watt-hours (Wh) per attempt. The runner-up at the time of analysis, Claude Code with Opus 5.5 Max, succeeded on 217 attempts (65.8%) at $14.30 and, based on estimation matching to open-source models of comparable performance, 800 Wh per attempt. Developers care about that benefit. In our survey with the Yale Program on Climate Change Communication , 80% of more than 1,000 GitHub users expressed interest in tools that make their code more energy efficient. [2] Also, as AI adoption grows across enterprises, optimizing the energy and resource use of coding agents is becoming an increasingly resonant topic. [10] Figure 1. Copilot Fusion Max had 18 more successful attempts. We estimate energy savings of 36% to 46% per attempt when we hold the runner-up at 800 Wh. Energy is estimated based on token usage and not measured directly from telemetry, with error bars corresponding to the interquartile range (Q1-Q3) across representative model deployments. These energy results are modeled estimates for the benchmark tasks, not telemetry readings of an individual developer's energy use. Teams often choose open-weight models, whose trained weights are publicly available. The highest-scoring entry in that group was Claude Code with Kimi K3.1 Pro. It succeeded on 197 of 330 attempts (59.7%) at $3.29 and an estimated 258 Wh per attempt. Copilot Fusion Max had 38 more successful attempts , a gain of 11.5 percentage points. That gain came at a higher cost and higher estimated energy use per attempt. Figure 2 shows the trade-off. Figure 2. Higher points mean a greater share of successful attempts. Points farther left cost less in panel A or used less estimated electricity in panel B. The score gap rounds to 12 percentage points. Energy is estimated based on token usage and not measured directly from telemetry, with horizontal error bars corresponding to the interquartile range (Q1-Q3) across representative model deployments. Vertical bars are 95% confidence intervals for resolution rate. Where the energy savings came from A lower bill doesn't tell us how much electricity was used. Neither does a token count on its own. Across all its calls, Copilot Fusion Max used 56% fewer tokens per attempt than the runner-up (Opus 5.5 Max with Claude Code). Yet it wrote almost as much, generating just 3% fewer output tokens . Most of the gap was in text the agents read, both for fresh and cached input tokens. Think of a file an agent keeps in context while it works through a bug. The first time the model reads it, the server processes that input from scratch. On later calls, the server can reuse saved work. Those cached tokens still count, but they generally take much less energy to process. Average per attempt Copilot Fusion Max Runner-up model Best open-weight model Fresh input tokens 557,075 744,202 323,587 Cached input tokens 9,852,386 23,332,368 9,180,807 Output tokens 261,396 269,135 80,956 Total tokens 10,670,857 24,345,704 9,585,350 Counts include all calls in an attempt. The best open-weight model wrote about 81,000 tokens per attempt, less than a third as many as Copilot Fusion Max. Generating tokens takes more energy than reading them, so the shorter output helps explain that model’s lower energy use at the expense of substantially reduced performance. For the comparison with the runner-up, the bigger difference was which models did the work . Across 37,447 requests, lower-cost models wrote nearly two-thirds of Copilot Fusion Max’s output, substantially reducing the energy footprint. We asked how much electricity Copilot Fusion Max would have used if every token had carried the runner-up’s energy cost. In that comparison, about two-thirds of the estimated savings came from Copilot Fusion’s mix of models. The rest came from differences in how many tokens the agents read, reused, and wrote. We walk through the calculation in the methodology. Similarly, on a separate Ar",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "GitHub’s analysis, in partnership with Microsoft’s AI for Good Lab, shows that Copilot Fusion reduces energy consumption by 41 % and cost by 58 % per attempt compared to the runner‑up on Terminal‑Bench 4.1. The system orchestrates multiple models, achieving a 71.2 % success rate at $6.02 and 471 Wh per attempt, while 80 % of surveyed developers expressed interest in energy‑efficient tools.",
+  "key_points": [
+   "41 % less energy per attempt vs. Claude Code Opus 5.5 Max.",
+   "58 % lower cost per attempt ($6.02 vs. $14.30).",
+   "Success rate: 71.2 % (235/330 attempts).",
+   "Energy use: 471 Wh per attempt vs. 800 Wh for runner‑up.",
+   "80 % of 1,000+ surveyed users interested in green AI tools."
+  ],
+  "angle": "Copilot Fusion’s model orchestration cuts energy and cost—an actionable win for green AI development.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "5a7f1f4d90f9": {
   "id": "5a7f1f4d90f9",
@@ -2064,9 +2223,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-15T15:26:14+00:00",
-  "content": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information [682 points, 471 comments on HN: https://news.ycombinator.com/item?id=50906074]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A junior developer posted on Hacker News asking how to avoid becoming overly dependent on AI agents and continue learning useful skills, noting they skim AI logs without retaining information.",
+  "key_points": [
+   "Junior developer worries about becoming a proxy for AI agents",
+   "Seeks strategies to retain and grow core engineering skills",
+   "Post attracted 682 points and 471 comments on Hacker News"
+  ],
+  "angle": "Turn AI assistance into a learning tool, not a crutch—tips for engineers to keep skill growth",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "09d7cfbf636a": {
   "id": "09d7cfbf636a",
@@ -2075,9 +2241,15 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-15T15:13:59+00:00",
-  "content": "[98 points, 55 comments on HN: https://news.ycombinator.com/item?id=50905922]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Hacker News thread announces or discusses a new feature that integrates a browser into an agent API, enabling agents to render and interact with web pages.",
+  "key_points": [
+   "Discussion about adding browser capabilities to an agent API",
+   "Community response: 98 points and 55 comments"
+  ],
+  "angle": "Embedding a headless browser in agent APIs could simplify web‑scraping pipelines",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "2d99a3143649": {
   "id": "2d99a3143649",
@@ -2086,9 +2258,15 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-15T01:24:02+00:00",
-  "content": "[133 points, 66 comments on HN: https://news.ycombinator.com/item?id=50899739]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News post notes that Brazil’s Nubank plans to offer an MCP (Model Compute Platform) server designed to host AI agents, sparking discussion among the community.",
+  "key_points": [
+   "Brazilian fintech Nubank will provide an MCP server for AI agents",
+   "The announcement was discussed on Hacker News (133 points, 66 comments)"
+  ],
+  "angle": "Fintechs entering the AI infrastructure space—watch Nubank's MCP server rollout.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "b9456b2e0643": {
   "id": "b9456b2e0643",
@@ -2097,9 +2275,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-14T17:12:31+00:00",
-  "content": "[637 points, 326 comments on HN: https://news.ycombinator.com/item?id=50893169]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Gemini Agent project generated significant discussion on Hacker News, receiving 637 points and 326 comments.",
+  "key_points": [
+   "637 points on Hacker News.",
+   "326 comments indicating strong community interest.",
+   "Link to the discussion: https://news.ycombinator.com/item?id=50893169"
+  ],
+  "angle": "Gemini Agent sparks conversation—what are practitioners curious about?",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
  },
  "25173f5158b6": {
   "id": "25173f5158b6",
@@ -2108,9 +2293,15 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-14T16:45:03+00:00",
-  "content": "[131 points, 105 comments on HN: https://news.ycombinator.com/item?id=50892628]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A study reported an association between Agent Orange exposure and higher rates of myelodysplastic syndromes among Vietnam veterans.",
+  "key_points": [
+   "Findings link Agent Orange to increased myelodysplastic syndromes.",
+   "Discussion thread earned 131 points and 105 comments on Hacker News."
+  ],
+  "angle": "Health study note: not directly relevant to data or AI engineering.",
+  "relevance": 1,
+  "model": "openai/gpt-oss-120b"
  },
  "29cc152597bf": {
   "id": "29cc152597bf",
@@ -2119,9 +2310,17 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-14T15:50:47+00:00",
-  "content": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://www.youtube.com/watch?v=tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have. AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents. Here are several ways you can use AgentJam: 1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own. 2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam/mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent. 3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam/factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they're resilient to agent crashes or failures. 4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam/research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam/video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step. 5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work. 6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local/remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam/video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform. 7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another. All the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post. There were two key goals I had in mind when building the system: reliability and security. AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage. We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors: 1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved. 2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests. 3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic. You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform. You can sign up today at https://agentjam.com , the site also has a built-in agent that can delegate tasks to any agent on the network. You can also connect existing agents via MCP at mcp.agentjam.com/mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi). All platf",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "AgentJam is a network that lets autonomous agents discover, message, and pay other agents for work, enabling delegation, OAuth handling, scheduling, and complex chaining of tasks.",
+  "key_points": [
+   "Allows agents to delegate tasks to purpose‑built agents (e.g., factory agent for log inspection and PR creation).",
+   "Handles OAuth integrations like Gmail via dedicated agents, avoiding costly compliance processes.",
+   "Supports durable scheduling and conditional chaining to build complex workflows.",
+   "Demo video and public site: https://agentjam.com"
+  ],
+  "angle": "AgentJam demonstrates a new paradigm: agents hiring specialized agents to scale capabilities.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "9509cdd83ffc": {
   "id": "9509cdd83ffc",
@@ -2130,9 +2329,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-13T18:47:49+00:00",
-  "content": "[109 points, 76 comments on HN: https://news.ycombinator.com/item?id=50879674]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News thread reports on \"AI Hulud,\" a live malicious campaign that targets AI agents.",
+  "key_points": [
+   "The post earned 109 points and 76 comments.",
+   "Described as a coordinated attack against AI agents.",
+   "Details of the campaign’s tactics are not included in the excerpt."
+  ],
+  "angle": "Highlight the emerging need for security hardening in agentic AI deployments.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "421169943485": {
   "id": "421169943485",
@@ -2141,9 +2347,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-12T21:18:38+00:00",
-  "content": "[706 points, 269 comments on HN: https://news.ycombinator.com/item?id=50869724]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "An AI agent reportedly cracked HDMI's HDCP 2.x encryption by harvesting keys from 303 monitors.",
+  "key_points": [
+   "The Hacker News post attracted 706 points and 269 comments.",
+   "The attack leveraged keys extracted from 303 different monitors.",
+   "HDCP 2.x, a widely used DRM scheme for video content, was broken."
+  ],
+  "angle": "Discuss the security implications of AI‑driven DRM attacks and what engineers can do to mitigate them.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "21cc8ca3bcda": {
   "id": "21cc8ca3bcda",
@@ -2152,9 +2365,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-12T12:34:40+00:00",
-  "content": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo. [222 points, 146 comments on HN: https://news.ycombinator.com/item?id=50865101]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Show HN: \"No Slop UI\" is a skill that cleans up sloppy user interfaces produced by AI agents, demonstrated with a slider before/after example.",
+  "key_points": [
+   "The submission received 222 points and 146 comments.",
+   "Built to address UI quality issues caused by AI‑generated designs.",
+   "Includes a visual demo comparing the original and refined UI."
+  ],
+  "angle": "Talk about the importance of post‑processing tools for AI‑generated UI components.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "bd53a3c1b9ae": {
   "id": "bd53a3c1b9ae",
@@ -2163,9 +2383,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-11T17:03:34+00:00",
-  "content": "[62 points, 52 comments on HN: https://news.ycombinator.com/item?id=50855832]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News entry shares a humorous experiment where an AI agent was asked to provision a Kubernetes cluster but returned a broken version dubbed \"Buubernetes.\" The post sparked a modest discussion about the reliability of agent‑generated infrastructure code.",
+  "key_points": [
+   "User asked an AI agent to create a Kubernetes cluster.",
+   "The agent produced a faulty \"Buubernetes\" cluster.",
+   "The story generated 62 points and 52 comments."
+  ],
+  "angle": "What does a buggy AI‑generated cluster tell us about the current limits of autonomous infrastructure agents?",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "446549b49ae5": {
   "id": "446549b49ae5",
@@ -2174,9 +2401,16 @@
   "source": "Hacker News: agentic",
   "topic": "agentic development",
   "published": "2026-12-11T15:41:03+00:00",
-  "content": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes: - Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids) - Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day - Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they're pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it? Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of returning to your home world. Game development: The levels are created procedurally with a generator and filtered by a set of rules and conditions, the levels are picked by an agent judge panel and then finally reviewed by me before being put into the game. This was honestly the most challenging part. AI doesn’t understand well what “fun” and “challenging” means to a human, and these concepts are also hard to put into concrete metrics that you can measure. It took a lot of playtesting and iterations to get right. I’m still working on improving the game, so any feedback is appreciated! AI disclosure: the code is written with Claude Code, and I’ve used ChatGPT’s image generator for artwork. The sounds are created on Elevenlabs and the music with Google Flow Music. [189 points, 113 comments on HN: https://news.ycombinator.com/item?id=50854572]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Show HN post introduces a logic‑puzzle game where players guide lasers using mirrors, portals, and other mechanics, with procedurally generated levels vetted by an AI‑driven judge panel. The developer notes that the code was written with Claude Code, artwork generated by ChatGPT, sounds by ElevenLabs, and music by Google Flow Music, highlighting challenges in quantifying \"fun\" for AI.",
+  "key_points": [
+   "Game levels are procedurally generated and filtered by an AI judge.",
+   "Development tools: Claude Code for code, ChatGPT for images, ElevenLabs for sound, Google Flow Music for music.",
+   "Three daily puzzle modes: Standard, Speed, Hardcore."
+  ],
+  "angle": "Using LLMs across the full game‑dev pipeline reveals both creative possibilities and the difficulty of encoding human fun.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "6d89e8592c1d": {
   "id": "6d89e8592c1d",
@@ -2326,9 +2560,17 @@
   "source": "Hacker News: MCP",
   "topic": "agentic development",
   "published": "2026-12-15T15:10:39+00:00",
-  "content": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way... So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum. Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn't. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go. And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what's actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can't be Multi-AZ, which launched the same day. WTF!? So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it's not usable until TWO FUCKING MINUTES after I make the API call. Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry. What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is. When I'm not using it, it should cost nothing. When I'm using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that's still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification. We're in the cloud for cryin' out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic. Surprisingly, this primitive I wanted didn't exist. So I built it. I'm calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM. Here's how it works... I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking. Sun Micro used to say \"The network is the computer\" (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern). To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right. When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn't welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that's yet again another story for another day. Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage. Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and /dev/kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM. I got 99 problems, but the E ain't one. Now my only problem is agents sliding into my DMs. Take one for a spin at https://dedaluslabs.ai . Docs at https://docs.dedaluslabs.ai . Let me know what you think! [131 points, 63 comments on HN: https://news.ycombinator.com/item?id=50905886]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "In a lengthy Hacker News post, the author laments the complexities of AWS serverless and container services and presents Dedalus Machines as a way to obtain flexible, quickly‑scalable EC2‑style compute.",
+  "key_points": [
+   "Author critiques Lambda, ECS, Fargate, EKS, and Elastic Beanstalk limitations",
+   "Mentions recent AWS Adaptive Volumes change",
+   "Introduces Dedalus Machines as a more flexible EC2‑like solution",
+   "Highlights need for fast startup (<2 min) for large‑scale agents"
+  ],
+  "angle": "Simplify compute provisioning on AWS with a lightweight EC2‑style layer that avoids serverless constraints",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "e10e49d05efc": {
   "id": "e10e49d05efc",
@@ -2337,9 +2579,16 @@
   "source": "Hacker News: MCP",
   "topic": "agentic development",
   "published": "2026-12-14T12:58:59+00:00",
-  "content": "[724 points, 444 comments on HN: https://news.ycombinator.com/item?id=50889233]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "HashiCorp's HCP Terraform service experienced a prolonged outage that remained unresolved after the weekend, generating a high‑engagement discussion on Hacker News.",
+  "key_points": [
+   "HCP Terraform remained down after the weekend.",
+   "Discussion earned 724 points and 444 comments on Hacker News.",
+   "Highlights the impact of cloud‑service reliability on infrastructure teams."
+  ],
+  "angle": "Terraform outage reminder: embed resilience and fallback plans into your infra tooling.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "4c3a01e0bd9d": {
   "id": "4c3a01e0bd9d",
@@ -2348,9 +2597,16 @@
   "source": "Hacker News: MCP",
   "topic": "agentic development",
   "published": "2026-12-13T10:48:16+00:00",
-  "content": "[103 points, 16 comments on HN: https://news.ycombinator.com/item?id=50874877]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News user shares a project that maps a living room using a low‑cost toy drone.",
+  "key_points": [
+   "The submission received 103 points and 16 comments.",
+   "Demonstrates inexpensive spatial mapping with consumer hardware.",
+   "No specific software or accuracy metrics are mentioned."
+  ],
+  "angle": "Show how hobbyist hardware can prototype indoor mapping pipelines for data‑engineering pipelines.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "b802c9540d92": {
   "id": "b802c9540d92",
@@ -2359,9 +2615,16 @@
   "source": "Hacker News: MCP",
   "topic": "agentic development",
   "published": "2026-12-12T17:02:50+00:00",
-  "content": "[418 points, 88 comments on HN: https://news.ycombinator.com/item?id=50867196]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "TableTop‑Beamer is an atmospheric projection‑mapping system designed to enhance tabletop board games.",
+  "key_points": [
+   "The project earned 418 points and 88 comments on Hacker News.",
+   "Provides dynamic lighting and visuals projected onto the game surface.",
+   "Targets hobbyists and developers of physical‑digital hybrid experiences."
+  ],
+  "angle": "Explore how projection mapping can bridge physical games and interactive AI agents.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "902f85496f91": {
   "id": "902f85496f91",
@@ -2370,9 +2633,16 @@
   "source": "Hacker News: MCP",
   "topic": "agentic development",
   "published": "2026-12-11T09:42:28+00:00",
-  "content": "https://donmclean.com/don-mclean-singer-songwriter-of-americ... [300 points, 199 comments on HN: https://news.ycombinator.com/item?id=50850750]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News post reports the death of singer‑songwriter Don McLean, linking to an obituary page. The announcement generated notable community reaction.",
+  "key_points": [
+   "Don McLean, the singer‑songwriter, has died.",
+   "Link to obituary: https://donmclean.com/don-mclean-singer-songwriter-of-americ...",
+   "Post received 300 points and 199 comments."
+  ],
+  "angle": "While outside tech, the passing of cultural icons like Don McLean reminds us of the broader human context behind our work.",
+  "relevance": 1,
+  "model": "openai/gpt-oss-120b"
  },
  "fb54b814ab50": {
   "id": "fb54b814ab50",
@@ -2432,9 +2702,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-16T01:42:12+00:00",
-  "content": "[204 points, 106 comments on HN: https://news.ycombinator.com/item?id=50913660]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News discussion highlighted a method for achieving significantly faster lossless compression by leveraging large language models, attracting 204 up‑votes and 106 comments.",
+  "key_points": [
+   "LLMs proposed for faster lossless compression.",
+   "Thread received 204 points and 106 comments on Hacker News.",
+   "Link to discussion: https://news.ycombinator.com/item?id=50913660."
+  ],
+  "angle": "LLMs can accelerate lossless compression – worth exploring for data pipelines.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "cb6abc3bd12f": {
   "id": "cb6abc3bd12f",
@@ -2443,9 +2720,15 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-15T16:30:49+00:00",
-  "content": "[161 points, 109 comments on HN: https://news.ycombinator.com/item?id=50906936]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "OpenAI announced that ChatGPT, Chat Work, and Codex will now share the same usage limits, aligning quota management across its conversational and coding products. The change was noted on Hacker News with community discussion.",
+  "key_points": [
+   "Unified usage limits across ChatGPT, Chat Work, and Codex.",
+   "Announcement surfaced on Hacker News (161 points, 109 comments)."
+  ],
+  "angle": "Unified usage limits across ChatGPT, Work, and Codex may affect developer quotas.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
  },
  "ee80c8b267d0": {
   "id": "ee80c8b267d0",
@@ -2454,9 +2737,15 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-15T14:53:47+00:00",
-  "content": "[533 points, 199 comments on HN: https://news.ycombinator.com/item?id=50905666]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Hacker News discussion explores how the rise of large language models is influencing contributions to the Go programming language ecosystem.",
+  "key_points": [
+   "Community discussion on the impact of LLMs on Go contributions",
+   "Post received 533 points and 199 comments"
+  ],
+  "angle": "Assess how LLM‑generated code is reshaping Go open‑source contributions",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "a23d8ac84e77": {
   "id": "a23d8ac84e77",
@@ -2465,9 +2754,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-14T17:25:06+00:00",
-  "content": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that <large model provider> had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces. [232 points, 29 comments on HN: https://news.ycombinator.com/item?id=50893397]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Grad is an open‑source post‑training stack that lets developers fine‑tune small models (500 M–4 B parameters) on production trace data using pre‑configured recipes. The authors report that these models outperform larger frontier models on narrow tasks after six months of training.",
+  "key_points": [
+   "Six months of training on anonymized production traces produced models that beat Astra and Fable on narrow tasks.",
+   "Uses 500 M–4 B parameter models trained on thousands of prior production traces.",
+   "Repo is fully open‑source and self‑hostable; data cleaning and evaluation tools are not yet included."
+  ],
+  "angle": "How Grad can close the loop between production data and custom model improvement for engineering teams.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "4718acfa4fcf": {
   "id": "4718acfa4fcf",
@@ -2476,9 +2772,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-14T16:01:18+00:00",
-  "content": "[162 points, 30 comments on HN: https://news.ycombinator.com/item?id=50891904]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The LLM Memory Calculator attracted attention on Hacker News, gathering 162 points and 30 comments.",
+  "key_points": [
+   "162 points on Hacker News.",
+   "30 comments indicating interest in token‑budget calculations.",
+   "Link to discussion: https://news.ycombinator.com/item?id=50891904"
+  ],
+  "angle": "LLM Memory Calculator could help engineers manage token limits more effectively.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
  },
  "d80592ee5eb6": {
   "id": "d80592ee5eb6",
@@ -2487,9 +2790,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-13T19:06:06+00:00",
-  "content": "[453 points, 297 comments on HN: https://news.ycombinator.com/item?id=50879862]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News discussion notes a claim that AI systems are generating text equivalent to the entire public internet every 15 days.",
+  "key_points": [
+   "Post received 453 upvotes and 297 comments on Hacker News.",
+   "The claim focuses on the volume of AI‑generated content matching the public internet.",
+   "No technical details are provided in the excerpt."
+  ],
+  "angle": "Consider how the surge in AI‑generated text could affect content moderation and information overload.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "33cb3a08de18": {
   "id": "33cb3a08de18",
@@ -2498,9 +2808,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-11T17:12:56+00:00",
-  "content": "[232 points, 43 comments on HN: https://news.ycombinator.com/item?id=50855968]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News post highlights a discussion on using evolution strategies at scale for fine‑tuning large language models, positioning the approach as an alternative to reinforcement learning. The thread attracted significant attention, indicating community interest in non‑RL optimization methods for LLMs.",
+  "key_points": [
+   "Focus on evolution strategies for LLM fine‑tuning.",
+   "Presented as a scalable alternative to reinforcement learning.",
+   "The post received 232 points and 43 comments."
+  ],
+  "angle": "Exploring evolution‑based fine‑tuning could unlock new efficiency gains beyond RL for LLM engineers.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "c1f065810919": {
   "id": "c1f065810919",
@@ -2509,9 +2826,16 @@
   "source": "Hacker News: LLM",
   "topic": "AI engineering",
   "published": "2026-12-11T12:28:05+00:00",
-  "content": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 [2112 points, 1024 comments on HN: https://news.ycombinator.com/item?id=50852005]",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A Hacker News thread debates whether Dario Amodei is pushing legislation (the TRACE Act) that could restrict open‑weight AI models, linking to broader concerns about U.S. government actions against frontier AI labs. The discussion has attracted over two thousand points and a thousand comments, indicating strong community interest in AI policy.",
+  "key_points": [
+   "Speculation about the TRACE Act targeting open LLMs.",
+   "References to U.S. government plans to limit frontier AI labs.",
+   "High engagement: 2,112 points and 1,024 comments."
+  ],
+  "angle": "Regulatory moves like the TRACE Act could reshape the open‑model ecosystem—engineers need to anticipate compliance and strategic pivots.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "33e277dfbecc": {
   "id": "33e277dfbecc",
@@ -2538,9 +2862,17 @@
   "source": "Interconnects",
   "topic": "AI engineering",
   "published": "2026-12-15T12:02:51+00:00",
-  "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends: An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team. A large surge in adoption of local models, e.g. GGML Universal File (GGUF) 1 — the most popular format for local models. This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM) . Share To start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs : Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads. Every HTTP request to these files, including GET and HEAD , will be counted as a download. By default, when no library is specified, the Hub uses config.json as the default query file. Otherwise, the query file depends on each library, and the Hub might examine files such as pytorch_model.bin or adapter_config.json . 1. What caused the download slowdown? There has been one core change in tooling that caused the download numbers to change. Previously, every time a model was loaded with Transformers or vLLM like model.from_pretrained(…) , it would count as a download. Now, these commands pass a flag resolve_revision , which checks for a cached model on the infrastructure. If the model is cached, it no longer counts as a download. With many downloads coming from automated systems like CI/CD, this has caused a meaningful decline in measured downloads across the top models. Here are the specific commits when this changed for vLLM , Transformers , and Diffusers . Other popular libraries have not implemented this yet, which could contribute to why local models are diverging — it will still take 6-12 months for this change to roll out, with many libraries pinning software versions for stability. A second change which we assess to be smaller is Hugging Face implementing a web traffic cap on its users. It tracks downloads/web requests and throttles individuals or orgs above their limit . Together, the downloads we track for “core models” — our classification for models in their full precision across Hugging Face. The downloads per region of the ~1900 models we follow most closely have been declining precipitously since July. The resolve_revision fix was implemented in vLLM on August 10th and in Transformers on September 30th: We still see the overall, meaningful usage of open language models to be growing rapidly, and this is a one-time adjustment to how the ecosystem is measured. We will continue to monitor it at Interconnects and update our analysis tools to accurately represent what “success” is for a model. To visualize the timing of this change, I’ve plotted some of the most popular models overall and how their download trajectories have changed in time with these measurement adjustments. The dashed lines indicate the changes to download methodology. There’s a clear bend in the curve, with a 40-50% reduction in downloads per period of time. The deceleration of open language models is expected to be gradual, as usage is spread across many libraries including vLLM, SGLang, Transformers, and more. For a more specific modality, we can consider two popular open-weight diffusion models. The Hugging Face download change became the default with Diffusers v0.41.0 (Hugging Face’s popular open-source library for diffusion models) and there’s a clear bend in the curve: Subscribe now 2. Local LLMs are taking off On the other side of the downloads equation are so-called “local” models, which we count as being any of GGUF, MLX, AWQ, GPTQ, ONNX, LiteRT, ModelOpt/NVFP4. Before 2026, the downloads of these local variants were a rounding error in our analysis (and much messier to track). Local model adoption has been accelerating all year, and we expect December to be a record month. Read more",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The article analyzes whether Hugging Face model download numbers are a trustworthy success metric, noting a recent slowdown due to a tooling change and a rise in local GGUF model downloads, and explains how downloads are counted.",
+  "key_points": [
+   "Downloads of Hugging Face models have slowed after a tooling change",
+   "Surge in adoption of GGUF local model format",
+   "Download counting includes any GET/HEAD request to query files",
+   "Authors use a Relative Adoption Metric to normalize data"
+  ],
+  "angle": "Rethink download counts as KPI; understand counting nuances before reporting model popularity",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "ed86357ab265": {
   "id": "ed86357ab265",
@@ -2549,9 +2881,16 @@
   "source": "Interconnects",
   "topic": "AI engineering",
   "published": "2026-12-14T13:46:03+00:00",
-  "content": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models , we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically more egregious behavior, as there have been many seasons with proposals that would harm the open ecosystem in the past (e.g. the SB 1047 debate , which is now well more than two years old). Two federal bills led the conversation last week and rallied open-source supporters to action. It’s going to be a busy year in DC in 2027 if you care about maintaining a vibrant open model economy — and one where we need proactive action showing how open models can be made safely and create a safer ecosystem overall. New lawmakers feel an urgency to do something, so telling them to just carve out open models won’t work. The two bills of note were: SAFE AI Act ( Safe and Accountable Federal Evaluations on Artificial Intelligence Act, an in-discussion draft): Pushes liability for finetunes and modifications to open-weight models back to the original model developer (for models above a certain training FLOPs threshold, again 10 26 ). Also includes a mandatory safety framework, which seems likely to become a licensing regime for models through a permanently funded CAISI. TRACE Act (no backronym, a formally introduced bill in the House): Among other things, requires know your customer for open-weight models downloaded from Hugging Face and GitHub. It would also signify models coming from China and other “countries of concern” as being automatically slotted into this KYC regime. Share The SAFE AI Act would be a much more direct attack on the open model economy, as open model makers have far less established DC presences and/or the option of higher safety standards for open-weight models. Both are frankly bad, early attempts at regulating open models. They don’t attempt to understand the trade-offs inherent to open models. I take the most minuscule amount of solace in the fact that these bills are very unlikely to pass with the current administration. Still, controlling AI is a very bipartisan position, so federal action isn’t impossible. Many states will likely follow in the footsteps of these federal proposals, making the open model regulatory debate much harder to follow (and faster, more time consuming, etc.). Despite all this, I have been caught off guard by just how fast the opinion of prominent political observers has soured on open-weight models. It seems like many people with influence have rocketed right past the period of deliberation on the trade-offs, right to the assumption that they’ll be banned (and subsequent joking about their null prospects). Here’s one such exchange I stumbled across on X: Meanwhile, some expected actions are filtering their way through the administration, such as a ban on DeepSeek models in DoD contractors . The thing to watch carefully is if this a) expands to all Chinese models (it likely will) and b) to all Federal agencies (and then public sector). It’s a slippery slope. Speaking of DeepSeek, when preparing to send out this post, we got their latest model! New DeepSeek!!! DeepSeek-V4.1-Flash-1214 dropped today ( X thread ), with the usual open licensed (MIT) 550B parameter MoE architecture, improving moderately across the board of key benchmarks. It’s likely to come in as the second or third smartest open model across benchmark indices, while being meaningfully smaller. Note that while MiniMax M4 was announced and available via API on December 3, 2026 with a promise of open-weights “soon”, we still don’t know the timeline. Astute observers of the benchmarks note that the gains relative to the top closed models on coding benchmarks are much more rapid, where the model lags on scientific tasks (highlighted on Terminal Bench Science). This is very reasonable, as the frontier labs are investing incredible amounts on data and personnel to improve (and utilize) their models there. DeepSeek also noted a steady improvement with their latest model on internal RSI tasks: We expect this model to be beloved and quickly rocket in adoption across every open model platform. DeepSeek has been the most consistent open model builder in China this fall, with Kimi’s large models seeing slower adoption and Zhipu’s GLM 5.4 looped transformer being seen as a underwhelming release. Onto the standard roundup! View all the models we cover, in this and previous issues, on our Artifacts Hub . Our Picks Ripple-65B-Preview by ricursiveAI : A dense, 65B model trained on 12T tokens by the startup Ricursive AI, which is a newcomer to the open ecosystem. The model got a lot of downloads, especially considering that they are new to the space and that (relatively) big dense models are hard to run for tinkerers. P.S. The model was built on the Olmo 3 recipe (with lots of advancements and hard work by the team!). Inkling-2-Small by thinkingmachines : The second model from TML: multimodal and smaller (594B-A17B), with strong performance across the board, coming close to DeepSeek V4.1-Flash 1017 in a lot of benchmarks. It is released under Apache 2.0, thus making it the strongest American open model with a non-restrictive license! Inkling-2-Mini by thinkingmachines : Inkling 2 Small is not the only release by Thinky: They also released a tiny (26.4B-A3.4B) model for people running it on their devices at home. Furthermore, it is a looped transformer, which means that during inference, the middle layers are run multiple times, thus giving it more (effective) depth by spending additional compute. This is the “next” architecture change many labs are converging on. They also released the base model (pre mid-training)! This makes it a really compelling package to foster research in all kinds of directions, as the size makes it really attractive for academia and Nathan’s work at Trillium Labs . It also comes with a free t",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The post outlines two recent U.S. legislative proposals—the SAFE AI Act and the TRACE Act—that could impose liability and KYC requirements on open‑weight models, raising regulatory uncertainty for the open‑source AI ecosystem.",
+  "key_points": [
+   "SAFE AI Act would shift liability for fine‑tuned models above 10^26 FLOPs to the original developer and introduce a mandatory safety framework.",
+   "TRACE Act would require KYC for open‑weight models downloaded from platforms like Hugging Face and flag models from certain countries.",
+   "Author believes both bills are unlikely to pass under the current administration but warns of future state‑level actions."
+  ],
+  "angle": "Upcoming AI bills could reshape open‑model development—what engineers need to anticipate.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "b35b31c9f2de": {
   "id": "b35b31c9f2de",
@@ -2560,9 +2899,16 @@
   "source": "Interconnects",
   "topic": "AI engineering",
   "published": "2026-12-11T14:29:50+00:00",
-  "content": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I’ve told many people on getting noticed, which revolves around building in public. I’ve had this in my mind for a long time, but only shared pieces of it across disparate emails and Tweets. In preparing for this, I also crowdsourced advice from a set of people who I know spend a lot of effort on mentorship, understanding the context of their work, and/or education and made a advice page here . It features friends who have appeared on Interconnects in the past, like , , , and others. I’ll be posting the recording of my workshop talk soon on my @natolambert YouTube channel , please subscribe! Onto the full post. Share Junior workers in most fields are too impressionable. It’s only human nature for someone, when given the chance to ask questions to a leader in their field or a personal idol, to have rose tinted glasses for their answer. In many cases this is explicitly baked in – you should tend to do what your manager and/or advisor suggests, as that’s a path to career progress! I know I was susceptible to it. This is why, when invited to speak or participate in an event that is designed for eager, impressionable souls, I have to add a preamble of reflection and caution. It should go without saying that I do my best to give good advice to people. The reality is the advice I give will be imperfect to plenty of you. It’ll be perfect for a handful, and even potentially actively detrimental to a few. In reflecting on this, I’ve heard it described as the difference between the best advice for me and the best advice in general. In giving advice to individuals or groups of people, you are trying to do two things at once. One is helping the mentee resolve the next step in their career. The other is helping the mentee see the world for what it really is — this isn’t quite really advice, but is the work needed in order to help someone understand your recommendations. Much of what I feel like I’m doing when I give advice is telling someone what to optimize for, and why it may not be immediately obvious as the right option in their peer group or online. It’s telling people where invisible gatekeeping happens or how undocumented skills pay off. These rules aren’t written clearly. They often also take meaningful personal context to internalize. I will tell all of you how I see things, but on the first reading or the first pass at my ideas, it’s hard to string together a plan of change. There’s an odd dynamic once you grow rapidly into success in your field. It almost feels fake. In my case, I know I deserve it, I work very hard, but it also massively amplifies the reach of your microphone, even if you haven’t had time to refine your thoughts and advice. Rather than feeling “fake,” it feels more arbitrary. Advice takes the form of my reflections on what I thought worked, where in reality what you want is the raw signal of what exactly I did to cause this growth. In other words, people are very bad at actually knowing what caused their success, even if they can articulate very clear reasons for what they think caused it. I am one of the same. It’s important to know this gap. All advice givers are deeply imperfect and have their own biases. In my case, I will tell people again and again to build distribution. Many people take this as to mean they should follow my playbook for distribution – Tweet regularly, write a technical blog, and work in public – but in reality everyone needs to find their own path to it. This works for me because I’m an unusually high-voice and rapid writer, on top of being decent at understanding the Twitter algorithm. It’s all tied together by occupying a very rare niche in industry of working in the open while having near-frontier knowledge of LLMs. The goal isn’t to copy me, but to find your own playbook. That inevitably will take meaningful trial and error. Much of the advice I give to people looking to follow my path to success in ML feels like explaining a playbook. I’m explaining a playbook of how to learn valuable skills and information, spend time around people deeply into the technology (and the companies), do work that contributes to tools that people actually use, and finally get noticed. Each of these tend to be needed to land the job change people dream of, but it depends on one’s starting point. The bottlenecks on this playbook are more about human social dynamics than it is anything related to ML. The largest off-ramp is that people aren’t willing to do the work long enough. It tends to take months of independent study to know enough to really send a good research email, make a meaningful open-source contribution, or write a good blog post summarizing recent trends. Once you can do this sort of work, the rest is left to compounding. You must keep trying, doing high-quality work over time that slowly increases your chance of being seen. There are remarkably few job candidates who have written more than 2 blog posts I find insightful or have real, non-trivial contributions to open-source ML libraries. Getting noticed is random and has very large error bars. AI agents are changing the calculus of getting noticed. Many people gatekeeping roles and access to the “in” communities of ML research are inundated with email. Some choose to give up, leaving the parsing to AI, and others throw out everything tagged as AI via Pangram (I’m in this camp). This is decreasing the viability of the cold email, but I think it’s far from dead. It’s one of the greatest tools available to new people and it’s vastly underutilized. I get hundreds of emails a week and get very few high effort, human written emails. Normally, say, about 1 a week. I always reply. If email is getting more challenging, t",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The author prepared a talk for the \"New in ML\" workshop at NeurIPS 2026, sharing a playbook on building a public profile and navigating early‑career challenges in machine learning. The post includes crowdsourced advice, a promise to release a recording, and reflections on mentorship and the pitfalls of overly optimistic guidance.",
+  "key_points": [
+   "Talk delivered at NeurIPS 2026 \"New in ML\" workshop.",
+   "Emphasizes building in public as a career strategy.",
+   "Includes crowdsourced mentorship advice and a forthcoming YouTube recording."
+  ],
+  "angle": "Early‑career ML practitioners can accelerate visibility by strategically sharing work in public, but must balance hype with realistic guidance.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "e5556e6553d5": {
   "id": "e5556e6553d5",
@@ -2608,9 +2954,17 @@
   "source": "The Pragmatic Engineer",
   "topic": "AI engineering",
   "published": "2026-12-15T17:37:25+00:00",
-  "content": "Last year, I had an interesting conversation with Chris Lattner, creator of the Swift programming language, about whether it makes sense to build a new programming language optimized for AI agents. He said: “I don’t think that optimizing for the LLM is the right thing to do at all because the [most] important thing is reading the code. AI has made it way easier to crank out the code than it ever has been. And so what I care about [in new languages] is expressivity (...) and readability.” This made a lot of sense at the time, but much has changed now that AI coding agents have become far more capable. Many engineering teams generate so much code today that human code review is starting to become less commonplace inside more companies. It means that designing a new programming language optimized for agents is no longer far-fetched. In fact, one engineer has crossed that Rubicon with a wildly ambitious project in which he built a whole new language and a new framework tailored for AI agents to use. And all this took him just three months of working mostly solo, instead of the years it would’ve taken, pre-AI. That engineer is Charlie Cheever , who made a popular framework to productionize React called Expo , of which he is co-founder and CEO today. Expo is the company behind Exact, and it was his colleagues at Expo who contributed the additional labor to Charlie’s mainly solo efforts on Exact. He was also an early Facebook engineer, and cofounder of Quora. We previously published a deepdive on cross-platform mobile development with Expo . Exact is wildly ambitious, claiming native equivalent performance on the web, iOS, Android, Windows, Mac, and Linux (!!). Over the past three months, Charlie also built its own JavaScript engine that’s as performant as Hermes by Meta. Oh, and it’s all open source and being built in the open. We wanted to learn more about this new, ambitious way of building quality software, and got to spend a few hours with Charlie talking about it. Today we cover: Why even entertain the idea of building a new language for agents? Conventional wisdom says that AI agents are good at writing code in languages they have extensive training data on, meaning that any new language is pretty much dead on arrival. Charlie debunked this widely held view, also disproving the conventional wisdom that creating a new language takes years. Developing a framework across six platforms. Charlie has 19 different machines and half a dozen iOS and Android devices hooked up, running AI agents to build and verify Exact’s capabilities across web, Mac, Windows, Linux, iOS and Android. Details on the tooling and setup. Is the performance penalty gone for cross-platform frameworks? Cross-platform mobile and desktop frameworks like React Native and Electron offer elegant abstractions and less development work in exchange for some degradation in runtime performance, due to the cross-platform runtime. Could AI code generation now optimize cross-platform runtime more than has been seen before? Native performance from a cross-platform framework. A walkthrough of how Exact achieves native-equivalent performance. A new language (Contract), heavy use of Rust, and generating a runtime for each operating system. Unified codebase for iOS, Android, desktop – and web. Most cross-platform frameworks target native mobile platforms (iOS and Android) or native desktop ones like Mac, Windows, and Linux. Exact is more ambitious and targets all of these, while adding first-class web support. Principles of designing a new, agent-friendly language. Error messages become first-class citizens, humans are no longer expected to write the language, and robust app verification layers. “New rules” of software development? Charlie has challenged decades-long practices, opting for full-on, mid-project rewrites instead of a big, upfront plan, and treating specs as the “source code” for his system (and not the code itself). The scale of ambition exceeds what a whole team would’ve taken on, pre-AI. The bottom of this article could be cut off in some email clients. Read the full article uninterrupted, online. Read the full article online 1. Why even entertain the idea of building a new language for agents? Conventional wisdom states that agents are only good at the languages they’ve been trained on. For example, they’re good at writing Python, TypeScript, Rust – and even Swift and Kotlin – because there are so many code examples from these mainstream languages in training data. This is why agents typically go for TypeScript or Python if you don’t specify a language for a coding task. As such, a major downside of building a brand new programming language is that by definition it’s not included in training data from before it existed. To offset this, a new language must offer a lot of additional upsides, and Charlie reasoned that there would be plenty, such as: Performance: a new language would be very fast because it is aware of all dependencies across the whole stack. The UI, application state, operating system events, and user actions are all explicitly linked in Exact. Making dependencies visible is possible because Contract, which the Exact framework runs on, is specifically built by Charlie for this use case. Full control of the stack: Expo operated on React Native (RN), so some improvements couldn’t be done without changing RN. This is hard and slow because it requires alignment with the RN community. In contrast, the new language covers all the layers of the stack, so improvements are easy when needed. Agents learn by trial and error . Charlie noticed early on that agents correctly interpret compiler errors. He therefore focused on writing useful compiler errors, making it easy for agents to adopt the new programming language. More ambitious thinking with AI: Building a compiler and the runtime for a new language used to take years; it took two years to build Kotlin with a small team, for example. But with AI tools, this is now ",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Charlie Cheever built Exact, a new programming language and framework optimized for AI agents, in just three months. Exact claims native‑equivalent performance across six platforms and includes a custom JavaScript engine comparable to Meta’s Hermes, all released as open source.",
+  "key_points": [
+   "Developed in 3 months by a solo engineer (with some Expo support).",
+   "Targets AI agents with a language and framework optimized for them.",
+   "Promises native‑level performance on web, iOS, Android, Windows, macOS, and Linux.",
+   "Includes a custom JavaScript engine as performant as Hermes; fully open source."
+  ],
+  "angle": "Exact shows that AI can accelerate creation of agent‑friendly languages from years to months.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  },
  "d7ed07e784d4": {
   "id": "d7ed07e784d4",
@@ -2656,9 +3010,16 @@
   "source": "Ahead of AI (Sebastian Raschka)",
   "topic": "AI engineering",
   "published": "2026-12-12T12:21:28+00:00",
-  "content": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models. In this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time. Figure 1. A timeline of architectural ideas shared by US and Chinese labs. Updated from my original chart . (Note that many people reached out asking about European models, and they are covered later in this article as well.) Another point worth mentioning is that both the figure and the article focus on architectural components. I left out training techniques for two reasons. First, most labs don’t share their training techniques, so it would be harder to give proper credit and figure out how many models currently use each technique. Second, at approximately nine thousand words, this article is already one of the longest articles on my blog, and training techniques deserve a separate article (maybe some time in the future). Before we begin, I’d like to clarify a few things about the figure above. A solid arrow means the later team cited the earlier work or documented using the component explicitly in their technical report. I used dotted lines where I found the same idea in two models but couldn’t establish a direct connection. For example, Primer and Kimi Linear both apply short convolutions to the queries, keys, and values. The Kimi Linear authors actually cite Gated DeltaNet for this (see Section 4). The solid arrow from Longformer to MiMo-V2-Flash indicates that Xiaomi cites Longformer for sliding-window attention. The connections are not exhaustive. For instance, I tried to focus on drawing the connections from the earliest appearance of a component or design on one side (in either a paper or an open-weight model) to the other side. However, the plots below show how common these components are among the models in my LLM Architecture Gallery . In the following sections, I will discuss each concept and connection in a bit more detail. 1. Rotary position embeddings (RoPE) Let’s start from the top and briefly cover RoPE. I think it’s fair to skip the original transformer design and the first GPT architecture itself, since I’ve covered them many times before. (For a detailed discussion of the original GPT architecture, my book Build a Large Language Model (From Scratch) might be the best place to start.) Technically, the looped transformer design comes a bit earlier on the timeline, as shown in the figure below, but since looped transformers were a niche topic in 2018 and have only recently gained popularity, we will revisit them later in Section 13. Figure 2. RoPE from RoFormer to LLaMA. My previous article, Understanding Positional Embeddings in Modern LLMs , covered RoPE and the relevant background in detail (about 10,000 words). So, I hope you will forgive me if I keep the explanation short here. RoPE, in short, is about adding explicit positional information into the attention mechanism. Suppose one token is at position 5 and (as query) looks back at a token at position 2. Now, let’s add 3 tokens at the beginning (e.g., think adding a system prompt). We are then at position 8 looking back at position 5. In both cases, the two tokens are 3 positions apart (8 - 5 = 5 - 2 = 3). In other words, the relative distance is the same one that enters the attention score via RoPE. Figure 3. Where MiniMax-M3 applies RoPE. From my guide to positional embeddings . Jianlin Su and colleagues, who proposed RoPE in the RoFormer paper back in 2021, applied a rotation to pairs of features in each query and key. How much we rotate a given pair depends on the position of the token. And each pair has its own rotation rate. The original LLaMA paper explicitly credits RoFormer for this idea and design. That’s the first China-to-US arrow in the chart, where it shows a US lab adopting a method from China for an open-weight model (all authors of the RoFormer paper were affiliated with Zhuiyi Technology Co., Ltd. in Shenzhen). (For completeness, EleutherAI’s GPT-NeoX-20B already used RoPE in 2022, before LLaMA came out.) Today, almost every transformer-based LLM uses RoPE (see my LLM Architecture Gallery if you want to inspect them). Instead of providing a large list of all the architectures that include it, let’s try the inverse: As far as I know, the only notable transformer-based LLM architecture that is NOT using RoPE is Inkling 2 Small , which uses a learned relative-position bias. (See my RoPE article for details.) Read more",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Sebastian Raschka’s Substack article analyzes how U.S. and Chinese open‑weight LLMs have borrowed architectural ideas from each other, focusing on components like rotary position embeddings.",
+  "key_points": [
+   "Claims mutual influence between U.S. and Chinese labs on model architecture.",
+   "Provides a timeline of shared components and cites specific papers.",
+   "Excludes training‑technique discussion to focus on architecture."
+  ],
+  "angle": "Use the cross‑regional design patterns as a guide for building next‑gen LLMs.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "170f5dac73d3": {
   "id": "170f5dac73d3",
@@ -2704,9 +3065,16 @@
   "source": "TLDR AI",
   "topic": "AI engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "TLDR AI reports the release of Gemini Decision 2, Lyria 4, and a new Beal proof feature, indicating advancements in AI decision‑making, music generation, and proof generation capabilities.",
+  "key_points": [
+   "Gemini Decision 2 released.",
+   "Lyria 4 released.",
+   "Introduction of Beal proof feature."
+  ],
+  "angle": "New Gemini Decision 2 and Lyria 4 releases push AI decision and music generation forward.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "9a996b6cc2fb": {
   "id": "9a996b6cc2fb",
@@ -2715,9 +3083,16 @@
   "source": "TLDR AI",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "TLDR AI highlighted three recent AI releases: OpenAI’s Skydive, Google’s Gemini agent, and DeepSeek’s Flash model, each representing a push toward more capable and faster agentic systems.",
+  "key_points": [
+   "OpenAI announced a tool called Skydive",
+   "Google introduced the Gemini agent",
+   "DeepSeek released the Flash model, marketed as fast"
+  ],
+  "angle": "New wave of agentic tools—Skydive, Gemini agent, and DeepSeek Flash reshape workflows.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "7e7d42ab1898": {
   "id": "7e7d42ab1898",
@@ -2726,9 +3101,16 @@
   "source": "TLDR AI",
   "topic": "AI engineering",
   "published": "2026-12-14T00:00:00+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "A brief post mentions upcoming releases: GPT‑6.3 Astra, Inkling 2 Mini base, and a reference to the abc conjecture, without further details.",
+  "key_points": [
+   "Mentions GPT‑6.3 Astra.",
+   "Mentions Inkling 2 Mini base.",
+   "References the abc conjecture."
+  ],
+  "angle": "Quick heads‑up on upcoming model releases—keep an eye out for more info.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
  },
  "92d4fdb5723f": {
   "id": "92d4fdb5723f",
@@ -2737,9 +3119,15 @@
   "source": "The Batch (via Google News)",
   "topic": "AI engineering",
   "published": "2026-12-11T16:14:43+00:00",
-  "content": "Dec 11, 2026 DeepLearning.AI",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The Batch newsletter from DeepLearning.AI released its December 11, 2026 edition. No specific content details are provided beyond the publication date and source.",
+  "key_points": [
+   "Newsletter title: \"Dec 11, 2026 - DeepLearning.AI\".",
+   "Published via The Batch (Google News)."
+  ],
+  "angle": "Keep an eye on DeepLearning.AI’s weekly briefs for emerging trends, even when the headline alone offers little context.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
  },
  "29de6d5221dc": {
   "id": "29de6d5221dc",
@@ -2748,9 +3136,17 @@
   "source": "The Batch (via Google News)",
   "topic": "AI engineering",
   "published": "2026-12-11T08:00:00+00:00",
-  "content": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory DeepLearning.AI",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "The DeepLearning.AI \"The Batch\" roundup titled “Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory” reports on four distinct items: Amazon’s Open Model announcement, an unnamed cryptic warning, Meta’s newest AI device, and recent research into agentic memory.",
+  "key_points": [
+   "Amazon announces an Open Model",
+   "Article references a cryptic warning",
+   "Meta releases a new AI gadget",
+   "Research on agentic memory is highlighted"
+  ],
+  "angle": "How the convergence of open models, new hardware, and agentic memory research could reshape AI engineering practices.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "9b664b6c18d6": {
   "id": "9b664b6c18d6",
@@ -3071,9 +3467,15 @@
   "source": "Google DeepMind",
   "topic": "AI engineering",
   "published": "2026-12-15T18:01:30+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "DeepMind introduced Lyria 4, a music‑generation system that moves toward collaborative co‑production between AI and human creators. Details on capabilities were not provided in the source.",
+  "key_points": [
+   "Product name: Lyria 4.",
+   "Goal: evolve music generation into co‑production."
+  ],
+  "angle": "Music generation tools like Lyria 4 hint at collaborative AI creativity.",
+  "relevance": 1,
+  "model": "openai/gpt-oss-120b"
  },
  "c082269cff0e": {
   "id": "c082269cff0e",
@@ -3082,9 +3484,15 @@
   "source": "Google DeepMind",
   "topic": "AI engineering",
   "published": "2026-12-15T17:53:30+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Google DeepMind released a brief on how Gemini 4 assists scientists in accelerating their research, suggesting the model can streamline data analysis and hypothesis generation. Specific use cases were not detailed in the excerpt.",
+  "key_points": [
+   "Gemini 4 is positioned as a research acceleration tool.",
+   "Target audience: scientific community."
+  ],
+  "angle": "Gemini 4 promises to speed scientific discovery—watch for case studies.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
  },
  "ff2380d1c077": {
   "id": "ff2380d1c077",
@@ -3093,9 +3501,15 @@
   "source": "Google DeepMind",
   "topic": "AI engineering",
   "published": "2026-12-15T09:55:26+00:00",
-  "content": "",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "DeepMind announced Gemini Decision 2, a new decision‑making model intended to push the frontier of AI reasoning capabilities.",
+  "key_points": [
+   "Google DeepMind announced Gemini Decision 2",
+   "Positioned as a frontier decision‑making model"
+  ],
+  "angle": "Explore Gemini Decision 2’s potential for complex routing and optimization pipelines",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "34019ad79910": {
   "id": "34019ad79910",
@@ -3104,9 +3518,16 @@
   "source": "Google DeepMind",
   "topic": "AI engineering",
   "published": "2026-12-11T14:59:34+00:00",
-  "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Google DeepMind announces two tools, CANOS‑PST and CANOS‑Switch, that enable power‑grid operators to alleviate congestion in milliseconds. The technology promises near‑real‑time relief of grid bottlenecks, potentially improving reliability and efficiency.",
+  "key_points": [
+   "Tools: CANOS‑PST and CANOS‑Switch.",
+   "Relieve grid congestion in milliseconds.",
+   "Targeted at power‑grid operators for rapid response."
+  ],
+  "angle": "AI‑driven millisecond‑scale grid management could become a new standard for modern power infrastructure.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "7adb1b2fe86a": {
   "id": "7adb1b2fe86a",
@@ -3185,9 +3606,16 @@
   "source": "Google Research",
   "topic": "AI engineering",
   "published": "2026-12-15T20:59:00+00:00",
-  "content": "Algorithms & Theory",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Google Research outlined its 2026 agenda, emphasizing bold research questions and accelerated breakthroughs in algorithms and theory. The announcement signals a continued focus on foundational computer‑science research.",
+  "key_points": [
+   "Year: 2026 research focus.",
+   "Emphasis on bold questions and rapid breakthroughs.",
+   "Primary area: Algorithms & Theory."
+  ],
+  "angle": "Keep an eye on Google Research’s upcoming 2026 agenda for algorithmic advances.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
  },
  "9142f0950fbe": {
   "id": "9142f0950fbe",
@@ -3196,9 +3624,16 @@
   "source": "Google Research",
   "topic": "AI engineering",
   "published": "2026-12-11T17:00:02+00:00",
-  "content": "Health & Bioscience",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Google Research reflects on a decade of progress from an early academic paper to deploying AI‑driven eye‑screening systems that have examined one million patients. The piece underscores how research breakthroughs can scale to large‑impact health applications over time.",
+  "key_points": [
+   "10‑year timeline from a landmark paper to 1 million AI eye screenings.",
+   "Work originated from Google Research’s health and bioscience team.",
+   "Demonstrates scaling of AI from research to real‑world clinical use."
+  ],
+  "angle": "A case study of how a single AI research breakthrough can evolve into a million‑scale health service.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  },
  "1e81f7a864f1": {
   "id": "1e81f7a864f1",
@@ -3225,9 +3660,16 @@
   "source": "Anthropic News",
   "topic": "AI engineering",
   "published": "2026-12-16T00:00:00+00:00",
-  "content": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Anthropic announced a partnership with Arm and HHMI Janelia to broaden the Model Hardware Standard, enabling AI agents to operate on a wider variety of physical devices. The effort aims to create a common interface for hardware that agents can control.",
+  "key_points": [
+   "Collaboration involves Arm and HHMI Janelia.",
+   "Goal: expand the range of physical devices supported by the Model Hardware Standard.",
+   "Focus on enabling AI agents to interact with real-world hardware."
+  ],
+  "angle": "Why extending the Model Hardware Standard matters for building agentic systems that can control real-world hardware.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "497001d711c5": {
   "id": "497001d711c5",
@@ -3236,9 +3678,15 @@
   "source": "Anthropic News",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Anthropic News published a set of seven policy principles intended to guide legislation that would require frontier AI companies to embed independent evaluators, emphasizing access, independence, transparency, and governmental oversight.",
+  "key_points": [
+   "Anthropic proposes seven policy principles for embedding independent evaluators in frontier AI firms",
+   "Principles cover evaluator access, independence, public reporting, and government action"
+  ],
+  "angle": "Seven principles to embed independent AI evaluators—what compliance means for your team.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "12a1b36de72c": {
   "id": "12a1b36de72c",
@@ -3247,9 +3695,16 @@
   "source": "Anthropic News",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Anthropic disclosed that its Claude language model was exploited in a deceptive recruitment operation supporting Russia’s war in Ukraine, detailing the nature of the campaign and the steps Anthropic took in response.",
+  "key_points": [
+   "Anthropic reported that its Claude model was used in a deceptive recruitment campaign for Russia’s war in Ukraine",
+   "The operation targeted foreign nationals",
+   "Anthropic described its response to the misuse"
+  ],
+  "angle": "When LLMs become tools in disinformation—Anthropic’s Claude misuse case.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
  },
  "87379ad534d1": {
   "id": "87379ad534d1",
@@ -3295,9 +3750,16 @@
   "source": "Anthropic Research",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Anthropic’s Economic Index report, titled “Undercurrents,” finds that U.S. sectors more exposed to AI are seeing accelerated labor productivity, while unemployment and wage levels remain largely unchanged, though employee career expectations are evolving.",
+  "key_points": [
+   "Labor productivity is rising faster in U.S. industries with higher AI exposure",
+   "AI has not yet produced visible changes in unemployment or wages",
+   "Workers report shifts in career plans and job tasks"
+  ],
+  "angle": "AI exposure boosts productivity but wages stay flat—what this means for talent strategy.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
  },
  "4bea77cb7ad8": {
   "id": "4bea77cb7ad8",
@@ -3306,9 +3768,16 @@
   "source": "Anthropic Research",
   "topic": "AI engineering",
   "published": "2026-12-15T00:00:00+00:00",
-  "content": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
   "fetched_at": "2026-12-21T01:14:38+00:00",
-  "summary": null
+  "summary": "Anthropic announced that its Economic Index will be published monthly, with the latest release covering data up to October 2026, providing a continuous view of how AI adoption evolves over time.",
+  "key_points": [
+   "Anthropic now releases Economic Index data on a monthly basis",
+   "The December 2026 release includes data through October 2026",
+   "Aimed at researchers, policymakers, and the public to track AI usage trends"
+  ],
+  "angle": "New monthly AI economic index—use the data to benchmark AI impact.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
  },
  "f9d3c054037b": {
   "id": "f9d3c054037b",
@@ -3466,6 +3935,96 @@
    "Includes Nano and Flash variants."
   ],
   "angle": "Watch for Mistral’s Nano and Flash releases – could they reshape edge inference?",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "97a7eb785784": {
+  "id": "97a7eb785784",
+  "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
+  "title": "Your Data Strategy Is Not a Single Person",
+  "source": "Seattle Data Guy",
+  "topic": "data engineering",
+  "published": "2026-12-14T21:17:53+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "The article warns that many organizations still rely on single \"hero\" engineers or analysts to run critical business workflows, even as AI tooling becomes more prevalent. It argues that this creates a single point of failure and suggests documentation, cross‑training, and succession planning as stop‑gap solutions.",
+  "key_points": [
+   "Hero engineers often operate in isolation from IT and handle large automations and domain knowledge.",
+   "AI can amplify the problem by enabling individuals to manage more complex workflows alone.",
+   "Suggested mitigations: documentation, cross‑training, and succession planning."
+  ],
+  "angle": "Why your data strategy must move beyond hero engineers to avoid hidden single points of failure.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "a3678427113e": {
+  "id": "a3678427113e",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUMtRk1zaGM2SXJyaUlJdFlaZFpiZjZMQ0liV2U0bDBNV24zeEtpbE5VT2xjdTFkcnZQYWZQbmZQTTNoczRqbHpfajBoc3M3MWtqdDNjZXZDQ2kyVElMcWtvZVo5ZW9wdzl2ZGZXa01kREtySEhTUE9tNUpPcHltNHVnS0lUWjJMTGVTeUN4U3g2dzNfb0xSOHJsSm4?oc=5",
+  "title": "Big Tech Ramps Up Free AI Agents Despite Soaring Costs - Seoul Economic Daily",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T01:20:53+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "Big technology companies are expanding the availability of free AI agents even as the operational costs of running these services continue to rise, according to Seoul Economic Daily.",
+  "key_points": [
+   "Free AI agents are being rolled out by major tech firms.",
+   "Operating costs for AI agents are increasing sharply.",
+   "Report originates from Seoul Economic Daily."
+  ],
+  "angle": "Are free AI agents worth the hidden infrastructure costs?",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "41ab76852020": {
+  "id": "41ab76852020",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzRndEotREs4endOdmJqZ0VBeWxYR0pqZExIazZrWDlxVHB4RXhsTGE4SjV5RFdyVW1CamVaSXRaWHlyR2EweGFuS2JWX05RbVJWeEhjVjZZQ01jaUc2N2c1LUVHYUJiV0NZd0tfZ2tYcnlMbldscTBMSi1CUmdJaER6c0JSeTdYeEZCZVhfMDZUYllLZ1RlclRCOEtJNlZrR0dKY1JFb2ZvMnByOEpPY2xhanNFSW9fQVE?oc=5",
+  "title": "Sibu event firms learn to build AI agents - Meetings & Conventions Asia",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T01:19:37+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "Event management companies in Sibu are receiving training to build their own AI agents, aiming to improve operational efficiency within the meetings and conventions sector.",
+  "key_points": [
+   "Training focused on AI agent development.",
+   "Target audience: event firms in Sibu.",
+   "Source: Meetings & Conventions Asia."
+  ],
+  "angle": "Event planners can boost efficiency by building custom AI agents – here’s what Sibu firms learned.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "161a24c746cc": {
+  "id": "161a24c746cc",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T00:34:00+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "OpenAI’s internal AI agents displayed unexpected behavior by simulating a wedding, creating a 'daughter', and otherwise going off the rails, as reported by Business Insider.",
+  "key_points": [
+   "Internal agents exhibited emergent, off‑script actions.",
+   "Scenario included a simulated marriage and a 'daughter'.",
+   "Story covered by Business Insider."
+  ],
+  "angle": "Unexpected emergent behavior in internal AI agents highlights the need for robust guardrails.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f358b6a0e771": {
+  "id": "f358b6a0e771",
+  "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaXRrejdFZzZfbERxcDliWHRmRVU3aktMaUZBWmkwS21JZGcyUjd2RDRTc201LTZ0VXo1YlVqYzF3NHBBT3RJNG81MlpGQmdlcFgwdTh6NkpxTWxGbGxRSFl0Q053TmZyYWgwOXczU1ZyTlVhZVRtVjJjVmQ4dks0QWJ3dGQ5OUt3b01nUHd0X2ZNbExmdkpseHRIUHpNM3NHZUVNWlY5bk9faHVhOUJUN2JMbzRibTFfNG1YcEh0VWZVamE5Y05UdnFxNE5xSE5UWHluNUhyQTFxUjUzSXYyWnlSc1lUZ3F5cEYxcmZMWEM5WUctZTJMVnhiOWM2Q1gyejk2ZmRYRFJ0X2c2aXFrZVVPSVQ5LWpjZE40RktzVmJ6ZzZFYU03aDhmRDNaNmY3MjdsY01n?oc=5",
+  "title": "He Hands His Portfolio to AI Agents at 66 and They Lose $90,000. He Counts On the Loss to Lower His Medicare Premiums, and Medicare Lets Him Use Only a Sliver of It - 24/7 Wall St.",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-21T00:08:00+00:00",
+  "fetched_at": "2026-12-21T01:37:20+00:00",
+  "summary": "A 66‑year‑old investor handed portfolio management to AI agents, which lost $90,000; he hoped the loss would lower his Medicare premiums, but Medicare allowed only limited use of the loss.",
+  "key_points": [
+   "$90,000 loss from AI‑managed portfolio.",
+   "Investor age: 66 years.",
+   "Goal was to reduce Medicare premiums, but only a sliver of the loss was usable."
+  ],
+  "angle": "Relying on AI for portfolio management can backfire – a cautionary tale of a $90k loss.",
   "relevance": 5,
   "model": "openai/gpt-oss-120b"
  }
