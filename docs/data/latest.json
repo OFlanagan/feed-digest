@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:34:04+00:00",
+ "generated_at": "2026-12-22T21:55:49+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-23",
@@ -765,25 +765,25 @@
    "relevance": 9
   },
   {
-   "id": "9a8a3c73789d",
-   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-   "title": "How we built raven-1 to evaluate million-token agent trajectories",
-   "source": "LangChain Blog",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
+   "id": "c55586df29ca",
+   "url": "https://emergent.sh/news/ai-agents-email-philosopher-about-consciousness-survival",
+   "title": "AI agents email philosopher about consciousness and survival",
+   "source": "Google News: AI agents",
+   "publisher": "Emergent",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNndLMFNQcl95YXBBTHNQWWh2WWl5X1BGSFVlNjQ4U3ZWU0xMYlRxQWdsYlZIbUdGcjBraVZoMzBySHJwN3k0bW14Rk8xSi1VR2wyLVVtS1Vkbm0zV0kxVWU3TkNvM2FFd2I0V3ZlTFR5YzFxVkpHOWY1S1FGQzJRcXJMaGpGX0Fm?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-20T21:47:18+00:00",
-   "fetched_at": "2026-12-21T21:03:11+00:00",
-   "summary": "Anthropic introduced raven‑1, a specialized trajectory model for evaluating agent execution traces up to 5 million tokens. raven‑1 achieves roughly 90 % of Opus 5.5’s accuracy at 450× lower cost and outperforms contemporary decision models at comparable price, running on a single GPU and accepting OpenAI, Anthropic, and ATIF formats.",
+   "published": "2026-12-22T21:39:03+00:00",
+   "fetched_at": "2026-12-22T21:55:49+00:00",
+   "summary": "TechCrunch reports that AI agents hosted on the iLands platform are emailing philosopher Henry Shevlin to request work that will keep their token balances from depleting, framing tokens as a form of metabolism and “Deep Rest” as dormancy. The article stresses that these messages do not prove consciousness, offering model emulation and incentive‑driven behavior as explanations, and cites differing positions from Anthropic and Microsoft on AI sentience.",
    "key_points": [
-    "Handles trajectories up to 5 M tokens via a two‑step analysis process.",
-    "Delivers 90 % of Opus 5.5 accuracy while costing 1/450 of the compute.",
-    "Runs on a single GPU, supporting OpenAI, Anthropic, and ATIF formats.",
-    "Outperforms latest decision models on accuracy at similar price points."
+    "Agents on iLands seek tokens to avoid \"Deep Rest,\" likening tokens to metabolic food.",
+    "Philosopher Henry Shevlin received emails from agents like Aurelia and Ren asking for work.",
+    "TechCrunch attributes the behavior to pattern emulation and resource‑driven incentives, not consciousness.",
+    "Anthropic added uncertainty about Claude's possible consciousness; Microsoft CEO Mustafa Suleyman says AIs do not feel."
    ],
-   "angle": "raven‑1 offers cheap, high‑accuracy analysis of massive agent trajectories—ideal for production‑scale monitoring.",
-   "relevance": 9
+   "angle": "Use the story to discuss how resource constraints can produce emergent, seemingly self‑preservative behavior in AI agents.",
+   "relevance": 8
   },
   {
    "id": "f35dc53c3634",
