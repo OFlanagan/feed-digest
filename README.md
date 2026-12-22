@@ -41,7 +41,10 @@ If a run can't summarize anything, or more than half the feeds fail, the job fai
 
 ## Phone notifications
 
-Each morning's briefing is pushed to your phone with [ntfy](https://ntfy.sh): install the ntfy app and
+Each morning's briefing is posted to Discord when the `DISCORD_WEBHOOK_URL` repo secret is set (channel
+settings → Integrations → Webhooks). To send the latest one again: `gh workflow run digest.yml -f resend=true`.
+
+If Discord isn't set or fails, it goes to your phone with [ntfy](https://ntfy.sh): install the ntfy app and
 subscribe to the topic stored in the `NTFY_TOPIC` repo secret. Treat the topic name like a password:
 anyone who knows it can read the notifications. Remove the secret to turn notifications off.
 

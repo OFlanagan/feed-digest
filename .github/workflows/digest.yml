@@ -6,7 +6,12 @@ on:
     # 6:10am Auckland for the morning briefing: 17:10 UTC in summer (NZDT), 18:10 UTC in winter (NZST).
     # The run that isn't at 6am local is just an ordinary refresh.
     - cron: "10 17,18 * * *"
-  workflow_dispatch: {}       # "Run workflow" button in the Actions tab
+  workflow_dispatch:          # "Run workflow" button in the Actions tab
+    inputs:
+      resend:
+        description: "Only re-send the latest briefing notification"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # to commit the updated data files
@@ -26,16 +31,25 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Re-send the latest briefing
+        if: inputs.resend
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: uv run python -m digest.notify
+
       - name: Fetch, summarize, publish
+        if: ${{ !inputs.resend }}
         env:
           LLM_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://openrouter.ai/api/v1' }}
           LLM_MODELS: ${{ vars.LLM_MODELS || 'google/gemma-4-31b-it:free,openai/gpt-oss-120b' }}
         run: uv run python -m digest
 
       - name: Commit data
-        if: always()          # save fetched items even if summarizing failed
+        if: ${{ always() && !inputs.resend }}   # save fetched items even if summarizing failed
         run: |
           git config user.name "feed-digest bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

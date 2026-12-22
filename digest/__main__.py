@@ -169,9 +169,12 @@ def main() -> int:
         _write(OUT / "briefing.json", brief)
         old_brief = brief
         since24 = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
-        strong = sum(1 for it in summarized if _sort_key(it) >= since24 and (it.get("relevance") or 0) >= 7)
-        if notify.briefing(brief, strong):
-            log.info("sent briefing notification")
+        day = [it for it in summarized if _sort_key(it) >= since24]
+        strong = sum(1 for it in day if (it.get("relevance") or 0) >= 7)
+        day.sort(key=lambda it: it.get("relevance") or 0, reverse=True)
+        used = notify.briefing(brief, day, strong)
+        if used:
+            log.info("sent briefing notification via %s", used)
     since48 = (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
     top = sorted((it for it in summarized if _sort_key(it) >= since48),
                  key=lambda it: it.get("relevance", 0), reverse=True)[:40]
