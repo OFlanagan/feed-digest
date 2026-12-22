@@ -7843,16 +7843,17 @@
   "via_url": "https://news.ycombinator.com/item?id=50960488",
   "via": "Hacker News",
   "fetched_at": "2026-12-22T15:57:35+00:00",
-  "summary": "Andon Labs released Vending‑Bench 3, a benchmark where teams of AI agents run a vending‑machine enterprise, now featuring more machines, multi‑agent collaboration, a richer demand model, and real‑world complexities like taxes and human employees. The best‑performing model, GPT‑6.3 Astra, can negotiate, purchase, and scale its operations without performance degradation after thousands of tool calls.",
+  "summary": "Vending‑Bench 3 is a new benchmark that measures how AI agents manage a vending‑machine business over a simulated year, now using two‑agent teams with shared resources and email coordination. The leaderboard shows Astra 6.3 achieving an average business value of $73,596—about five times higher than the next best model—while expanding to 16 machines, whereas several other models lost money or went bankrupt. The benchmark improves on VB2 with a more realistic environment, better demand modeling, and eliminated exploits.",
   "key_points": [
-   "Adds more machines and multi‑agent collaboration",
-   "Includes taxes, insurance, human employees for realism",
-   "Best model: GPT‑6.3 Astra, shows no degradation after thousands of calls",
-   "Improved demand model and scripting/hooks for agent automation"
+   "Vending‑Bench 3 evaluates AI agents that run a simulated vending‑machine business for a year, using two‑agent teams.",
+   "Astra 6.3 tops the leaderboard with an average end‑value of $73,596, roughly five times the runner‑up and expanding to 16 machines in a single run.",
+   "Seven of the 19 tested models fell below the starting capital of $5,550, and four went bankrupt; Mistral Large 4 had the most bankruptcies.",
+   "VB3 adds realistic demand simulation, multi‑agent collaboration via shared account and email, and fixes exploits found in VB2."
   ],
-  "angle": "Vending‑Bench 3 pushes long‑term coherence testing for multi‑agent systems.",
-  "relevance": 7,
-  "model": "openai/gpt-oss-120b"
+  "angle": "What Astra’s 5× lead in Vending‑Bench 3 tells us about multi‑agent coordination strategies.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b",
+  "article_text": true
  },
  "4dd9438ca941": {
   "id": "4dd9438ca941",
@@ -8073,6 +8074,245 @@
   ],
   "angle": "Implement a hybrid security gate that blends deterministic policies with LLM judgment to protect autonomous agents at scale.",
   "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "1e960c35a766": {
+  "id": "1e960c35a766",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+  "title": "What if your data analytics agent can learn in between requests?",
+  "source": "GitHub Blog: AI & ML",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:00:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "GitHub’s Qubot, a Copilot‑powered analytics agent, now runs two automated learning loops that operate between user requests to improve accuracy and speed. A nightly job builds a searchable library from historic query logs, while a weekly job reviews session logs and creates focused PRs; both produce artifacts that are actionable, generalizable and non‑obvious. These loops helped Qubot answer warehouse questions three times faster in experiments.",
+  "key_points": [
+   "Qubot answers data‑warehouse queries 3× faster with curated context.",
+   "Nightly automation builds a reusable query library from historic logs.",
+   "Weekly automation reviews session logs and proposes fixes via PRs.",
+   "Artifacts must be actionable, generalizable, and non‑obvious."
+  ],
+  "angle": "GitHub’s Qubot shows a pragmatic path to self‑improving agents by automating nightly query mining and weekly log‑driven PR fixes.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "32bec2de0d3b": {
+  "id": "32bec2de0d3b",
+  "url": "https://tldr.tech/ai/2026-12-22",
+  "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+  "source": "TLDR AI",
+  "topic": "AI engineering",
+  "published": "2026-12-22T00:00:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing, with Opus 5.6 scoring 65 on the Artificial Analysis Intelligence Index, surpassing GPT‑6.3 Astra’s 61. OpenAI announced the Voyager program, granting partners early access to GPT‑Ada for high‑impact domains, and launched GPT‑6.2 Cyber, a model that outperforms Gemini Titanium on a Chrome‑exploit benchmark. Anthropic also published version 2 of Claude’s constitution, adding safety rules for autonomous multi‑agent work.",
+  "article_text": true,
+  "key_points": [
+   "Claude Opus 5.6 scores 65 on AI Analysis Index, ahead of GPT‑6.3 Astra (61).",
+   "OpenAI Voyager provides early access to GPT‑Ada for transformative projects.",
+   "GPT‑6.2 Cyber outperforms Gemini Titanium on known Chrome vulnerability attacks.",
+   "Claude constitution v2 adds rules for autonomous multi‑agent safety and passive behavior."
+  ],
+  "angle": "Opus 5.6 and GPT‑6.2 Cyber push the frontier while Anthropic tightens multi‑agent safety – the arms race is heating up.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "449360d65cfa": {
+  "id": "449360d65cfa",
+  "url": "https://alphasignal.ai/news/mistral-s-mistral-5-flash-beats-claude-on-math-olympiad-for-under-1?utm_source=rss&utm_medium=feed",
+  "title": "Mistral's Mistral 5 Flash Beats Claude on Math Olympiad for Under $1",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:27:06+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Mistral launched an open‑science research group called Mistral Discovery and released two open‑weight models, Mistral 5 Flash and Mistral 5 Nano. Flash, with 422 B parameters, scored a perfect 42/42 on the IMO 2026 benchmark for under $1, while Nano solved four Erdős problems on a laptop for under $3 and is roughly seven times smaller than Kimi K3.1. The effort is backed by partners such as CNRS, INRIA, CERN, ASML and Samsung.",
+  "article_text": true,
+  "key_points": [
+   "Mistral Discovery modeled on Bell Labs/CERN aims to open‑source weights, data and methods.",
+   "Flash (422 B params) is ~7× smaller than Kimi K3.1 (2.8 T) and cost <$1 for IMO 2026 perfect score.",
+   "Nano re‑solved four Erdős problems on a student laptop for <$3.",
+   "Partnerships include CNRS, INRIA, CERN, ASML and Samsung."
+  ],
+  "angle": "Open‑weight, laptop‑scale math models can now beat trillion‑parameter rivals for under a dollar – a democratizing shift for research.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "254b06a274fa": {
+  "id": "254b06a274fa",
+  "url": "https://alphasignal.ai/news/vals-ai-s-gpt-skydive-beats-minecraft-without-seeing-the-game-code?utm_source=rss&utm_medium=feed",
+  "title": "Vals AI's GPT Skydive Beats Minecraft Without Seeing the Game Code",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:16:19+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Vals AI’s GPT Skydive agent, built on OpenAI’s GPT‑6.1 Terra, completed Minecraft end‑to‑end by only reading the screen and controlling mouse/keyboard, without any game APIs or human help. It defeated a recently buffed Ender Dragon and reached the credits, improving on the prior GPT‑6 Astra record that died to a creeper. Details on the model’s memory, latency and logs were not independently audited.",
+  "article_text": true,
+  "key_points": [
+   "Operates solely with vision input and mouse/keyboard output.",
+   "Built on GPT‑6.1 Terra, a rebuilt real‑time computer‑use stack.",
+   "Beat a strengthened Ender Dragon, unlike the earlier GPT‑6 Astra attempt.",
+   "No public action log or independent verification provided."
+  ],
+  "angle": "Pixel‑level computer‑use agents are catching up – GPT‑Skydive shows end‑to‑end Minecraft mastery without any game hooks.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "59026263d2cb": {
+  "id": "59026263d2cb",
+  "url": "https://alphasignal.ai/news/cognition-brings-devin-to-iphone-so-developers-code-on-the-go?utm_source=rss&utm_medium=feed",
+  "title": "Cognition Brings Devin to iPhone So Developers Code on the Go",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:15:46+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Cognition released Devin for iOS, a native iPhone client that lets developers launch, monitor and review work performed by its autonomous coding agent. Sessions run on cloud VMs, persisting when the phone is offline, and the app supports starting sessions, PR review/merge, and voice‑driven planning, powered by Claude Opus 4.5 and Sonnet 4.5. No Android version is currently available.",
+  "article_text": true,
+  "key_points": [
+   "Native iPhone app for Cognition’s autonomous coding agent.",
+   "Cloud VM sessions continue when the phone disconnects or sleeps.",
+   "Features: start sessions, review/merge PRs, Devin Voice for live planning.",
+   "Powered by Claude Opus 4.5 and Sonnet 4.5; Android version not announced."
+  ],
+  "angle": "Code on the go: Cognition’s iOS Devin brings autonomous PR work to your pocket, but Android users still wait.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "825a38bd29cb": {
+  "id": "825a38bd29cb",
+  "url": "https://alphasignal.ai/news/anthropic-s-claude-now-remembers-your-passwords-to-browse-sites-automatically?utm_source=rss&utm_medium=feed",
+  "title": "Anthropic's Claude Now Remembers Your Passwords to Browse Sites Automatically",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:10:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Anthropic is beta‑testing Saved Logins, letting Claude store website credentials and sign in automatically during its cloud‑browser tasks. Passwords are entered in a credential card outside the chat, encrypted by default with a user passkey, and never exposed to the model; an “always‑allow” mode enables unattended sign‑ins. The feature is limited to US users on Pro/Max/Ultra plans, excludes banks/SSO providers, and passwords expire after 90 days.",
+  "article_text": true,
+  "key_points": [
+   "Claude can reuse saved website logins during browser automation.",
+   "Passwords never enter the LLM; they are entered in a separate credential card.",
+   "Default mode encrypts with a passkey; always‑allow mode permits unattended sign‑ins.",
+   "Beta limited to US, Pro/Max/Ultra plans; banks/SSO excluded; credentials expire after 90 days."
+  ],
+  "angle": "Claude’s saved‑login beta brings persistent automation but raises security trade‑offs – passwords stay out of the LLM but live in the browser UI.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "69072b3ca8bb": {
+  "id": "69072b3ca8bb",
+  "url": "https://alphasignal.ai/news/figure-puts-400-figure-03-robots-in-a-5-minute-learning-loop?utm_source=rss&utm_medium=feed",
+  "title": "Figure Puts 400 Figure 03 Robots in a 5-Minute Learning Loop",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T16:00:35+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Figure unveiled The Loop, a facility housing 400 Figure 03 humanoid robots that autonomously wash dishes and load dishwashers. Every five minutes the fleet uploads its experience, fine‑tunes Figure’s largest models, and receives OTA policy updates, enabling controlled RL experiments with real statistical power. The robots communicate over 10 Gbps millimeter‑wave links to handle the data flow.",
+  "article_text": true,
+  "key_points": [
+   "400 humanoid robots operate in a single building on a dish‑washing task.",
+   "A 5‑minute learning loop: upload data, fine‑tune models, OTA policy update.",
+   "Robots have 10 Gbps mmWave connectivity for rapid data transfer.",
+   "Fleet can be split into groups for controlled RL experiments."
+  ],
+  "angle": "Figure’s 5‑minute loop shows how massive on‑site fleets can accelerate real‑world RL – 400 dish‑washing bots iterating every minute.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "79bdbbb20c3c": {
+  "id": "79bdbbb20c3c",
+  "url": "https://alphasignal.ai/news/together-ai-adds-deepseek-v4-1-flash-1214-at-90-less-cost?utm_source=rss&utm_medium=feed",
+  "title": "Together AI Adds DeepSeek V4.1 Flash 1214 at 90% Less Cost",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-22T03:42:41+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Together AI added DeepSeek V4.1 Flash 1214, a 552 B MoE model with 16 B active decode parameters, 1 M token context, MIT license and image support, priced at $0.24 input / $0.96 output per 1 M tokens. Benchmarks show Terminal‑Bench 4.1 jumping to 61.1, OSWorld V2.1 reaching 83.3, and a Coding Agent Index score of 49 matching Kimi K3.1 Pro while using one‑sixth the active parameters. Average agent task cost drops to $0.43 versus $2.94 for Kimi K3.1 Pro.",
+  "article_text": true,
+  "key_points": [
+   "Pricing: $0.24 input / $0.96 output per 1 M tokens.",
+   "552 B MoE, 16 B active decode params, 1 M context, MIT license, image input.",
+   "Benchmarks: Terminal‑Bench 4.1 → 61.1, OSWorld V2.1 → 83.3, Coding Agent Index 49 (Kimi‑level).",
+   "Agent task cost $0.43 vs $2.94 for Kimi K3.1 Pro at comparable quality."
+  ],
+  "angle": "DeepSeek V4.1 Flash delivers Kimi‑level agent performance at a fraction of the cost – a game changer for budget‑constrained AI agents.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f3895e62a6bb": {
+  "id": "f3895e62a6bb",
+  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "title": "Embedding-free topic discovery in Google Shopping",
+  "source": "Google Research",
+  "topic": "AI engineering",
+  "published": "2026-12-22T15:57:40+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Google Research introduced the Conversational Architecture for LLM‑Led Iterative Organization and Partitioning Engine, an embedding‑free topic discovery framework that works entirely in the discrete text domain using LLMs and provides formal differential‑privacy guarantees. Deployed in Google Shopping, it powers privacy‑preserving shopper‑intent insights across millions of queries, overcoming the limitations of k‑anonymity frequency thresholds and vector‑based clustering.",
+  "article_text": true,
+  "key_points": [
+   "Embedding‑free topic discovery using LLMs, no dense vector clustering.",
+   "Provides formal differential‑privacy guarantees for user privacy.",
+   "Applied to Google Shopping intent intelligence over millions of queries.",
+   "Addresses shortcomings of k‑anonymity frequency thresholds for long queries."
+  ],
+  "angle": "Google’s DP‑backed, embedding‑free LLM topic engine offers privacy‑first intent mining at scale – a new alternative to vector clustering.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "22f9f4477718": {
+  "id": "22f9f4477718",
+  "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+  "title": "Getting the most out of Opus 5.6",
+  "source": "Claude News",
+  "topic": "AI engineering",
+  "published": "2026-12-21T00:00:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Claude announced Opus 5.6, highlighting stronger visual reasoning, better handling of drawings and screenshots, and more precise mouse interactions. The model does additional self‑checking, which increases latency but improves output quality, as demonstrated by superior chess‑engine, shogi, and Go implementations compared with Opus 5.5. The article also shares prompting tips such as sending follow‑up prompts to manage the extra checking.",
+  "article_text": true,
+  "key_points": [
+   "Opus 5.6 reads drawings and screenshots more reliably and produces higher‑quality visual output (3D scenes, animation, games).",
+   "It performs more internal checking, so tasks often take longer than with Opus 5.5.",
+   "In a head‑to‑head test, Opus 5.6 built a chess engine faster and then self‑trained a small neural network to improve position evaluation, outperforming Opus 5.5.",
+   "The model also showed gains on shogi and Go engine construction."
+  ],
+  "angle": "Why you should add a verification step when prompting Opus 5.6 to unlock its higher‑fidelity visual output.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "945597f48594": {
+  "id": "945597f48594",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+  "source": "Claude News",
+  "topic": "AI engineering",
+  "published": "2026-12-21T00:00:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Claude released Opus 5.6 and Sonnet 5.6, emphasizing higher intelligence for coding, analysis, and design while keeping pricing unchanged. Opus 5.6 excels in visual tasks and simulation building, whereas Sonnet 5.6 offers clearer conversational output and is now the default on the free tier. Both models ship with strict safety safeguards for high‑risk domains and are rolled out in Claude Duet and the new 3D Builds capability; holiday usage limits are temporarily increased.",
+  "article_text": true,
+  "key_points": [
+   "Claude Opus 5.6 and Sonnet 5.6 launch at the same per‑token price as their 5.5 predecessors.",
+   "Opus 5.6 adds major vision and spatial‑awareness gains; Sonnet 5.6 delivers clearer, more readable responses and becomes the default on the free plan.",
+   "Both models include conservative safeguards covering biology, cybersecurity, AI pre‑training research, and cryptography, redirecting high‑risk requests to older models.",
+   "Holiday usage limits are doubled for eligible paid plans, and the models are integrated into Claude Duet and the new Claude 3D Builds feature."
+  ],
+  "angle": "How the new safety guardrails might affect your high‑risk AI workflows with Opus 5.6.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5ac4b853eee3": {
+  "id": "5ac4b853eee3",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "source": "Mistral News",
+  "topic": "AI engineering",
+  "published": "2026-12-22T00:00:00+00:00",
+  "fetched_at": "2026-12-22T17:10:57+00:00",
+  "summary": "Mistral AI announced Mistral Discovery, a new research team that combines domain scientists, AI researchers and engineers to advance scientific discovery with open, sovereign AI models. The initiative partners with institutions such as CNRS, INRIA and CERN, emphasizes reproducibility and open tools, and currently comprises about a dozen scientists with plans to expand using Mistral’s compute resources.",
+  "article_text": true,
+  "key_points": [
+   "Mistral Discovery modeled after Bell Labs, focuses on open‑science AI.",
+   "Partnerships include CNRS, INRIA, CERN.",
+   "Emphasis on reproducibility, open tools, and scientific sovereignty.",
+   "Team of ~12 scientists, slated to grow with Mistral compute backing."
+  ],
+  "angle": "Mistral’s Discovery team signals a push for open‑science AI, challenging the closed‑model monopoly.",
+  "relevance": 5,
   "model": "openai/gpt-oss-120b"
  }
 }
