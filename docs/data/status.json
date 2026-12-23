@@ -1,215 +1,216 @@
 {
- "last_run": "2026-12-22T21:55:49+00:00",
+ "last_run": "2026-12-23T06:16:11+00:00",
  "feeds_ok": 34,
  "feeds_total": 34,
- "new": 3,
- "summarized": 3,
+ "new": 38,
+ "summarized": 38,
  "failed": 0,
  "pending": 0,
  "feeds": {
   "Data Engineering Weekly": {
    "ok": true,
    "found": 20,
-   "recent": 3,
-   "at": "2026-12-22T21:55:49+00:00"
+   "recent": 4,
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Seattle Data Guy": {
    "ok": true,
-   "found": 20,
-   "recent": 1,
-   "at": "2026-12-22T21:55:49+00:00"
+   "found": 100,
+   "recent": 0,
+   "at": "2026-12-23T06:16:11+00:00",
+   "via": "fallback"
   },
   "Databricks Blog": {
    "ok": true,
    "found": 10,
    "recent": 10,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Google News: data engineering": {
    "ok": true,
    "found": 100,
-   "recent": 11,
-   "at": "2026-12-22T21:55:49+00:00"
+   "recent": 12,
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "dbt Blog": {
    "ok": true,
    "found": 25,
    "recent": 2,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "MotherDuck Blog": {
    "ok": true,
    "found": 15,
    "recent": 2,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hacker News: data engineering": {
    "ok": true,
    "found": 0,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Simon Willison": {
    "ok": true,
    "found": 30,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Latent Space": {
    "ok": true,
    "found": 20,
    "recent": 14,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Eugene Yan": {
    "ok": true,
    "found": 216,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Chip Huyen": {
    "ok": true,
    "found": 10,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hugging Face Blog": {
    "ok": true,
    "found": 100,
    "recent": 13,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "OpenAI News": {
    "ok": true,
    "found": 1490,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "GitHub Blog: AI & ML": {
    "ok": true,
    "found": 10,
    "recent": 7,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Google News: AI agents": {
    "ok": true,
    "found": 100,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "LangChain Blog": {
    "ok": true,
    "found": 100,
    "recent": 14,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hacker News: agentic": {
    "ok": true,
    "found": 15,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hacker News: MCP": {
    "ok": true,
-   "found": 10,
-   "recent": 10,
-   "at": "2026-12-22T21:55:49+00:00"
+   "found": 12,
+   "recent": 12,
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hacker News: LLM": {
    "ok": true,
-   "found": 11,
-   "recent": 11,
-   "at": "2026-12-22T21:55:49+00:00"
+   "found": 13,
+   "recent": 13,
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Interconnects": {
    "ok": true,
    "found": 20,
    "recent": 3,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "The Pragmatic Engineer": {
    "ok": true,
    "found": 20,
    "recent": 4,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Hamel Husain": {
    "ok": true,
    "found": 20,
    "recent": 1,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Lilian Weng": {
    "ok": true,
    "found": 53,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Ahead of AI (Sebastian Raschka)": {
    "ok": true,
    "found": 20,
    "recent": 3,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "TLDR AI": {
    "ok": true,
    "found": 20,
    "recent": 7,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "The Batch (via Google News)": {
    "ok": true,
    "found": 100,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Import AI (Jack Clark)": {
    "ok": true,
    "found": 10,
    "recent": 0,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "AlphaSignal": {
    "ok": true,
    "found": 50,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "found": 100,
    "recent": 6,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Google Research": {
    "ok": true,
    "found": 100,
    "recent": 6,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Anthropic News": {
    "ok": true,
    "found": 75,
    "recent": 7,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Anthropic Research": {
    "ok": true,
-   "found": 71,
-   "recent": 7,
-   "at": "2026-12-22T21:55:49+00:00"
+   "found": 74,
+   "recent": 8,
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Claude News": {
    "ok": true,
    "found": 36,
    "recent": 15,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   },
   "Mistral News": {
    "ok": true,
    "found": 101,
    "recent": 2,
-   "at": "2026-12-22T21:55:49+00:00"
+   "at": "2026-12-23T06:16:11+00:00"
   }
  }
 }
