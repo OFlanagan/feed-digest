@@ -11691,5 +11691,112 @@
   "angle": "A single, well‑curated repo now offers plug‑and‑play agents for any major LLM, dramatically shortening production setup time.",
   "relevance": 8,
   "model": "openai/gpt-oss-120b"
+ },
+ "3e4d21f8c14f": {
+  "id": "3e4d21f8c14f",
+  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
+  "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-23T21:38:28+00:00",
+  "publisher": "PYMNTS.com",
+  "fetched_at": "2026-12-23T21:55:25+00:00",
+  "summary": "In the past week Anthropic released a new version of its Opus model, OpenAI kept its newest frontier model invitation‑only while showcasing a live‑video voice model, and Google shipped a workhorse model aimed at multi‑agent workloads. Open‑weight providers also launched models with computer‑use capabilities, increasing competition for premium AI offerings.",
+  "via_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjhjVk1mVlZ1U09DaGFoNGV5dk5aNkZSdnV6VmNMZmdJUFN5WlBTUFIyUkphR2lpQ0thajJKai1pRmhQWU9HalYyMVJOY20tWmJnTk1TZ29UZmtmMDcyUGJhT3JoZURHdDVUMzVFNjBab3dkckh6Z3ZnZkF4NGJYR1ROZFlxX0JmTkdpZ2xSenk1cXNubVV4LVk4eS04VWt3SUxqejZOamZPZmFzdndIX0Z6by1DVjhDSEFla1B3?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Anthropic's new Opus model was demonstrated on financial documents.",
+   "OpenAI's frontier model is invitation‑only; its voice model supports live video.",
+   "Google released a multi‑agent workhorse model.",
+   "Open‑weight providers introduced computer‑use capable agents."
+  ],
+  "angle": "Discuss how the surge of cheaper, capable agents forces premium providers to double‑down on performance, safety, or unique tooling.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "3b3dda2a890c": {
+  "id": "3b3dda2a890c",
+  "url": "https://www.labmanager.com/how-agentic-ai-can-improve-equipment-reliability-and-reduce-lab-operating-costs-36454",
+  "title": "How Agentic AI Can Improve Equipment Reliability and Reduce Lab Operating Costs",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-23T21:31:02+00:00",
+  "publisher": "Lab Manager",
+  "fetched_at": "2026-12-23T21:55:25+00:00",
+  "summary": "A Lab Manager article proposes that agentic AI can be applied to improve equipment reliability and lower operating costs in laboratory environments.",
+  "via_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RsTDVERlVvd1FwRDE3ZUNjREhaM1lqU2gtYW1zdHpfTHRmQ0hUTGgtQW13R2NBNzhzTjB2QXhtblVpdnNlWm5pSG8tMm5rZU1obm1xdUtYZHFOYldmUENrY1h5SlBxTmhOb1JndnpqUEhST1pSSUwtRFlGd2pSRnhtWk8xcDg0TDQwMllVM3JyQmhJaER1S0V1WkIweGN3Y2h2ZzY5b2Q3S2VURDVVSXp3?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Agentic AI is presented as a way to boost equipment reliability.",
+   "Potential cost reductions in lab operations are highlighted."
+  ],
+  "angle": "Invite lab engineers to share pilot ideas for using autonomous agents to monitor and maintain critical equipment.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
+ },
+ "bbef64f1a494": {
+  "id": "bbef64f1a494",
+  "url": "https://www.scworld.com/perspective/stop-worrying-about-rogue-ai-agents-your-bots-already-have-the-keys",
+  "title": "Stop worrying about rogue AI agents: Your ‘bots’ already have the keys",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-23T21:27:39+00:00",
+  "publisher": "SC Media",
+  "fetched_at": "2026-12-23T21:55:25+00:00",
+  "summary": "SC Media argues that worries about rogue AI agents are overstated because existing bots already possess the necessary access keys to act within systems.",
+  "via_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1Q2OXlLWmFMbVVzcVB0U1lYcUltaXJVNEVZQUVjTEs5VDFVSUVsRTVHZHR2NDNOVTJhWTZTbFNPSTNvVDVOeWFtc254QmsyRnE5Y24yb3lqaXkzRDBrNmRSei1ldVhyNks4b0pNUWVxRmtkVmQyaU85aWdJb1JIQmVJQkNxYmI4bFBkeE5DQmNzc1NoZFZTd2ZndDY5aUE3OWJYRXBB?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "The article claims bots already have the keys to operate autonomously.",
+   "It suggests the focus should shift from rogue‑agent fears to other security concerns."
+  ],
+  "angle": "Caution practitioners against hype‑driven security scares and encourage concrete access‑control reviews.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "3ac06279d1ef": {
+  "id": "3ac06279d1ef",
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "source": "Hacker News: agentic",
+  "topic": "agentic development",
+  "published": "2026-12-23T19:56:25+00:00",
+  "via_url": "https://news.ycombinator.com/item?id=51028083",
+  "via": "Hacker News",
+  "fetched_at": "2026-12-23T21:55:25+00:00",
+  "summary": "The article compares Firecracker and gVisor as sandboxing options for AI agents. Firecracker runs a separate Linux kernel per microVM via KVM, ideal for agents that need Docker, dynamic toolchains, or block‑device filesystems. gVisor provides a user‑space Go kernel, works without KVM, integrates with Kubernetes RuntimeClass, and supports NVIDIA GPUs via nvproxy, making it better for static toolchains and GPU‑enabled workloads.",
+  "article_text": true,
+  "key_points": [
+   "Firecracker creates a microVM with its own Linux kernel using KVM.",
+   "gVisor uses a user‑space kernel written in Go, requiring no KVM.",
+   "Firecracker supports Docker Compose inside the sandbox; gVisor does not.",
+   "gVisor offers NVIDIA GPU access via nvproxy, while Firecracker’s GPU passthrough is still preview and cannot be snapshotted."
+  ],
+  "angle": "Guide engineers on selecting between Firecracker and gVisor based on workload dynamism, Kubernetes integration, and GPU requirements.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "387f8417f9ac": {
+  "id": "387f8417f9ac",
+  "url": "https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-healthcare-ai-benchmark-beating-gemini-by-8?utm_source=rss&utm_medium=feed",
+  "title": "Anthropic's Claude Opus 5.6 Tops Healthcare AI Benchmark, Beating Gemini by 8 Points",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-23T20:16:51+00:00",
+  "fetched_at": "2026-12-23T21:55:25+00:00",
+  "summary": "Anthropic's Claude Opus 5.6 achieved a score of 70 on the Artificial Analysis Healthcare & Medical Index, improving 14 points over Opus 5.5 and surpassing Gemini 4 Neon by eight points. The model’s pass rate on medical‑record reasoning rose from 28% to 59%, accuracy reached 96%, and output tokens dropped 54%, roughly halving per‑task cost.",
+  "article_text": true,
+  "key_points": [
+   "Claude Opus 5.6 scores 70 on the healthcare index, +14 over 5.5.",
+   "Medical‑record reasoning pass rate jumps to 59% (up from 28%).",
+   "Accuracy on the same benchmark reaches 96% (up from 37%).",
+   "Output tokens reduced by 54%, cutting cost per task about 50%."
+  ],
+  "angle": "Highlight how Opus 5.6’s efficiency and accuracy could accelerate AI adoption in claims analysis and clinical decision support.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  }
 }
