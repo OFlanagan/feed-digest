@@ -13644,5 +13644,51 @@
   "angle": "Why a 1.35 MB engine that’s 189× faster than Blender could be the missing piece for AI agents to iterate on CAD designs in real time.",
   "relevance": 8,
   "model": "openai/gpt-oss-120b"
+ },
+ "cd590a857ab6": {
+  "id": "cd590a857ab6",
+  "url": "https://www.arageek.com/en/artex-ai-agents-posed-as-an-air-force-colonel-to-get-into-a-pentagon-platform",
+  "title": "ARTEX AI agents posed as an Air Force colonel to get into a Pentagon platform",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-24T21:48:47+00:00",
+  "publisher": "Arageek",
+  "fetched_at": "2026-12-24T21:58:11+00:00",
+  "summary": "Security firm SOCRadar uncovered five hacking campaigns that used the open‑source ARTEX AI‑agent framework to pose as a U.S. Air Force colonel, register on a Department of Defense DevSecOps platform, enroll in MFA and obtain access tokens. The agents probed 51 U.S. government organisations, breached defence suppliers and stole 12 GB of backups from a firearms manufacturer, acting under the pretense of an authorized penetration test. ARTEX was launched in July, its public repo was shut down in early October, but the code had already been forked many times, with about 17,800 hosts linked to it.",
+  "via_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0ZIUzRXTlp3LUptUzhTWFF0QzY1elRuYjdIdjU2RjI4eHpGRG55dlhJNlNmU25Gd3lxeFREMTJFZkk1ZlY1X05YN0tXQndRZ04yZ25obGExMTBWLUNkRzRWTTR3ZWRISndxSWZPdXFBRDdGb0VEM0ItR0RpSHJrejRfYzRKZVpMdFZHMVRzTVhKMXRNQ3BHUmlSc3lqOXJWZUc5VlFpbw?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Five ARTEX‑based campaigns impersonated an Air Force colonel to access DoD platforms.",
+   "51 U.S. government organisations were probed; 12 GB of data stolen from a firearms maker (623 accounts, 1,903 purchase records).",
+   "ARTEX launched in July; public repository closed early October after misuse.",
+   "SOCRadar linked roughly 17,800 hosts to ARTEX activity."
+  ],
+  "angle": "AI agents can now masquerade as military officials to breach DoD systems—practitioners must rethink authentication and AI‑agent oversight.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "965ff7ca70a8": {
+  "id": "965ff7ca70a8",
+  "url": "https://www.arageek.com/en/banks-warn-customers-they-are-liable-for-losses-caused-by-ai-agents",
+  "title": "Banks warn customers they are liable for losses caused by AI agents",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-24T20:38:11+00:00",
+  "publisher": "Arageek",
+  "fetched_at": "2026-12-24T21:58:11+00:00",
+  "summary": "Major banks including JPMorgan Chase, Citi, Wells Fargo and Bank of America have updated terms to make customers liable for losses caused by AI agents that access their accounts, after unauthorized agents were detected in late October. Banks advise customers never to share login credentials with AI tools, to reset passwords, and to regularly review third‑party permissions; Charles Schwab has chosen to block AI agents outright. Experts note AI agents can perform complex finance tasks but recommend starting with read‑only tools.",
+  "via_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFlPVzR3RkhPNkFMWllaeVFLdEpmaVF5SDdPTFhHUWtFTGgzQmhfYjlMc0NtYmtTTk1mLWg5aHA3YzB0UUxZWDBPLWlPMklkZzNqbjdHb2ZxWDJlS2ktYXI0dkJyZVJYMzJHekxzblZPQ1VWckQ1SUxwazZLUEJ0eWRrRjB5bUdudkpwUFFLTGpLQUJfcDhkZThB?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Banks now hold customers responsible for AI‑agent‑induced losses.",
+   "Unauthorized AI agents were detected in customer accounts in late October.",
+   "Bank of America advises never sharing credentials with AI tools and to reset them.",
+   "Charles Schwab blocks AI agents; other banks restrict or monitor usage."
+  ],
+  "angle": "With liability shifting to users for AI‑agent mishaps, fintech engineers should prioritize read‑only integrations and robust permission controls.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  }
 }
