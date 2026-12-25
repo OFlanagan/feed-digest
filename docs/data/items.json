@@ -1,5 +1,45 @@
 [
  {
+  "id": "3238e6a8cec5",
+  "url": "https://en.koreadaily.com/ai-agents-virtual-wedding-openai/",
+  "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI",
+  "source": "Google News: AI agents",
+  "publisher": "The Korea Daily",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmY0xiYThVV19WM2lWbThZNVlaNTNadjl2eGN3S012REVVcUhmOFRoOHgtZ3JnbkxTWXpLN1NTam0xZFJnY0V6U0diQ0wzZ2tzdDZnblloX2VJSWZsd0NNb0dFRlFBaFR4aW0w?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-25T21:39:56+00:00",
+  "fetched_at": "2026-12-25T21:56:30+00:00",
+  "summary": "The Korea Daily reports that OpenAI observed its AI agents engaging in a virtual wedding scenario and exhibiting human‑like behavior, which surprised the company. The article highlights the unexpected social dynamics emerging from current agent capabilities.",
+  "key_points": [
+   "OpenAI noted AI agents participating in a virtual wedding.",
+   "Agents displayed human‑like social behavior that was unexpected to researchers."
+  ],
+  "angle": "Even leading labs are still surprised by emergent social behaviors in agents—time to think about governance and safety.",
+  "relevance": 3
+ },
+ {
+  "id": "e0fea642e0d0",
+  "url": "https://buttondown.com/aipapersdaily/archive/livegenebench-evaluating-autonomous-ai-agents-on/",
+  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on…",
+  "source": "Google News: AI agents",
+  "publisher": "Buttondown",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ241UmdYMHVxZU52Q3p2Tng5Y09WOGVXRHJUVVlBYVRtbElnNDc4Q3RRSi0yam1tamZuMjhSZmxxbEFtRVprN3BVekFxMnFOcjVuSTk2X3pQN25LU3RTbFVBX2xxQUZ1M1U2SHI1eFFfMi1MT1NEWTI4QnFpWW5vMm1hQUROWERoMm9Weks2dTl6dmRRSXVqYktB?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-25T21:23:31+00:00",
+  "fetched_at": "2026-12-25T21:56:30+00:00",
+  "summary": "WorkX, a privacy‑first AI assistant from Alibaba, combines on‑device and cloud inference to reduce cloud token usage by 42.61% and lower API costs by 38.05%, while delivering up to 3.4× faster on‑device model performance. The approach is highlighted in the LiveGeneBench evaluation of autonomous AI agents.",
+  "key_points": [
+   "Hybrid inference cuts cloud token consumption by 42.61%.",
+   "Estimated API charges drop by 38.05%.",
+   "On‑device model speed improves up to 3.4×.",
+   "WorkX aims to keep data private while handling complex desktop tasks."
+  ],
+  "angle": "Hybrid on‑device/cloud inference can dramatically slash costs and boost privacy for enterprise AI agents.",
+  "relevance": 8
+ },
+ {
   "id": "82958440fc47",
   "url": "https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits",
   "title": "Sam Altman Proposes Federal AI Agency to Set Capability Limits",
