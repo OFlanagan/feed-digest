@@ -14636,16 +14636,17 @@
   "via_url": "https://news.ycombinator.com/item?id=51034656",
   "via": "Hacker News",
   "fetched_at": "2026-12-25T15:49:41+00:00",
-  "summary": "Wikimile is a two‑month project that converts Wikipedia articles with coordinates into location‑based secret cards, requiring users to physically walk to the site to reveal them. The app launched in Tokyo and later added a hidden festival mode for the Phuket EDC music festival, where 535 participants logged 6.44 million steps and collected over 1,400 artist cards across 122 of 129 sets. It is built with MapLibre and Protomaps, offers an iOS App Clip for instant access, and an Android APK currently under review.",
+  "summary": "Wikimile is a location‑based mobile game that turns Wikipedia articles about real places into collectible cards, unlocked by walking 2,000 steps per mile. The app, currently an APK for Android and available on the iOS App Store, claims a global pool of 640,000 cards across 250 countries, with rarity tiers ranging from Common to Legendary.",
   "key_points": [
-   "Turns geo‑tagged Wikipedia articles into secret map cards that require walking to unlock.",
-   "First launch in Tokyo, later a festival mode in Phuket attracted 535 users, 6.44 M steps, and 1,400+ artist cards.",
-   "Built with MapLibre + Protomaps; iOS version uses an App Clip for instant first‑card access.",
-   "Android version is an APK pending Google Play approval."
+   "Each 2,000 steps earned opens a card; Legendary cards cost ten miles.",
+   "Total card pool: 640,000 (450,201 Common, 141,417 Rare, 48,705 Epic, 3,397 Legendary).",
+   "Available on iPhone; Android version distributed as an APK pending Play Store review.",
+   "Cards are sourced from Wikipedia and display a photo, brief intro, and link to the article."
   ],
-  "angle": "Explore how location‑based gamification like Wikimile can turn passive knowledge (Wikipedia) into active, physical discovery experiences.",
-  "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "angle": "Explore how gamified geolocation can drive casual engagement with open knowledge sources.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b",
+  "article_text": true
  },
  "7b43f9c53f92": {
   "id": "7b43f9c53f92",
@@ -14785,6 +14786,86 @@
   ],
   "angle": "Show how Muse‑Glimmer‑1.5’s 3‑bit non‑uniform quantization delivers 99.7% task recovery, opening the door to cheap 30B multimodal deployments.",
   "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "8add07e3ff62": {
+  "id": "8add07e3ff62",
+  "url": "https://tldr.tech/ai/2026-12-25",
+  "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+  "source": "TLDR AI",
+  "topic": "AI engineering",
+  "published": "2026-12-25T00:00:00+00:00",
+  "fetched_at": "2026-12-25T17:11:11+00:00",
+  "summary": "The post bundles several updates: SpaceXSI plans a 1.8 T looped Grok 4.8 beta; Pangram 4.2 improves AI‑generated text detection without architectural changes; Anthropic announced $100 M in grants for 270 hypotheses, including a shark‑smell gene study; and sandbox permissions are now the primary security model for agents. Additional notes mention the Hy4.1 flash model’s 1 M‑token context and commentary on the “Bitter Lesson” for agent harnesses.",
+  "article_text": true,
+  "key_points": [
+   "Grok 4.8 (1.8 T) beta to launch after Christmas, outperforming the 1.7 T unlooped version.",
+   "Pangram 4.2 enhances detection of frontier models and challenging writing styles.",
+   "Anthropic offers $100 M in grants, with per‑project funding starting at $120 k plus $100 k Claude credits.",
+   "Agents now rely on sandbox permission models; misconfigured sandboxes equate to no sandbox."
+  ],
+  "angle": "Consider the implications of sandbox‑based security for production‑grade AI agents.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "9754e80df521": {
+  "id": "9754e80df521",
+  "url": "https://alphasignal.ai/paper/gdl-2-beats-standard-transformers-on-memory-tasks-by-17-points?utm_source=rss&utm_medium=feed",
+  "title": "GDL-2 Beats Standard Transformers on Memory Tasks by 17 Points",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-25T15:14:26+00:00",
+  "fetched_at": "2026-12-25T17:11:11+00:00",
+  "summary": "A new arXiv paper introduces Gated and Higher‑Rank Delta Learning (GDL‑2), extending Deep Delta Learning with a carry‑gate that attenuates residual state and a rank‑r update that jointly corrects the r most recent key‑value predictions. The method reduces LAMBADA perplexity from 24.29 to 16.81 after 49.2 B pre‑training tokens, and the authors released code via nanogptpro.",
+  "article_text": true,
+  "key_points": [
+   "Gated Delta Learning adds a carry factor γ = 1 − ηλ to decay stale state.",
+   "DDL‑2 performs a causal window update of rank r on the most recent predictions.",
+   "LAMBADA perplexity improves from 24.29 to 16.81 with 49.2 B tokens.",
+   "Source code made publicly available at nanogptpro."
+  ],
+  "angle": "Discuss how gating and higher‑rank updates could reduce memory drift in long‑context Transformers.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "55a12c59f81e": {
+  "id": "55a12c59f81e",
+  "url": "https://alphasignal.ai/news/liquid-ai-s-lfm3-1-7b-tops-35-rivals-on-every-mobile-phone-tested?utm_source=rss&utm_medium=feed",
+  "title": "Liquid AI's LFM3-1.7B Tops 35 Rivals on Every Mobile Phone Tested",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-25T14:38:16+00:00",
+  "fetched_at": "2026-12-25T17:11:11+00:00",
+  "summary": "Liquid AI’s LFM3‑1.7B model topped Artificial Analysis’s mobile intelligence leaderboard across four flagship phones, beating 34 other sub‑12 GB models on quality, speed, and memory at 8K context. The tri‑hybrid architecture combines gated short convolutions, sliding‑window attention, and global attention, and was discovered via automated hardware‑in‑the‑loop search on 14 processors.",
+  "article_text": true,
+  "key_points": [
+   "LFM3‑1.7B ranked #1 on iPhone 18 Pro, iPhone 17 Pro, Galaxy S26 Ultra, and Pixel 11 Pro.",
+   "Model fits under 12 GB RAM and supports 8K context while delivering the fastest decode at every length.",
+   "Architecture: 13 gated short convolutions, 5 sliding‑window attention, 6 global attention layers.",
+   "Design used automated hardware‑in‑the‑loop search across 14 processor types."
+  ],
+  "angle": "Highlight the importance of hardware‑aware neural architecture search for on‑device AI.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f0b88d02b3a9": {
+  "id": "f0b88d02b3a9",
+  "url": "https://alphasignal.ai/news/vllm-v0-36-0-ships-rust-frontend-qwen4-support-and-3-4x-throughput-gains?utm_source=rss&utm_medium=feed",
+  "title": "vLLM v0.36.0 Ships Rust Frontend, Qwen4 Support and 3.4x Throughput Gains",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-25T11:46:39+00:00",
+  "fetched_at": "2026-12-25T17:11:11+00:00",
+  "summary": "vLLM 0.36.0 was released with 1,055 commits from 427 contributors, adding Qwen4 MoE support, native FP8‑KV attention on Hopper GPUs via FlashAttention 4, and a Rust frontend compatible with Anthropic’s /v1/messages endpoint. Throughput improvements range from 1.1× to 3.4×, and the release upgrades the ROCm image to PyTorch 2.14 with HiSparse enabled.",
+  "article_text": true,
+  "key_points": [
+   "107 new contributors joined the 1,055‑commit release.",
+   "Native FP8‑KV attention on NVIDIA Hopper yields up to 3.4× throughput gains.",
+   "Rust frontend provides Anthropic‑compatible messages API and beam search.",
+   "ROCm 10.1 image upgraded to PyTorch 2.14 with HiSparse support."
+  ],
+  "angle": "Explain how FP8 KV caches and the Rust API can cut serving costs for high‑throughput LLM deployments.",
+  "relevance": 9,
   "model": "openai/gpt-oss-120b"
  }
 }
