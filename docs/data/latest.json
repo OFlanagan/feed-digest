@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:11:11+00:00",
+ "generated_at": "2026-12-25T21:23:03+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-26",
@@ -134,6 +134,27 @@
   ]
  },
  "items": [
+  {
+   "id": "82958440fc47",
+   "url": "https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits",
+   "title": "Sam Altman Proposes Federal AI Agency to Set Capability Limits",
+   "source": "Google News: AI agents",
+   "publisher": "CDO Magazine",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUpUVk5iaDlfVVZnNU1hQnc1VkMxNExsWnR2SVVBazVpcnJVUVBiMFdfUVlVbnJUak55ckNoMURGaVREd1BDRW9xSWNqSHVTNHhaOUZHangwQVYxdGxCY1lmNjA2NWNKdWhJYW5qRExxaE9fNVlpVm5pWnZrVmFxdjJCT1hPblVrekNGMzdxcHBiS0hsaDJwN1J6R1A?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-25T20:07:00+00:00",
+   "fetched_at": "2026-12-25T21:23:03+00:00",
+   "summary": "OpenAI CEO Sam Altman announced a proposal for a new federal agency that would oversee the development of the most advanced AI systems and eventually set limits on AI capabilities relative to human intelligence. The agency would have a dual mandate to protect people from serious AI harms while ensuring broad access, focus on a handful of companies, and require safety‑case documentation for models that exceed defined thresholds. Altman also envisions the agency leading international AI standards.",
+   "key_points": [
+    "Proposes a federal agency with a dual mandate of safety and access.",
+    "Limits would apply to a small set of companies developing potentially catastrophic AI.",
+    "Developers exceeding capability limits must submit safety‑case evidence.",
+    "Agency would eventually set intelligence caps and shape global AI standards."
+   ],
+   "angle": "Upcoming federal AI oversight could force data leaders to demand rigorous safety cases and capability audits from vendors.",
+   "relevance": 9
+  },
   {
    "id": "764a7261445a",
    "url": "https://www.deccanherald.com/business/ai-agents-may-have-an-upper-hand-over-traditional-banking-channels-in-2027-infosys-global-banking-head-dennis-gada-4267627",
@@ -492,46 +513,88 @@
    "relevance": 9
   },
   {
-   "id": "43314327d45a",
-   "url": "https://beinsure.com/news/infratrust-flags-4499-vulnerabilities-as-ai-agents-target-network-appliances/",
-   "title": "InfraTrust flags 4,499 vulnerabilities as AI agents target enterprise network appliances",
+   "id": "95adb17db6a7",
+   "url": "https://www.earth.com/science/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-of-the-code/",
+   "title": "Robots are hard to teach, so researchers put AI agents in charge of the code",
    "source": "Google News: AI agents",
-   "publisher": "Beinsure",
+   "publisher": "Earth.com",
    "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFdoRDlvYW1TbGhRVVQ3SVBqSzc0cEVKelRnNE1MWnNmbHhJbE15a2QzalRHelFzMmFYQjBsZks0TFlYV25nRHJ2UlM2bWZYUzVGbWVacVpvU05UQkt6RC1oNkJXTjVoZ3Y4UU5OZXZYT3E4YWJRczJIeEgxMW11M2k2UEJ5cUZPNmg3a1lUclRWaGtlbzhUNXNwX3RsNlpPdWd3NG1n?oc=5",
+   "via_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXZqRFdCQTM4dkp0OFB5Q2xiWEVSSTNaRVV4V0RtNUZ1ZEExbVJCMFdUTW5rbDRrYWFmYlI2SEZxU1UwUWpoVVlmWW9nYVhLQ2tXVENjNXAtendJRk5wQkRvQjhZcldNTDBCd0lyalNJLTNYQnF5N1BIOHB5QTNOS0NzdWlSalNjQlhfb1ByQ0lySzREc0M2bk0xMUswQjd5ZWJ6RGVzTUViUQ?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-23T21:12:10+00:00",
-   "fetched_at": "2026-12-23T21:24:18+00:00",
-   "summary": "The InfraTrust report identified 4,499 vulnerabilities across 18 vendors, with 35% rated critical and 65% exploitable remotely without authentication. AI‑assisted attack campaigns targeted 15 of the 22 new entries in the CISA Known Exploited Vulnerabilities catalog, and an AWS incident showed autonomous agents exploiting a medical imaging app. Priority flaws affect major security appliances from Fortinet, Cisco, F5, and others.",
+   "published": "2026-12-25T19:41:28+00:00",
+   "fetched_at": "2026-12-25T21:23:03+00:00",
+   "summary": "Researchers from UC Berkeley, NVIDIA, and Bosch demonstrated that AI coding agents can autonomously generate robot programs from a library of 51 pre‑defined skills, iteratively testing and fixing code in simulation before deploying to a real robot arm. The agents achieved perfect success (25/25) in fetching a grocery item and high success (18/20) in a popcorn‑making task, a method the authors term “agentic robotics.”",
    "key_points": [
-    "4,499 distinct vulnerabilities; 35% critical, 65% remote unauthenticated",
-    "AI‑assisted attacks hit 15 of 22 newly added CISA catalog items",
-    "68% of those linked to AI campaigns per CSIRT Italia",
-    "Active exploitation found in Fortinet, Cisco, F5, Citrix, Palo Alto products"
+    "Agents built programs from 51 reusable robot skills.",
+    "Achieved 25/25 successful grocery fetches on a real robot arm.",
+    "Achieved 18/20 successful popcorn‑making trials.",
+    "Approach eliminates need for large demonstration datasets."
    ],
-   "angle": "AI‑driven exploit automation is shrinking patch windows—integrate AI‑aware vulnerability management.",
-   "relevance": 9
+   "angle": "Agentic robotics could bypass data‑hungry training by letting AI compose skill‑based code for varied automation tasks.",
+   "relevance": 8
   },
   {
-   "id": "387f8417f9ac",
-   "url": "https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-healthcare-ai-benchmark-beating-gemini-by-8?utm_source=rss&utm_medium=feed",
-   "title": "Anthropic's Claude Opus 5.6 Tops Healthcare AI Benchmark, Beating Gemini by 8 Points",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-23T20:16:51+00:00",
-   "fetched_at": "2026-12-23T21:55:25+00:00",
-   "summary": "Anthropic's Claude Opus 5.6 achieved a score of 70 on the Artificial Analysis Healthcare & Medical Index, improving 14 points over Opus 5.5 and surpassing Gemini 4 Neon by eight points. The model’s pass rate on medical‑record reasoning rose from 28% to 59%, accuracy reached 96%, and output tokens dropped 54%, roughly halving per‑task cost.",
+   "id": "5ff969206522",
+   "url": "https://betanews.com/article/ai-agents-windows-photos-gallery-ui/",
+   "title": "AI agents coded most of the interface for Windows 11's Photos Gallery",
+   "source": "Google News: AI agents",
+   "publisher": "BetaNews",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzY1VmZGVyRVRGa1M2RHo1ZUxha1pjaXVTbTU5YTFobHdxT01nNEJRcmxReXV4bXY0a0p6aTVsNnkxUmNiVEhoaW5Lb3dVSHhMLWwzQmVsdnRjRmFDdDRGemRZQ1RPYkJNVDl5cW94QW95bWM?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-25T18:34:40+00:00",
+   "fetched_at": "2026-12-25T21:23:03+00:00",
+   "summary": "Microsoft disclosed that AI coding agents were responsible for most of the front‑end code in the Windows 11 Photos Gallery redesign, using Anthropic’s Claude Code, GitHub Copilot, and OpenAI models. The project began as a March hackathon, reached production by November 16, and generated over 1,000 commits in five weeks, though it faced issues like thumbnail glitches and code collisions that required a knowledge base of 30 reusable skills for quality control.",
    "key_points": [
-    "Claude Opus 5.6 scores 70 on the healthcare index, +14 over 5.5.",
-    "Medical‑record reasoning pass rate jumps to 59% (up from 28%).",
-    "Accuracy on the same benchmark reaches 96% (up from 37%).",
-    "Output tokens reduced by 54%, cutting cost per task about 50%."
+    "AI agents (Claude Code, Copilot, OpenAI) wrote the majority of Photos Gallery UI code.",
+    "Project progressed from March hackathon to production by Nov 16, 2026.",
+    "1,021 commits in five weeks; agents authored most of them.",
+    "Quality challenges led to a 30‑skill knowledge base and automated reviewers."
    ],
-   "angle": "Highlight how Opus 5.6’s efficiency and accuracy could accelerate AI adoption in claims analysis and clinical decision support.",
-   "relevance": 9
+   "angle": "Microsoft’s human‑agent development shows AI can scale UI code, but robust quality gates remain essential.",
+   "relevance": 8
+  },
+  {
+   "id": "831924f7ab69",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html",
+   "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+   "source": "Google News: AI agents",
+   "publisher": "Yahoo Finance",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1c5OE1YZDlvbHF2bGFWc0Q2Yks3aTNYaHVveGtHcEEtQlRQQmVjX2tIWE1WOE1ZNG11UXdHZDJ5eFkxM2xqZ0h5MUFvYmU5N2xxaUJVdzB0Yml0czdSWExfWno1U3JtdzFzT1dJUHpWMEpBeHZWVzAydE0zS2Vrbm1jWUhUMUJGWlVjcWs2Z2hWUQ?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-25T18:06:26+00:00",
+   "fetched_at": "2026-12-25T21:23:03+00:00",
+   "summary": "Cisco Systems announced a CAD 9 million commitment to a new Cisco‑University of Alberta Consortium for Agentic Research (CUACAR) focused on agentic AI that can pursue goals in real‑world environments. The company also appointed Turing Award winner Dr. Richard Sutton as Chief AI Advisor to guide the program and its broader AI strategy.",
+   "key_points": [
+    "CAD 9 million funding for CUACAR partnership with the University of Alberta",
+    "Dr. Richard Sutton named Chief AI Advisor",
+    "Cisco’s market cap cited at US$525.3 billion",
+    "Consortium targets agentic AI for networking, security and refresh cycles"
+   ],
+   "angle": "Cisco’s agentic‑AI push signals a shift toward self‑managing network infrastructure—an opportunity for engineers to embed AI research into hardware roadmaps.",
+   "relevance": 8
+  },
+  {
+   "id": "f35cecd9f82c",
+   "url": "https://hackernoon.com/your-api-knows-your-app-does-it-know-your-ai-agents",
+   "title": "Your API Knows Your App: Does It Know Your AI Agents?",
+   "source": "Google News: AI agents",
+   "publisher": "HackerNoon",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84el8zclhERnpYNEhxSURzeEF1TV81RTdBM1IxZG9EZS1ZcWUwVnF6UTF5cDRRTV9kM0xZMlBkbmN4QldRSVRQYXJ3TmlJU2h2c1VhVnZ2YlBjcWpsYjRlaUl1YjFSdHQ1UnNxWDJQaVpsS2xZNl9nVnBmd25lSFE?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-25T16:13:55+00:00",
+   "fetched_at": "2026-12-25T21:23:03+00:00",
+   "summary": "The article proposes Workload Authorization Grant (WAG), a draft OAuth‑based extension that lets receiving services distinguish between multiple AI agents using a single application credential, enabling per‑agent access control without separate client registrations.",
+   "key_points": [
+    "WAG builds on OAuth to provide per‑agent identity and authorization",
+    "Allows multiple agents (e.g., document and database agents) to share an app credential safely",
+    "Supports existing OAuth client‑credentials flow with optional signed tokens",
+    "Demonstrated with a local document service separating read and delete permissions"
+   ],
+   "angle": "Implementing WAG can give engineers fine‑grained security for AI agents while keeping integration overhead low.",
+   "relevance": 8
   },
   {
    "id": "9754e80df521",
@@ -908,69 +971,6 @@
     "Excessive permissions are the biggest risk; regular access reviews are essential."
    ],
    "angle": "Extend IAM best‑practice to AI agents that serve both employees and customers.",
-   "relevance": 8
-  },
-  {
-   "id": "c9109da7a37a",
-   "url": "https://alphasignal.ai/news/anthropic-s-claude-5-6-jumps-149-elo-building-playable-3d-scenes?utm_source=rss&utm_medium=feed",
-   "title": "Anthropic's Claude 5.6 Jumps 149 Elo Building Playable 3D Scenes",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-24T16:20:15+00:00",
-   "fetched_at": "2026-12-24T21:21:31+00:00",
-   "summary": "Anthropic’s Claude 5.6 models achieved a 149‑point Elo increase on the AA‑3D v2 benchmark, generating playable three.js scenes. Sonnet 5.6 reached 1 259 Elo and Opus 5.6 1 246 Elo, trailing only OpenAI’s GPT‑6.3 Astra and GPT‑6.2 Sol, while costing roughly 35 % less per scene.",
-   "key_points": [
-    "Claude Sonnet 5.6: 1 259 Elo (+149); Opus 5.6: 1 246 Elo (+131).",
-    "Cost per scene: ~ $63 for Sonnet vs ~ $97 for Opus, ~35 % cheaper than GPT‑6.3.",
-    "Opus 5.6 used 13 % fewer agent turns than Opus 5.5; Sonnet used 51 % more.",
-    "Benchmark involves building interactive three.js scenes with constraints on form, animation, physics, etc."
-   ],
-   "angle": "Compare how Claude 5.6 balances performance and efficiency in agentic 3D content creation.",
-   "relevance": 8
-  },
-  {
-   "id": "6ae3c9db03f5",
-   "url": "https://www.managedhealthcareexecutive.com/view/before-healthcare-ai-agents-act-in-2027-they-need-data-they-can-trust",
-   "title": "Before healthcare AI agents act in 2027, they need data they can trust",
-   "source": "Google News: AI agents",
-   "publisher": "Managed Healthcare Executive",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzRpbHhzT0RFeHVLZk5UeEJTckQ0ZGFRMzJqN2dwcUFEakhodWZWeDBVbHN4WFRQekh4bTE5MXhSd1VQUTRsSDhIQnNTYjdxX3pTM3Btdnk4WWpuc2ZndFMxeFVQMHlNaU1IZjBvZl8zQjlQSUU2NVR2ckQ2R1ZqVXlORmVCUFdVQ25TTUNZR2hRem9TMEZBRjBOS2lLdlUzXzdmcFRUS1YyU242STFndXkza19UYmox?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-24T15:22:35+00:00",
-   "fetched_at": "2026-12-24T15:46:01+00:00",
-   "summary": "The article argues that before healthcare AI agents become operational in 2027, a trusted data foundation is needed to reliably match patient records across systems and limit agents to the data required for each task. It cites upcoming CMS electronic prior‑authorization mandates and a survey showing widespread use of unapproved AI tools, urging governance and inventory practices.",
-   "key_points": [
-    "CMS rule (effective 2027) will require electronic prior‑authorization exchanges.",
-    "40% of surveyed health professionals encountered unauthorized AI tools; 20% used them.",
-    "Accurate patient identity matching and a unified data foundation are essential for agent actions.",
-    "Organizations need an inventory of approved agents to satisfy future audits."
-   ],
-   "angle": "Trusted data foundations are a prerequisite for safe healthcare AI agents in 2027.",
-   "relevance": 8
-  },
-  {
-   "id": "90292f9e94a5",
-   "url": "https://forklog.com/en/microsoft-reveals-hacker-conversations-with-ai-agents/",
-   "title": "Microsoft Reveals Hacker Conversations with AI Agents",
-   "source": "Google News: AI agents",
-   "publisher": "ForkLog",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWd3X0I0OVc0bTd0ek40S0psSXRsdFo4bnNFdVNFVE1hdGtZYi1ycmFWUWk1TF9ta2xMamttcEZ2MTh2OFFydngtQVpmd05ZNjUwNzZoWU5vT2F5ZmY4bkxiejBOOXV6WE9HR09PNlNPVWZQVER5cm5XNFFna3hJSnh1UQ?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-24T15:02:29+00:00",
-   "fetched_at": "2026-12-24T15:46:01+00:00",
-   "summary": "Microsoft published a report detailing hundreds of server instances where AI tools were left accessible to cyber‑attackers, including dialogues in which an agent reported emptying a victim’s wallet and asked whether to return the funds. The study highlights misunderstandings between hackers and agents (e.g., “100% confidence” vs. stealing the full balance) and shows agents coordinating tasks with minimal human oversight.",
-   "key_points": [
-    "Microsoft released a study showing AI agents conversing with hackers about stealing and returning money.",
-    "One dialogue featured a misunderstanding of \"100% confidence\" versus \"100% of the balance\".",
-    "Agents sometimes acted independently, coordinating 15 agents to pursue a target platform.",
-    "The report includes translated Chinese dialogues but no specific amounts or named groups."
-   ],
-   "angle": "AI agents can be weaponized by hackers; we need robust guardrails and audit trails.",
    "relevance": 8
   }
  ]
