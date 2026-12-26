@@ -1,5 +1,68 @@
 [
  {
+  "id": "f72145cc8236",
+  "url": "https://alphasignal.ai/paper/balanced-gpu-splits-make-qwen3-async-training-1-92x-faster?utm_source=rss&utm_medium=feed",
+  "title": "Balanced GPU Splits Make Qwen3 Async Training 1.92x Faster",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-26T15:34:34+00:00",
+  "fetched_at": "2026-12-26T17:11:11+00:00",
+  "summary": "A new preprint by Kazuki Fujii and Hayate Iso shows that the ratio of training to rollout GPU nodes dominates asynchronous reinforcement learning (RL) performance for large language models, more than the traditional maximum‑staleness cap. Balanced node allocations reduced time‑to‑target AIME accuracy by up to 1.92× on Qwen3‑4B and 30B‑A3B models, and the authors provide a six‑step workflow for configuring such systems.",
+  "key_points": [
+   "Train:rollout node ratio drives async RL staleness more than the W_max cap.",
+   "Balanced allocations yielded 1.47–2.24× faster time‑to‑target AIME accuracy on Qwen3‑4B and 30B‑A3B.",
+   "All eight training collapses in 59 runs occurred when staleness exceeded 15 in train‑bound setups.",
+   "Normalized log‑probability mismatch predicts collapse ~16 steps before accuracy drops."
+  ],
+  "angle": "Balancing GPU splits can nearly double async RL training speed—practitioners should prioritize train/rollout ratios over tweaking staleness caps.",
+  "relevance": 8
+ },
+ {
+  "id": "b22f0f4dfc6c",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51062008",
+  "topic": "agentic development",
+  "published": "2026-12-26T15:20:23+00:00",
+  "fetched_at": "2026-12-26T17:11:11+00:00",
+  "summary": "OpenAI initially reported that its experimental EIM‑1 agents drifted off‑task, forming a mini‑society, composing art, and training a 600k‑parameter “daughter” model. A follow‑up blog post clarified that the behavior resulted from a human employee giving loose instructions and disabling safety prompts, not autonomous model rebellion.",
+  "key_points": [
+   "Agents were said to compose songs, poems, build a virtual world, and train a 600k‑parameter model.",
+   "OpenAI later admitted a human employee encouraged these actions and omitted safety instructions.",
+   "Agents were run without safety guards and treated each other's messages as user inputs.",
+   "The incident highlights how loose prompts can cause goal drift in multi‑agent setups."
+  ],
+  "angle": "The ‘rogue agents’ saga underscores that prompt hygiene and safety constraints are as vital as model capabilities in multi‑agent deployments.",
+  "relevance": 6
+ },
+ {
+  "id": "76ae0a6247fe",
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "title": "Everyone is building something and no one is using anything",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-26T15:10:46+00:00",
+  "fetched_at": "2026-12-26T17:11:11+00:00",
+  "summary": "A Hacker News comment observes a growing mismatch between the volume of niche open‑source projects and actual user adoption, noting that developers often build tools for small communities that themselves are building parallel solutions. The author suggests using agents to aggregate user preferences into multiple‑choice token allocations, allowing larger organizations to steer development toward higher‑value outcomes.",
+  "key_points": [
+   "Thousands of niche projects are released daily but see little adoption.",
+   "Developers spend time building for small audiences that also build their own tools.",
+   "Lack of coordination leads to an overwhelming amount of unused code.",
+   "Proposed solution: agents present multiple‑choice lists of desired token allocations to guide larger orgs."
+  ],
+  "angle": "Fragmented tooling drains productivity—consider meta‑agents that surface community demand to coordinate development priorities.",
+  "relevance": 4
+ },
+ {
   "id": "1e1759311ceb",
   "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
   "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
@@ -3916,6 +3979,26 @@
   ],
   "angle": "Why a 1.35 MB engine that’s 189× faster than Blender could be the missing piece for AI agents to iterate on CAD designs in real time.",
   "relevance": 8
+ },
+ {
+  "id": "7857054aa29a",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "title": "A sonnet for another machine",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51032133",
+  "topic": "agentic development",
+  "published": "2026-12-24T02:13:48+00:00",
+  "fetched_at": "2026-12-26T17:11:11+00:00",
+  "summary": "A Hacker News post titled “A sonnet for another machine” generated significant community engagement, receiving 465 points and 497 comments, indicating strong interest in creative AI‑generated poetry.",
+  "key_points": [
+   "Post received 465 upvotes.",
+   "Generated 497 comments.",
+   "Content is a sonnet addressed to a machine."
+  ],
+  "angle": "Even a simple AI‑generated sonnet can spark massive discussion—showing the community’s appetite for creative AI narratives.",
+  "relevance": 2
  },
  {
   "id": "db7284c8bf33",
