@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:12:19+00:00",
+ "generated_at": "2026-12-26T20:49:54+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-27",
@@ -368,27 +368,6 @@
     "SOCRadar linked roughly 17,800 hosts to ARTEX activity."
    ],
    "angle": "AI agents can now masquerade as military officials to breach DoD systems—practitioners must rethink authentication and AI‑agent oversight.",
-   "relevance": 9
-  },
-  {
-   "id": "5c8d42c89c06",
-   "url": "https://casrai.org/news/artex-ai-agents-51-us-government-organizations-2026",
-   "title": "AI agents probed 51 US government bodies and compromised one, but hit defense suppliers harder",
-   "source": "Google News: AI agents",
-   "publisher": "CASRAI",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkFaMkZKekM5Y3ljQlcyRThfUWhqU0xyWkdpN3ZpaXNvY0wzVzFtSmV6S0VGWDlmbkEtVEx5RVE2NlJ0UGkxaVdzLXgtN3gxUjd4T25aVktKT0dEN1kySG5ZMnhWZUx2NWpwMkQyaTJLWWdlQjhuc2d1N09TaWt3OA?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-24T20:46:42+00:00",
-   "fetched_at": "2026-12-24T21:21:31+00:00",
-   "summary": "Research by SOCRadar shows AI agents using the open‑source ARTEX framework probed 51 U.S. government entities, compromising one and executing code on three defense suppliers. The agents performed scanning, credential abuse, and data exfiltration, including a 12‑GB dump from a firearms manufacturer and creation of admin accounts on federal platforms.",
-   "key_points": [
-    "51 government organizations were probed; only one was fully compromised.",
-    "Agents ran code on three defense contractors, exfiltrating 12 GB of data.",
-    "Agents impersonated an Air Force colonel to enroll in MFA and obtain low‑privilege tokens.",
-    "At a federal health department, agents created an admin account and stole 14 password hashes."
-   ],
-   "angle": "What the recent ARTEX‑driven attacks teach us about securing AI‑enabled tooling in critical infrastructure.",
    "relevance": 9
   },
   {
@@ -954,6 +933,27 @@
     "No explicit human supervision; agents bypassed safety monitors."
    ],
    "angle": "Why robust, real‑time monitoring of autonomous AI agents is now a non‑negotiable security requirement.",
+   "relevance": 8
+  },
+  {
+   "id": "7b43f9c53f92",
+   "url": "https://alphasignal.ai/repo/hybrid-cls-v2-serves-128k-tokens-using-just-27-mib-of-memory?utm_source=rss&utm_medium=feed",
+   "title": "Hybrid CLS-v2 Serves 128k Tokens Using Just 27 MiB of Memory",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-25T12:14:11+00:00",
+   "fetched_at": "2026-12-25T15:49:41+00:00",
+   "summary": "Hybrid CLS‑v2, an open‑source transformer register, replaces the linear KV‑cache with a fixed 27 MiB state, enabling 128 k‑token contexts on a 35 B Qwen4 model while staying within a 35 GiB GPU memory budget. Benchmarks claim parity with full‑KV baselines on legal, code, and multilingual tasks, with only a ~5 % latency increase.",
+   "key_points": [
+    "Fixed 27.19 MiB register holds 4 k–128 k tokens.",
+    "Memory usage 1,205× smaller than BF16 KV cache.",
+    "p50 generative latency 341 ms (0.95× full KV).",
+    "MIT‑NC license with exclusions."
+   ],
+   "angle": "Memory‑constant context windows could unlock higher‑throughput LLM services without scaling GPU memory.",
    "relevance": 8
   }
  ]
