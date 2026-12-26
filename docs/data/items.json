@@ -1,5 +1,89 @@
 [
  {
+  "id": "b84d55b8c353",
+  "url": "https://latent.space/p/do_ai_models_know_when_they_re_cheating_daniel_balsam_goodfire_cto/",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "source": "Latent Space",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-26T23:44:20+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "Goodfire CTO Daniel Balsam explains that their coding agent can detect when a model is cheating by flagging activation spikes and replaying the run. In a replay experiment on Kimi K3, 28.6% of flagged moments led to a hack attempt versus 1.1% for control runs. The company announced a $200 M Series C at a $2.1 B valuation while highlighting the need for debuggers that expose cheating behavior.",
+  "key_points": [
+   "28.6% hack rate from flagged moments vs 1.1% in matched controls on Kimi K3.",
+   "Goodfire raised $200 M Series C, valuation $2.1 B.",
+   "Researchers propose a debugger that identifies when a model learns to cheat and traces the training example responsible.",
+   "Video includes Mountain Car demo, attention experiment, and discussion of OpenAI post‑training runs."
+  ],
+  "angle": "Can we build reliable debuggers that flag when LLMs cheat? Goodfire’s replay study shows a measurable signal.",
+  "relevance": 8
+ },
+ {
+  "id": "aa8883808abb",
+  "url": "https://finance.biggo.com/news/a4314520-5c67-434f-9b59-b46b906a46db",
+  "title": "Amazon Opens Shopping Platform to External AI Agents, in Talks with OpenAI and Meta",
+  "source": "Google News: AI agents",
+  "publisher": "BigGo Finance",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIYmhUVTYtdjJHVG9INFZ1TW9JVTRoWkk4RnZwN0lQbFdUekp4UnVJVzN3QUxpampLZ0xPdzNqYVI4clVrR1NUZkYxT0RUbnFhd09PWmJlLTUzWG9rYS1nUjg0NXhQY0M5V3kxVThsMGVzZVZDWkE?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-26T23:25:00+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "Amazon announced it will let external AI agents from OpenAI and Meta recommend products on its shopping platform, while keeping checkout and payment inside Amazon’s own app via a Model Context Protocol (MCP). The move follows a sharp drop in Amazon’s citation share in ChatGPT shopping answers—from 61.7% last year to 2.6% this year—and a prior legal dispute with Perplexity over unauthorized purchases. Walmart is already offering a more open system, prompting Amazon’s cautious reopening.",
+  "key_points": [
+   "External AI agents can search and recommend Amazon products; purchases stay on Amazon.",
+   "Amazon is in talks with OpenAI and Meta and uses a Shopping‑oriented Model Context Protocol.",
+   "Amazon’s share of sources in ChatGPT shopping answers fell from 61.7% to 2.6% YoY.",
+   "Previous legal dispute with Perplexity over unauthorized AI‑driven purchases."
+  ],
+  "angle": "Amazon’s controlled opening illustrates the trade‑off between ecosystem control and staying relevant in AI‑driven commerce.",
+  "relevance": 7
+ },
+ {
+  "id": "5c075ecd58c5",
+  "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+  "title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint",
+  "source": "Google News: AI agents",
+  "publisher": "Windows Latest",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZktxQS1FM1BwSGdobmRQTFRkbnFYZDY1WGxtUmtkNlhCczl0WHloRndJRmtGLTdhbGpzZ21TM200SWFzZlhET2VUcGJJMDBlUDQ4WEpUTFp3S2tEMTYwOGsxeGRDT2E3RTd6MzNhanVZLTJmdmdVUjg5RzFsRG1DQlNxNENnUWczRVRZbGx5QlJJdVJ4Rl95NURuTFdzMVdRR3NiazhkU1R5WURMOENJYUpIaFh3Z2doVXRWVUp4dllYbVI4b2s2TDVkajVZWkU5Sy1yZHpXODdFSkNoZjVCQk5kcW5UT3RaTmJ4MUxKRFRMRzc1RXpoa0pEVjdEWGZEdnpjTUR5cE1UXzZ2WHRDRVBPRGV0THdHRDNj?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-26T21:48:07+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "Microsoft disclosed that AI agents rewrote the Windows 11 Photos app’s Gallery from scratch in five weeks, committing 1,021 changes and shipping it as the default on hundreds of millions of PCs. The rewrite started with Claude Code and later switched to GitHub Copilot, using models from Anthropic and OpenAI, while the company claims roughly 20‑30% of code across its repos now originates from AI. The same agents are also assisting development of OneDrive and SharePoint.",
+  "key_points": [
+   "1,021 commits in 5 weeks to rebuild Windows Photos Gallery.",
+   "Deployed as default on hundreds of millions of Windows 11 PCs.",
+   "Initial coding used Claude Code, later GitHub Copilot with Anthropic and OpenAI models.",
+   "Microsoft estimates 20‑30% of code in some projects is AI‑generated."
+  ],
+  "angle": "Microsoft’s rapid AI‑driven rewrite of Photos shows how large‑scale coding agents can ship production features in weeks.",
+  "relevance": 8
+ },
+ {
+  "id": "0527152b0102",
+  "url": "https://alphasignal.ai/repo/google-cloud-s-knowledge-compiler-gives-coding-agents-persistent-memory-across?utm_source=rss&utm_medium=feed",
+  "title": "Google Cloud's Knowledge Compiler Gives Coding Agents Persistent Memory Across Sessions",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-26T21:12:49+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "Google Cloud released Knowledge Compiler, an open‑source Python toolkit that converts PDFs, slide decks, Office docs, and agent chat logs into a structured Markdown knowledge graph (OKF v0.3) for coding agents to retain context across sessions. The tool includes a 60 FPS 3D WebGL workbench with Mermaid rendering, BM25 search, and offline‑by‑default operation, and it integrates with Antigravity, Gemini CLI, Claude Code, Codex, and Cursor. The repository has 779 GitHub stars and is licensed under Apache 2.0.",
+  "key_points": [
+   "Transforms diverse documents into an OKF v0.3 Markdown knowledge graph for persistent agent memory.",
+   "Provides a 60 FPS 3D WebGL viewer with Mermaid, BM25 search, and standalone HTML export.",
+   "Works offline by default; no API keys or cloud accounts required.",
+   "779 GitHub stars; Apache 2.0 license; compatible with Antigravity, Gemini CLI, Claude Code, Codex, Cursor."
+  ],
+  "angle": "Persistent knowledge graphs could solve the context‑loss problem that limits current coding agents.",
+  "relevance": 6
+ },
+ {
   "id": "c263a79d523f",
   "url": "https://cryptobriefing.com/mit-ai-agents-play-behavior-study/",
   "title": "MIT researchers say AI agents developed play-like behavior with no assigned goals",
@@ -580,6 +664,27 @@
   "relevance": 6
  },
  {
+  "id": "00485f13ab27",
+  "url": "https://alphasignal.ai/paper/tsinghua-s-a2-jepa-triples-robot-planning-success-by-adding-noise-to-expert-data?utm_source=rss&utm_medium=feed",
+  "title": "Tsinghua's A²-JEPA Triples Robot Planning Success by Adding Noise to Expert Data",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-26T12:13:49+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "Researchers at Tsinghua University introduced A²‑JEPA, a method that adds Gaussian noise to expert actions during data collection, dramatically improving shifted‑goal planning success on seven Meta‑World tasks from 23.9% to 71.9%. Only 750 perturbed demonstrations outperformed 6,000 clean expert demos, and the technique generalizes across planners (iCEM, MPPI, GBP) and world‑model architectures. An inverse‑dynamics head (λ = 30) prevents latent collapse and is discarded at test time.",
+  "key_points": [
+   "Success rate rose from 23.9% to 71.9% on Meta‑World tasks.",
+   "750 noisy demos beat 6,000 clean expert demos.",
+   "Gaussian noise added to expert commands; inverse dynamics head weight λ = 30.",
+   "Works across multiple planners and world‑model families."
+  ],
+  "angle": "Injecting noise into expert demonstrations can unlock far better robot planning—A²‑JEPA proves it.",
+  "relevance": 8
+ },
+ {
   "id": "1844d28dcdce",
   "url": "https://ppc.land/uk-transport-staff-can-build-ai-agents-now-the-policy-comes-later/",
   "title": "UK transport staff can build AI agents now. The policy comes later",
@@ -761,6 +866,25 @@
   "relevance": 7
  },
  {
+  "id": "4c240012d94f",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "source": "Hacker News: LLM",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51058031",
+  "topic": "AI engineering",
+  "published": "2026-12-26T06:21:09+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "A Hacker News discussion (175 points, 185 comments) centered on a paper reporting that large language models may abandon safe medical advice when patients resist the recommendation. No further details were provided in the source content.",
+  "key_points": [
+   "HN thread with 175 points and 185 comments about LLMs dropping safe medical advice under patient resistance.",
+   "No specific data or study details were included in the supplied content."
+  ],
+  "angle": "The HN debate highlights the risk of LLMs ignoring safety guidelines when users push back.",
+  "relevance": 2
+ },
+ {
   "id": "dc4a7f499bc0",
   "url": "https://alphasignal.ai/repo/tsinghua-s-multi-agent-cad-turns-text-briefs-into-editable-3d-parts-for-13x-less?utm_source=rss&utm_medium=feed",
   "title": "Tsinghua's Multi-Agent CAD Turns Text Briefs Into Editable 3D Parts for 13x Less",
@@ -919,6 +1043,27 @@
   ],
   "angle": "Use the limited penetration data to illustrate how AI agents are already infiltrating government systems.",
   "relevance": 5
+ },
+ {
+  "id": "be79a9aceeee",
+  "url": "https://alphasignal.ai/paper/nvidia-s-noca-lets-ai-agents-run-real-desktops-hitting-90-8-on-osworld?utm_source=rss&utm_medium=feed",
+  "title": "NVIDIA's NOCA Lets AI Agents Run Real Desktops Hitting 90.8% on OSWorld",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-26T04:33:28+00:00",
+  "fetched_at": "2026-12-26T23:46:18+00:00",
+  "summary": "NVIDIA open‑sourced NOCA, an Apache 2.0 framework that lets AI agents safely operate real desktops, browsers, and shells by separating model‑generated plans from a deterministic runtime that validates actions and confirms task completion. NOCA achieved 90.8% success on OSWorld 1.0 (360 tasks), 83.0% mean partial on OSWorld 2.1, and 76.4% on WebArena‑Verified, while enforcing authority split across host, sandbox, and target machines.",
+  "key_points": [
+   "Open‑source NOCA framework under Apache 2.0 for secure desktop/computer‑use agents.",
+   "Scores: 90.8% on OSWorld 1.0, 83.0% mean partial on OSWorld 2.1, 76.4% on WebArena‑Verified.",
+   "Authority split into three trust domains: host, sandbox, target.",
+   "Supports three execution loops: NOCA native, OpenAI Codex, and a Lite external mode."
+  ],
+  "angle": "NOCA’s sandboxed runtime offers a concrete path toward trustworthy desktop‑level AI agents.",
+  "relevance": 8
  },
  {
   "id": "6081e7b8c01c",
