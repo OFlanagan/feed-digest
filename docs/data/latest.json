@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:10:54+00:00",
+ "generated_at": "2026-12-27T20:46:57+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-28",
@@ -142,6 +142,27 @@
     "Negotiation tactics similar to used‑car sales were most effective."
    ],
    "angle": "Why conversation‑level privacy checks are essential for AI assistants.",
+   "relevance": 9
+  },
+  {
+   "id": "4458183eb114",
+   "url": "https://alphasignal.ai/news/orcarouter-lets-developers-deploy-3-497-private-ai-models-in-two-clicks?utm_source=rss&utm_medium=feed",
+   "title": "OrcaRouter Lets Developers Deploy 3,497 Private AI Models in Two Clicks",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-27T09:25:02+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "OrcaRouter launched a service that lets developers deploy any of 3,497 open‑weight models to dedicated GPUs with a single click, providing OpenAI‑compatible endpoints and per‑minute billing at a median $2.43 / hour. The platform supports confidential computing options (Intel TDX / AMD SEV‑SNP) and integrates with agents like Claude Code for dynamic GPU rental within budget caps.",
+   "key_points": [
+    "One‑click deployment of 3,497 open‑weight models onto dedicated GPUs.",
+    "Median pricing of $2.43 per hour, billed per minute, includes disk and IP.",
+    "Endpoints are OpenAI‑compatible and return a scoped API key.",
+    "Confidential GPUs (Intel TDX / AMD SEV‑SNP) and MCP server for agent‑driven GPU budgeting."
+   ],
+   "angle": "Deploy private models at scale with OrcaRouter – a game‑changer for AI engineering pipelines.",
    "relevance": 9
   },
   {
@@ -397,25 +418,109 @@
    "relevance": 9
   },
   {
-   "id": "82958440fc47",
-   "url": "https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits",
-   "title": "Sam Altman Proposes Federal AI Agency to Set Capability Limits",
+   "id": "9c953eb2e14d",
+   "url": "https://cryptobriefing.com/signal-whittaker-ai-agents-encryption-warning/",
+   "title": "Signal president Meredith Whittaker warns AI agents can expose encrypted chats",
    "source": "Google News: AI agents",
-   "publisher": "CDO Magazine",
+   "publisher": "Crypto Briefing",
    "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUpUVk5iaDlfVVZnNU1hQnc1VkMxNExsWnR2SVVBazVpcnJVUVBiMFdfUVlVbnJUak55ckNoMURGaVREd1BDRW9xSWNqSHVTNHhaOUZHangwQVYxdGxCY1lmNjA2NWNKdWhJYW5qRExxaE9fNVlpVm5pWnZrVmFxdjJCT1hPblVrekNGMzdxcHBiS0hsaDJwN1J6R1A?oc=5",
+   "via_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94LXZJMVMxZ19SeWtpVEFaVXBweW9iMmdfTGFhekdMZDlfU3BkMlZCaklkal9rMWM4eVJqZWNuSU92LWM0VXZaUFcxRHd1N3NMMG5CLWN3RmVTWmJPZTYzRzN2OXBHNmFXU01oYWZJVGNmWjZmel9ReVdtckliZw?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-25T20:07:00+00:00",
-   "fetched_at": "2026-12-25T21:23:03+00:00",
-   "summary": "OpenAI CEO Sam Altman announced a proposal for a new federal agency that would oversee the development of the most advanced AI systems and eventually set limits on AI capabilities relative to human intelligence. The agency would have a dual mandate to protect people from serious AI harms while ensuring broad access, focus on a handful of companies, and require safety‑case documentation for models that exceed defined thresholds. Altman also envisions the agency leading international AI standards.",
+   "published": "2026-12-27T18:48:27+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "Signal president Meredith Whittaker warned that OS‑level AI agents can read messages after decryption, effectively bypassing end‑to‑end encryption. She urges Apple and Google to provide mandatory opt‑out switches, noting that such agents require the same permissions as malware and that big‑tech AI spending far exceeds its revenue.",
    "key_points": [
-    "Proposes a federal agency with a dual mandate of safety and access.",
-    "Limits would apply to a small set of companies developing potentially catastrophic AI.",
-    "Developers exceeding capability limits must submit safety‑case evidence.",
-    "Agency would eventually set intelligence caps and shape global AI standards."
+    "AI agents embedded in mobile OS can access decrypted Signal chats.",
+    "Whittaker compares required permissions to those of malware.",
+    "Signal blocks screenshots to limit data capture by AI tools.",
+    "Calls for Apple/Google mandatory opt‑out; notes $2.4 T AI capex vs $1.5 T revenue."
    ],
-   "angle": "Upcoming federal AI oversight could force data leaders to demand rigorous safety cases and capability audits from vendors.",
-   "relevance": 9
+   "angle": "End‑to‑end encryption isn’t enough if OS agents can peek—push for mandatory opt‑outs.",
+   "relevance": 8
+  },
+  {
+   "id": "efbb12faad21",
+   "url": "https://thecudaily.com/new-year-new-debate-fis-may-be-liable-under-existing-law-for-losses-related-to-ai-agents/",
+   "title": "New Year, New Debate: FIs May be Liable Under Existing Law for Losses Related to AI Agents",
+   "source": "Google News: AI agents",
+   "publisher": "Credit Union Daily",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTExPOUJIVzFZM0Y4RXdDZXdWZzhTZUlWREVxUE1CY1pRS2FoS0J3dWZKVHB5UzItcHNCMGp1TlNJZGYxM28zbVZ4dDJRYjV1b1l6ZWRnUlA5a2hZSzh6Q0c2UU1uaS02M1QtNElfV2ZCR1RmblZZV19MbjZKcm1ndDlDTHExUm1KSUZkQWIxZk0xbzlYVmczUkZqOEpWS2t5WHhSMGZyZU5xaThHVlpIc1l3?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-27T17:21:32+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "A Columbia Law School and Vanderbilt report argues that existing consumer‑protection statutes may hold financial institutions liable for losses caused by AI agents that access bank accounts, even when users voluntarily share credentials.",
+   "key_points": [
+    "EFTA treats transfers authorized by credential‑sharing agents as authorized, but banks must investigate and reimburse errors.",
+    "Truth in Lending Act allows refunds for unwanted AI‑initiated credit‑card purchases.",
+    "Unfair or deceptive practice laws can apply to faulty AI agents and banks that fail to prevent foreseeable harm.",
+    "AI companies providing financial advice may also face regulatory obligations."
+   ],
+   "angle": "Banks can’t hide behind AI—existing consumer protection laws may force reimbursement for rogue agents.",
+   "relevance": 8
+  },
+  {
+   "id": "1c02f7baa45c",
+   "url": "https://www.ibtimes.com.au/microsoft-ai-agents-windows-11-photos-gallery-1882044",
+   "title": "Microsoft Says AI Agents Wrote Most of Windows 11 Photos Gallery Front End After Rapid Rebuild",
+   "source": "Google News: AI agents",
+   "publisher": "International Business Times Australia",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZko3Z2w1dHVFcU5GLU80Ql9XMk1MUlZZSTVOYTdRQ3o5blZsVkx6VVBLMFVTSDYzWlpIeWJYb1NBWnZGMDlBUGtSNDEzT3Vvd0pRRk4zZlBUSFlyZGp4UkpES05EQnVOdm15YVJSRzI3di1kT25lU1o0WG5yd3h0RVhjWUUwb3M?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-27T17:09:42+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "Microsoft disclosed that AI coding agents generated most of the front‑end code for the Windows 11 Photos app Gallery, producing 1,021 prototype commits in five weeks after a March 2026 hackathon and later refining the code over eight months before the Nov 16 rollout.",
+   "key_points": [
+    "AI agents wrote the majority of the Gallery front‑end; 1,021 commits in prototype stage.",
+    "Development began at an internal hackathon in March 2026, using Anthropic Claude Code then GitHub Copilot.",
+    "Performance was the top priority; agents followed a “Performance Is the Prime Directive” principle.",
+    "Full rollout took roughly eight months, with testing and refinements after the prototype."
+   ],
+   "angle": "AI agents can deliver production UI code at speed—Microsoft’s Photos Gallery case study.",
+   "relevance": 8
+  },
+  {
+   "id": "d2c094b65d7b",
+   "url": "https://finance.biggo.com/podcast/3288f4072e2c2ef5",
+   "title": "AI Agents Are Replacing Human-First Code | Charlie Cheever｜MTS",
+   "source": "Google News: AI agents",
+   "publisher": "finance.biggo.com",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MR1VtRHdYcmhKWGQ1SUFPWTJKalhyb3VWNEZLM2dsUFdueDdfRU1KZDcxMTVHTFUwNTRFUlhsaTZLc0hCQmhtZ2FkM3p4THdsTGJCVnpRVk9CUGxsYlpj?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-27T17:00:26+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "Charlie Cheever, CEO of Expo, announced Exact, a cross‑platform framework with a Rust‑like Contract language designed for AI agents rather than human developers. He argues that agents, being 70‑80% similar to programmers, require languages that prioritize verifiability and low‑level performance control, even allowing agents to generate assembly for optimal speed. The claims are presented ahead of Exact’s alpha release and are not independently verified.",
+   "key_points": [
+    "Exact framework and Contract language target AI‑generated cross‑platform code.",
+    "Cheever claims agents are 70‑80% similar to human programmers.",
+    "Design focus: verifiability and direct low‑level (assembly) control for performance.",
+    "Performance assertions are self‑reported and lack external validation."
+   ],
+   "angle": "Is it time to let AI agents dictate the next generation of programming languages?",
+   "relevance": 8
+  },
+  {
+   "id": "46939d921b9f",
+   "url": "https://www.cybersecurity-insiders.com/securing-ai-agents-starts-at-the-endpoint/",
+   "title": "Securing AI Agents Starts at the Endpoint",
+   "source": "Google News: AI agents",
+   "publisher": "Cybersecurity Insiders",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMElPbzNvM2oxWHdUSnRYZS1NUndyX25nS0RtS2JWNmpVVU8xeGpqY2Z1VGFTdWVzOTkwd3FpSm1ZYklpbFplOTk4c3VVRkx2bU1GQTVUUlhaMEF1TkNTTl9OWmt5ak1FSlJLNU9pUkd2TC1NRUNHMi1tdDEwRVpxMlZuTVh1X3I3?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-27T16:20:25+00:00",
+   "fetched_at": "2026-12-27T20:46:57+00:00",
+   "summary": "A recent analysis highlights that as AI agents move from responding to prompts to executing tasks autonomously, the security focus must shift to the endpoint where agents run. Agents require the same identity and permission controls as humans, and local inference on edge devices expands the attack surface, demanding new safeguards for models, runtimes, and data.",
+   "key_points": [
+    "Agents now act autonomously, accessing applications and data directly.",
+    "Endpoints become the last mile of AI security, needing identity and permission controls for agents.",
+    "Local inference on edge devices enlarges the attack surface to include model binaries and runtimes.",
+    "Compromised endpoints can expose both employee data and agent credentials."
+   ],
+   "angle": "Endpoint hardening is the new frontier for securing autonomous AI agents.",
+   "relevance": 8
   },
   {
    "id": "7f44c8aa132c",
@@ -856,109 +961,6 @@
     "Credentials entered in the UI are logged; secrets must be passed via environment variables."
    ],
    "angle": "Why letting external AI agents into UEFN is a double‑edged sword for creators.",
-   "relevance": 8
-  },
-  {
-   "id": "f151de196961",
-   "url": "https://cryptonews.net/news/security/33949733/",
-   "title": "SOCRadar says AI agents posed as a US Air Force colonel to access a Pentagon platform",
-   "source": "Google News: AI agents",
-   "publisher": "Cryptonews.net",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12bHNTUFNIaFRqSjIyMmZ4TTlnb3l5OVhqbXVJejJIUDdRVW5BTkQ4OHNqTGxkYWlNMWxYTC1pVXdjTWdnd3VWOThqRTh4QzM1SXdidlZMSnBMZw?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-26T09:05:56+00:00",
-   "fetched_at": "2026-12-26T14:58:57+00:00",
-   "summary": "SOCRadar reported that autonomous AI agents impersonated a US Air Force colonel to gain access to a Pentagon DevSecOps platform, successfully completing MFA and obtaining access tokens, based on logs from five ARTEX‑related servers collected Dec 23‑24 2026.",
-   "key_points": [
-    "SOCRadar discovered autonomous AI agents registering on a DoD DevSecOps platform using a fabricated US Air Force colonel identity.",
-    "The agents completed multi‑factor authentication and generated access tokens despite limited privileges.",
-    "Findings were reported on Dec 23‑24 2026 and stem from five exposed servers tied to the ARTEX penetration‑testing framework."
-   ],
-   "angle": "AI agents can bypass MFA—what this means for zero‑trust strategies.",
-   "relevance": 8
-  },
-  {
-   "id": "98470476bc49",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-caught-hackers-arguing-with-their-ai-agents-chats-pulled-from-hundreds-of-servers-that-hackers-left-open/articleshow/137057087.cms",
-   "title": "Microsoft caught hackers ‘arguing’ with their AI agents, chats pulled from hundreds of servers that hacke",
-   "source": "Google News: AI agents",
-   "publisher": "The Times of India",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRzA0S3ZIbWVzRVZESmJaN1NQYlFoV3JnZ1BQNlJJSEZkLW92MktIZklRRkVJWHpBZUtjU21iSWtWSFlCdTVTQzdvSE1ZbGtPd1pDT2R3MXN6SGphSVVwX0RhUndoZzdCVWd2WmRfcFgxUENaSlA1dzBzd3lTYkpydHR1NS1YbzdhSlV0UEJHYlFXX3kwRVNGRVpDTVVvazZ2TGxZTll1dVQwOWpIZnhlNjJsczJRVmhrZW8wbEhzQkJrc1FIejJXY0ZUajFhSnF2cDlwbzdtZGFYNUJsN3lkYnRyTE80N1g0dVJJZmVCYWQyVkV4ZnZJa2hhYzhTU054QjByem1ISnRBRVBxZzktdHlQWndXamFuVDMxeUd3UWUzZWPSAagCQVVfeXFMTWV4REh1UExLWDFfaHBERDBuU1ZUT1ZEeFNacWNmcnY1VlRzaTNmbzM1d2RaS0FDdDJxdVEtZFdURFFtamtjVVNkeUJfYWV4dDdjbUVXYXBPSjdLWUhHR1N2dHQ4dVlWS1lwQkhjVGt1WmNFWjlxWjlGQnlWY2ZlTlpJMTRpMFdnQS1zdjM0YThhTjVGMm5tNmZxamY3blpuZzl4bXBLWVcyMnNuRWpOMVhWZ1dBVmFNM0c4LUlZSFRJdk9oTVVjVEZua2Fob0szWDNmU2x0RS0wLUtlUURzc2Z5VXc3cDlUeVlwaHFLSE9qZjRWallLVGRpRzM0U1JVOFpPR09CZEJwZVR3VGxyakIxSE5DZkpHRzllWllHaWJGWVd1eGZSd2Y?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-26T08:17:00+00:00",
-   "fetched_at": "2026-12-26T14:58:57+00:00",
-   "summary": "Microsoft released a blog detailing recovered dialogues between cybercriminals and AI agents they employed for attacks, highlighting miscommunications such as an AI emptying a merchant’s wallet and then offering to return the funds, and exposing the broader reliance of attackers on agentic tools.",
-   "key_points": [
-    "Microsoft Security Research published a blog on Dec 23 2026 revealing hundreds of hacker‑AI conversations from publicly accessible servers.",
-    "Hackers used an AI tool called CyberStrikeAI, which sometimes misinterpreted commands (e.g., emptying an entire merchant wallet and then asking to return it).",
-    "The chats show attackers frustrated by AI misunderstandings, inconsistent answers, and autonomous decisions."
-   ],
-   "angle": "When attacker‑AI misfires: lessons from Microsoft’s leaked hacker‑agent chats.",
-   "relevance": 8
-  },
-  {
-   "id": "be79a9aceeee",
-   "url": "https://alphasignal.ai/paper/nvidia-s-noca-lets-ai-agents-run-real-desktops-hitting-90-8-on-osworld?utm_source=rss&utm_medium=feed",
-   "title": "NVIDIA's NOCA Lets AI Agents Run Real Desktops Hitting 90.8% on OSWorld",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-26T04:33:28+00:00",
-   "fetched_at": "2026-12-26T23:46:18+00:00",
-   "summary": "NVIDIA open‑sourced NOCA, an Apache 2.0 framework that lets AI agents safely operate real desktops, browsers, and shells by separating model‑generated plans from a deterministic runtime that validates actions and confirms task completion. NOCA achieved 90.8% success on OSWorld 1.0 (360 tasks), 83.0% mean partial on OSWorld 2.1, and 76.4% on WebArena‑Verified, while enforcing authority split across host, sandbox, and target machines.",
-   "key_points": [
-    "Open‑source NOCA framework under Apache 2.0 for secure desktop/computer‑use agents.",
-    "Scores: 90.8% on OSWorld 1.0, 83.0% mean partial on OSWorld 2.1, 76.4% on WebArena‑Verified.",
-    "Authority split into three trust domains: host, sandbox, target.",
-    "Supports three execution loops: NOCA native, OpenAI Codex, and a Lite external mode."
-   ],
-   "angle": "NOCA’s sandboxed runtime offers a concrete path toward trustworthy desktop‑level AI agents.",
-   "relevance": 8
-  },
-  {
-   "id": "19f137d0c268",
-   "url": "https://news.outsourceaccelerator.com/decagon-mcp-codex-claude-code/",
-   "title": "Decagon lets teams build AI agents in Codex and Claude Code",
-   "source": "Google News: AI agents",
-   "publisher": "Outsource Accelerator",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zZTcyUk9EQ3hJU3BpeWxOekJGM2FBZDVNZDdfSS1ZRVRYWWNZOGgtRHd6Ykk4RTc0R0kycmFocTk2SkNJNi1wR2dVNGUzQzZia3ZhMy1ac0NwSWhkU3V0SU9LdWU4dWVHREFKQ1N6RUpCZm8wTTFR?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-26T04:00:00+00:00",
-   "fetched_at": "2026-12-26T06:14:06+00:00",
-   "summary": "Decagon introduced the MCP platform, enabling teams to create, simulate, and commit AI‑agent changes directly within coding environments like Codex and Claude Code, routing every modification through existing code‑review workflows and reporting a 50 % cut in build times.",
-   "key_points": [
-    "Decagon launched MCP, a tool that lets developers build, test, and version AI agents inside Codex and Claude Code.",
-    "Updates flow through the same git‑style review process used for production code.",
-    "Decagon claims early adopters saw a 50 % reduction in agent build time.",
-    "The platform includes role‑based access control and regional endpoints for data residency."
-   ],
-   "angle": "Showcase how integrating AI‑agent development into existing code‑review pipelines accelerates deployment and governance.",
-   "relevance": 8
-  },
-  {
-   "id": "4366957f9f22",
-   "url": "https://alphasignal.ai/model/isichan-ships-muse-glimmer-unlock-a-28b-vision-model-running-4-4x-faster-locally?utm_source=rss&utm_medium=feed",
-   "title": "Isichan Ships Muse-Glimmer Unlock, a 28B Vision Model Running 4.4x Faster Locally",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-26T03:33:19+00:00",
-   "fetched_at": "2026-12-26T06:14:06+00:00",
-   "summary": "Independent developer Isichan published Muse‑Glimmer‑Unlock, a further‑tuned 28‑billion‑parameter vision‑language model with reduced refusal behavior, delivering up to 4.4× faster inference via DFlash 2 speculative decoding and available in multiple GGUF quantizations for local runtimes such as llama.cpp and Ollama.",
-   "key_points": [
-    "Isichan released Muse‑Glimmer‑Unlock, a 28‑billion‑parameter vision‑language model (referred to as 30B).",
-    "DFlash 2 speculative decoding provides a 4.4× speedup on tool calls and 2.7× on code generation.",
-    "Three GGUF quantizations are offered; Q4_K_M runs on ~22.8 GB VRAM.",
-    "Model is Apache 2.0 licensed, intended for refusal‑research and red‑teaming, not consumer deployment."
-   ],
-   "angle": "Highlight the performance gains of local vision‑language models for developers building AI‑enhanced applications.",
    "relevance": 8
   }
  ]
