@@ -17909,5 +17909,46 @@
   "angle": "Discuss how AI guardrails like Gemini’s new cryptanalysis blocks could shape future research and compliance in crypto engineering.",
   "relevance": 8,
   "model": "openai/gpt-oss-120b"
+ },
+ "3c93c85dd4f9": {
+  "id": "3c93c85dd4f9",
+  "url": "https://tinyapps.org/",
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "source": "Hacker News: MCP",
+  "topic": "agentic development",
+  "published": "2026-12-27T13:45:12+00:00",
+  "via_url": "https://news.ycombinator.com/item?id=51073734",
+  "via": "Hacker News",
+  "fetched_at": "2026-12-27T17:10:54+00:00",
+  "summary": "Tinyapps.org is a curated list of ultra‑small software packages under 1.44 MB for Windows and macOS, highlighted on Hacker News where the post received 134 up‑votes and 15 comments. The collection showcases a range of utilities that prioritize minimal footprint over feature bloat.",
+  "article_text": false,
+  "key_points": [
+   "Catalog focuses on apps ≤ 1.44 MB for Windows and macOS.",
+   "Hacker News post earned 134 points and 15 comments.",
+   "Emphasizes lightweight alternatives to typical heavyweight software."
+  ],
+  "angle": "Micro‑apps remind engineers that efficiency can start with tiny binaries, not just massive models.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
+ },
+ "7f44c8aa132c": {
+  "id": "7f44c8aa132c",
+  "url": "https://alphasignal.ai/model/studio-yebisu-s-edama-petit-drops-to-zero-refusals-for-japanese-roleplay?utm_source=rss&utm_medium=feed",
+  "title": "Studio Yebisu's Edama-Petit Drops to Zero Refusals for Japanese Roleplay",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-27T15:26:14+00:00",
+  "fetched_at": "2026-12-27T17:10:54+00:00",
+  "summary": "Studio Yebisu released Uncensored v2 editions of its 31‑billion‑parameter edama‑petit Japanese roleplay and novel models, applying an \"abliteration\" pass that subtracts refusal‑related activation directions from selected layers. The technique reduced OR‑Bench refusals from 34 to zero for roleplay and from 9 to two for novel prompts, while keeping the model size at 31 B parameters (≈3 B active per token) and requiring 16‑24 GB GPUs for inference. The weights are distributed under a non‑commercial license, prohibiting commercial use, hosting, or redistribution.",
+  "article_text": true,
+  "key_points": [
+   "Uncensored v2 released for roleplay (20 layers) and novel (18 layers) models.",
+   "OR‑Bench refusals dropped from 34 to 0 (roleplay) and 9 to 2 (novel).",
+   "Model built on Nemotron‑H hybrid (Mamba state‑space, attention, MoE) with 31 B parameters, ~3 B active per token.",
+   "Runs on 16‑24 GB GPUs; GGUF quants range from 9.5 GiB (TQ2_0) to 30.9 GiB (Q8_0)."
+  ],
+  "angle": "Abliteration offers a low‑cost shortcut to cut refusals without full retraining—an intriguing safety‑tuning hack for LLM engineers.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
  }
 }
