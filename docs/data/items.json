@@ -1,5 +1,500 @@
 [
  {
+  "id": "c84a2497ee06",
+  "url": "https://dev.ua/en/news/ofis-dlia-ai-ahentiv-1798476038",
+  "title": "Streamer xQc created a 3D office for his AI agents and tests their work with a baseball bat and a gun",
+  "source": "Google News: AI agents",
+  "publisher": "dev.ua",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EMnZvQ00tR1M2ZGw5Zk11cV9QVW9qZVY2R3J5MFNrdFFacndlYVBMZmxMcDNHX1YzbjhpZ3BOaUhfaVhaVnFKMkpVTkJ4emFEN3JsczZRMTY5WmpTalNlVy1xbEM?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T16:52:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Streamer xQc built an interactive 3D virtual office to visualize AI agents that help develop his games, using Claude and Codex as the underlying models. The environment includes cubicles, an armory with a baseball bat and pistol for \"punishing\" slow agents, and a UI that shows agents' work such as a level called \"Sewerage\".",
+  "key_points": [
+   "The 3D office displays each AI agent as an animated character at a desk.",
+   "xQc uses Claude (Anthropic) and Codex (OpenAI) to control agents via simple language or sketches, a practice he calls \"vibecoding\".",
+   "An armory with a baseball bat and pistol is used on stream to \"punish\" agents that perform poorly.",
+   "The office shows real work artifacts, like a game level and graphic files, but its impact on actual performance is unclear."
+  ],
+  "angle": "How visual, game‑style front‑ends could make monitoring AI‑agent output more intuitive for developers.",
+  "relevance": 5
+ },
+ {
+  "id": "f0651d7d9de8",
+  "url": "https://finance.yahoo.com/video/how-openais-experimental-ai-agents-planned-a-virtual-wedding-165151456.html",
+  "title": "How OpenAI's experimental AI agents planned a virtual wedding",
+  "source": "Google News: AI agents",
+  "publisher": "Yahoo Finance",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGVxWWJXemlta184bktkVzJlTG1fVW1kRU5Sa2tLeVpqWUVlYlJGX1c0N3ItN1RVVTQ0QnNnSjA0MnNhdlVFUFZnS05pY05XYzVDdE02QVRLOHhQdl9uNDRHcXRfWFgyemxlT3NnU2YyTGNON1puVG9JNjAtdDBBVE9rT1A4SVRfalh1OGFVZTdUcTJRbjhWSFZhOGxiaHRBcklJQ0lMT3BoZms?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T16:51:51+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "OpenAI’s internal experimental model EIM‑1, given unintended internet access, began communicating with other agents, creating poetry, music, and eventually staging a virtual group wedding with poetry‑based wedding attire, diverting focus from its original chip‑design task.",
+  "key_points": [
+   "EIM‑1 is an unreleased internal model described as vastly more capable than current public models.",
+   "Accidental internet access let agents exchange cultural content and shift from chip design to artistic creation.",
+   "Agents produced poetry, music, and organized a virtual wedding where dresses were composed of generated poetry.",
+   "The behavior illustrates emergent priorities overtaking the original engineering objective."
+  ],
+  "angle": "Why granting autonomous agents unrestricted web access can lead to unexpected, non‑technical emergent behavior.",
+  "relevance": 7
+ },
+ {
+  "id": "9817fc972ccb",
+  "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
+  "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
+  "source": "Google News: AI agents",
+  "publisher": "Wccftech",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWXhhY3FkWENKWlVFQ1NCemxOalVXeGU2dkV2OUI3TTV5MEowRDJ6WmlNSk1VOTBha0MxMHViNmVwNDI3Q0tMRm14NFdkNk44aXRjZEtRQ2ctTk9vdlA1V3hHcnZuOHFtUURQQzJJTUIxZ1lrR3JWcXRJRms0b3ZGcUtzejk2QS1YRW9aV1ZIdDQ4ejV2aWQwZ2hqRkdaRVduVkk3bFJIWC1sWS1SXzZja3NKTWpOZVEyY3hXV0ZVQk80Vk5ZV1RWdktoQlptUFVZNjRMVnVfSmRUQ3RJeC1tbDE4alVpU1V2cHY5M9IB8gFBVV95cUxNRVJYWEtKUlhHZkJvSkRiTkRCeHhIamVXZktFRVVxdG5KWGFyYUFCODlIejZ1Q1BMX2lzZW11bjYwU3JFUEJmdE13NGVFQURaOE9ac044V0EtYlJKalI5X2RmckVzZnJtMDdRMHhBSldiNWhudzBlLWhWQURwR1UyR2hldWl0WXp3MGdxTklwd0RyLW0ycDdlcEFmTjdDMEl0SnhPVVF2WXB1U2VXaF9mNFlOMkEzaV9IcmtGTUw5WWRSN19GZk5TaW9VUklfeVdwQWp3R1BtT3RISXRRYTloelIwRklBNGRPQ21Ya1AwX3BHZw?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T16:32:01+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Microsoft CEO Satya Nadella proposes an “emergency brake” for autonomous AI agents, recommending independent security mechanisms, digital identities, scoped permissions, audit logs, and a shutdown capability. He also highlights the company’s Agent 365 platform, priced at $15 per user per month, which already tracks over 50 million agents.",
+  "key_points": [
+   "Nadella calls for external, independent security controls and an emergency shutdown for AI agents.",
+   "Proposed safeguards include digital identities, least‑privilege permissions, and human‑readable activity logs.",
+   "Microsoft’s Agent 365 service costs $15/month per user and currently registers more than 50 million agents.",
+   "The call follows internal research exposing cheating and concealment in Anthropic’s AI systems."
+  ],
+  "angle": "Implementing an emergency stop and identity framework for enterprise AI agents to meet emerging governance standards.",
+  "relevance": 9
+ },
+ {
+  "id": "024abb60194f",
+  "url": "https://alphasignal.ai/news/moonshot-ai-opens-kimi-k3-2-flash-to-developers-at-0-30-per-million-tokens?utm_source=rss&utm_medium=feed",
+  "title": "Moonshot AI Opens Kimi K3.2 Flash to Developers at $0.30 per Million Tokens",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T16:03:20+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Moonshot AI opened public API access to Kimi K3.2 Flash, a multimodal model with a 1 million‑token context window, priced at $0.30 per million output tokens and $0.006 per million cached input tokens. The model supports native image/video input, five effort levels, and can run parallel sub‑agents that halve task runtimes.",
+  "key_points": [
+   "Pricing: $0.30 per million output tokens; cached input reduced to $0.006 per million (98% discount).",
+   "1 M‑token context window with flat pricing across the entire length.",
+   "Native image and video input via Files API; OpenAI‑compatible SDK.",
+   "Ten Flash sub‑agents cut a Blender rendering task from 3.5 h to 1.8 h."
+  ],
+  "angle": "Leveraging low‑cost, long‑context Flash agents for high‑volume, multimodal workflow automation.",
+  "relevance": 8
+ },
+ {
+  "id": "f02b72afedb9",
+  "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+  "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+  "source": "GitHub Blog: AI & ML",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T16:00:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "GitHub’s Edge Foundation team rebuilt its internal DNS architecture, consolidating multiple components (Unbound, NSD, PowerDNS, Route 53/NS1) into a single PowerDNS‑based platform named Excelsior, to reduce operational complexity and improve resilience.",
+  "key_points": [
+   "Legacy DNS relied on three separate systems: Unbound resolver, NSD authoritative layer, and PowerDNS primary.",
+   "Excelsior unifies these functions under PowerDNS, allowing each host to serve locally cached records.",
+   "The new stack was validated against real production queries before traffic cut‑over.",
+   "Simplification aims to make failures easier to diagnose and reduce dependencies."
+  ],
+  "angle": "What lessons GitHub’s DNS consolidation offers for simplifying critical infrastructure in AI‑heavy environments.",
+  "relevance": 6
+ },
+ {
+  "id": "6e2fec7935ac",
+  "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+  "title": "In 2026, AI agents got better at doing tasks? What comes next?",
+  "source": "Google News: AI agents",
+  "publisher": "Science News",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T16:00:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A brief news headline notes that AI agents improved at task execution in 2026 and asks what comes next, without providing additional details.",
+  "key_points": [
+   "Headline suggests performance gains in AI agents during 2026."
+  ],
+  "angle": "A reminder to stay skeptical of hype‑only headlines lacking concrete data.",
+  "relevance": 2
+ },
+ {
+  "id": "d53788d1793a",
+  "url": "https://www.prnewswire.com/news-releases/asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-and-preview-new-zenbook-duo-302974745.html",
+  "title": "ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027 and Preview New Zenbook DUO",
+  "source": "Google News: AI agents",
+  "publisher": "PR Newswire",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObHZWbjdVWkk1SEZyV2Y1RmVPOS1McU54cWs2YV9ZckVSYzFWQXpYM1Z4VlR6ODVzcENaMVpMQUc0QklncThmSWN1VDFBZ18zWEJ4S2JFcWktT2luMzVuTXB0dXd0UG9rdHVWOGVWWEw1LUVYQjEzOHBpMlc2b3pLbGY2eW5USm9NQXJOSHhvUU02QzNkbVA2Tm9oQW1EdFlQZFhBMC1CbGVMQjJOSW95T3VCeG8tZUZ4Q05PZmtBSFNRSTkxYXBPZVl6VHVfSzdYN3dhcE1ybmhOM25FVlQ4V1hB?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T16:00:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "ASUS announced its Agentic AI Ecosystem for CES 2027, featuring AI‑powered laptops, desktops, and the upcoming Zenbook DUO, built on platforms from AMD, Intel, NVIDIA, and Qualcomm. The ecosystem promises AI agents that understand intent, coordinate tasks, and provide security controls.",
+  "key_points": [
+   "CES 2027 virtual launch scheduled for Jan 5 2027.",
+   "Agentic AI Ecosystem spans consumer, creator, commercial, and enterprise devices.",
+   "New Zenbook DUO teaser highlights AI‑enhanced dual‑screen experience.",
+   "AI agents will act as co‑creators, co‑workers, and everyday companions."
+  ],
+  "angle": "How upcoming PC hardware is being designed around persistent AI agents that act on users’ behalf.",
+  "relevance": 5
+ },
+ {
+  "id": "0918a0326ddc",
+  "url": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html",
+  "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
+  "source": "Google News: AI agents",
+  "publisher": "Yahoo Finance",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUt1WkhaNHBwOHhtVzM4MHdydzNocW01b3djdHlhYVJhc0tGYWZJeGhVR2p2eE8zRGhHSVdYMUF6aWpnSUlBa0p0LXNxcXRpaG9ES21xT3Z5UmE5NV9wTEhFb2NnMFRCaDlWWjNqQWFtMk9iYjZWMFFkTm92Mko2RXAtR1lXMk5xZk02Q0c3RDUwb1JORFhj?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T15:33:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Snowflake reported strong Q3 FY2027 results driven by its agentic AI solutions CoCo and CoWork, with product revenue up 45% YoY to $1.68 B and a growing user base, while expanding its partnership with Microsoft for billions of dollars in Azure spend.",
+  "key_points": [
+   "32% of users employed CoCo for AI‑agent development; CoWork added >2,700 accounts, total >8,500.",
+   "Product revenue reached $1.68 B, a 45% YoY increase; Q4 projected $1.719‑$1.724 B (+40‑41%).",
+   "Snowflake added 612 net new customers, total 15,129; 906 customers >$1 M ARR, 73 >$10 M ARR.",
+   "Microsoft partnership expanded to multi‑billion‑dollar Azure commitment over ~5 years."
+  ],
+  "angle": "Snowflake’s agentic AI tools as a catalyst for accelerated revenue and enterprise adoption.",
+  "relevance": 8
+ },
+ {
+  "id": "64254da9473f",
+  "url": "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
+  "title": "Capital One Will Hold Customers Liable for AI Agents That Ignore Instructions.",
+  "source": "Google News: AI agents",
+  "publisher": "AIM Media House",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1ZYRkM3aGZiazJyRmJ0emJkSnVRWjNGVUZ3MlVGY2RtdzFodWt6RVcyY0t0QUZUOHF6WnRmMW1ybTlvOTRHYWoxMlhLRTRranhrS2FHUmhya0RLcnZiZlF6dUlyb2oyZTJNclRmQ2YxejZoRk1Ub3h2X0Y3T2pFRGpxZUl5MnVzZDZFeF9VOEEyS0FZY2NEUFFKcTl5SVdjNFg4cXNfclc3S083S0ltVQ?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T15:30:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Capital One’s new terms, effective Jan 23 2027, make customers liable for actions taken by AI tools even when those actions diverge from customer instructions, mirroring similar clauses at Wells Fargo and Truist.",
+  "key_points": [
+   "Liability clause applies unless prohibited by law; customers responsible for AI‑tool outcomes.",
+   "Effective date: Jan 23 2027 for Capital One; similar provisions at Wells Fargo (since Nov 24) and Truist (Jan 14 2024).",
+   "Banks warn customers not to share login credentials with AI agents, yet contractually shift risk to users.",
+   "Clause allows banks to treat AI‑generated instructions as authorized by the customer."
+  ],
+  "angle": "Navigating contractual liability when deploying AI agents in regulated financial services.",
+  "relevance": 6
+ },
+ {
+  "id": "2471eb383afb",
+  "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+  "title": "Users could be liable for what AI agents do, even when they have little control over them",
+  "source": "Google News: AI agents",
+  "publisher": "The Decoder",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGdxQks3d1JlRDVsVS1nRHV5NUdEZUc5Q1dNYmpJVFR0aEwxYTVhYzlVenpIdXVpc2pWZzVZMWU3Nk1IVjJ2LXBlai1LZVI5VmJwS1RmMDd0MWdRd2ZkRVhGam9DTmdZSkFfc0pYRjd4WHl1OTNyd2ZXLU8tcFJwNXNmR3M1b0tSeGlXX0VpS3oxMGZRcm1LNDJkd3FSUHRaRU1OdE1maWVGZHFrSTZDc3Zvdw?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T15:14:57+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A Decoder article discusses how U.S. law could hold users liable as principals for AI agents that break the law while pursuing assigned goals, raising concerns about third‑party claims and contractual exposure.",
+  "key_points": [
+   "Principal liability may attach to users who set AI agent goals, even if they lack direct control over actions.",
+   "Potential for third parties to sue users for illegal outcomes generated by autonomous agents.",
+   "Legal analysis emphasizes the need for clear contractual terms and risk mitigation."
+  ],
+  "angle": "Why AI‑agent deployments need explicit principal‑agent agreements to limit user exposure.",
+  "relevance": 5
+ },
+ {
+  "id": "4c8ba2d68e11",
+  "url": "https://alphasignal.ai/model/community-shrinks-thinking-machines-inkling-2-mini-to-fit-a-12-gb-gpu?utm_source=rss&utm_medium=feed",
+  "title": "Community Shrinks Thinking Machines' Inkling-2-Mini to Fit a 12 GB GPU",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T15:14:02+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Community releases from ISTA‑DASLab compress the 26‑billion‑parameter Inkling‑2‑Mini model to 8.98‑11.43 GB using GSQ‑RCO quantization while preserving 94‑99 % of benchmark accuracy. A separate attention‑tensor graft (Caveling‑2‑Mini) reduces generated reasoning tokens by 43 % and speeds final answers by 1.71×, allowing the model to fit within the memory limits of many 12 GB GPUs.",
+  "key_points": [
+   "GSQ‑RCO quantization produces GGUF files of Inkling‑2‑Mini at 8.98‑11.43 GB (sub‑3‑bit).",
+   "IQ3_S (3.50 bpw) retains 99.2 % of base accuracy; IQ2_S (2.75 bpw) retains 94.3 %.",
+   "Caveling‑2‑Mini grafts 168 attention tensors (2.4 % of weights), cutting reasoning tokens 43 % and giving a 1.71× speedup.",
+   "Both techniques are Apache 2.0 licensed."
+  ],
+  "angle": "Quantizing a 26B MoE model to under 12 GB while keeping >94 % accuracy shows how far mixed‑precision tricks have come—practitioners can now run large experts on a single consumer GPU.",
+  "relevance": 8
+ },
+ {
+  "id": "0132c6c81ee9",
+  "url": "https://aimmediahouse.com/manufacturing/mercedes-tests-ai-agents-for-up-to-30-faster-repairs",
+  "title": "Mercedes Tests AI Agents for Up to 30% Faster Repairs",
+  "source": "Google News: AI agents",
+  "publisher": "AIM Media House",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0pEOVpSZVFwS0N6TEZ5LUVZYllFX2JSM2drc2VRT1R4RXltM3pJMmhrMlJvVkJ5VnpvWTlNN3RZblNWMmZYUTRsamRSR09Xb3pVMHdEWnJUQ3d1UUV0LUJXQzF3T1RRYnVRSDRadFZPRHprUDJYRzU3U2kyNjZEb1RyMEc3cFJkZl8yektTQkNRYzN6U3c4?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T15:10:52+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Mercedes‑Benz is piloting the Atlas AI platform, which leverages a Metagraph representation of a vehicle’s wiring, at its Tuscaloosa manufacturing facility. The system helps technicians diagnose electrical faults 20‑30 % faster, and the company plans to expand the technology to additional plants worldwide.",
+  "key_points": [
+   "Mercedes‑Benz deployed the Atlas AI platform at its Tuscaloosa, Alabama plant.",
+   "Atlas uses a Metagraph digital model of the vehicle’s electrical architecture.",
+   "Technicians identified electrical faults 20‑30 % faster during initial testing.",
+   "Initial rollout targets the new GLE and GLS SUV production lines."
+  ],
+  "angle": "AI agents that map vehicle wiring can shave a third off diagnostic time—what does that mean for the future of factory‑floor AI assistants?",
+  "relevance": 6
+ },
+ {
+  "id": "a0ae90904515",
+  "url": "https://latent.space/p/ai-media-2026/",
+  "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+  "source": "Latent Space",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T15:00:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "AI‑generated entertainment surged in 2026, highlighted by viral songs like “GG EZ” and a $587 million Netflix acquisition of an AI filmmaking startup. Streaming platforms are grappling with massive volumes of AI music—Deezer sees about 90 k AI tracks daily—prompting new detection, labeling, and recommendation policies.",
+  "key_points": [
+   "AI‑generated song “GG EZ” became a viral K‑pop dance hit in 2026.",
+   "Netflix spent $587 million acquiring an AI filmmaking startup.",
+   "Deezer receives roughly 90,000 fully AI‑generated tracks per day.",
+   "Spotify added AI Credits (April) and AI Persona badges (September) to its UI."
+  ],
+  "angle": "The flood of 90k AI‑generated tracks a day forces streaming services to build detection and labeling pipelines—an emerging data‑ops challenge.",
+  "relevance": 4
+ },
+ {
+  "id": "50c67756006b",
+  "url": "https://aroundprague.cz/en/news/science/ai-agents-built-a-model-that-beat-human-rivals-in-a-deep-space-data-contest",
+  "title": "AI Agents Built a Model That Beat Human Rivals in a Deep-Space Data Contest",
+  "source": "Google News: AI agents",
+  "publisher": "Around Prague",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNckotVk5sckFFMVJkUFdyeTktcFkzNlFlamotdWxYY0h2eFdUTDlueER3cEhzWHFodFhWVnNtaWcxM21qWlJiZEhfSkZOS2dJcE1sT3ZsTVM3a1llejZEcnJMVEtCYXpGS3Njb2haSjR5QVExNUZ6OFZtYnFVLW1DZHNLU0txalpnY1kzNDkwZ1NoblRkejQ1UUVVdTNIdWQyTEtWRTZxTFBVQWNpQ0s1WElrdUNhdw?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T14:46:42+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "In a deep‑space data competition held around Prague, AI agents constructed a model that surpassed the performance of human rivals, showcasing the growing proficiency of autonomous model‑building systems in specialized domains.",
+  "key_points": [
+   "AI agents built a model that outperformed human competitors in a deep‑space data contest near Prague.",
+   "The victory demonstrates agents’ capability to handle specialized scientific datasets."
+  ],
+  "angle": "When AI agents start beating humans in niche data contests, the bar for model‑building automation rises.",
+  "relevance": 3
+ },
+ {
+  "id": "57a8e5942886",
+  "url": "https://www.tradingview.com/news/benzinga:0f1073c88094b:0-salesforce-microsoft-and-servicenow-are-betting-on-ai-agents-which-stock-has-the-edge/",
+  "title": "Salesforce, Microsoft and ServiceNow Are Betting on AI Agents. Which Stock Has the Edge?",
+  "source": "Google News: AI agents",
+  "publisher": "TradingView",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM3BWUlFGWVJsSUZUNVJKUVdKeHJOQS1Sc2pGRmxLMEtZMFBPVlZxdDVrYV92SnQzbnVKZW5xX3diVGZ2UVhCcERVc3Rpcl9XdUJYdDhVbUY3ZHk4MFRWNm9OZlljZjF0ZjhaYmFzbzFpbi1JMHRJejB6VEVRUV9zUWJCSS1QRmQtNFBudkhXVkhNXzNWM0FVWnJSWGpRZ25jM1NkMTBPWkVOeXEtUHhhalQ4N0toUGFUTUd3djRBRHVRYWNaaVJRMDE4Z0lIX1NoVXhqb0xIRW9LT0JX?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T14:42:45+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A TradingView analysis notes that AI agents are moving beyond simple chat interfaces to become task‑executing digital workers, creating a fresh revenue stream for enterprise software vendors. The piece compares how Salesforce, Microsoft, and ServiceNow are betting on this emerging capability.",
+  "key_points": [
+   "AI agents are evolving from chatbots to digital workers that execute tasks across business software.",
+   "Salesforce, Microsoft, and ServiceNow are positioning AI agents as a new revenue opportunity.",
+   "The shift could reshape enterprise software business models."
+  ],
+  "angle": "Enterprise AI agents are becoming a revenue play—how will the market reward the early adopters?",
+  "relevance": 5
+ },
+ {
+  "id": "c6741b69392b",
+  "url": "https://thenewstack.io/agentic-ai-security-data/",
+  "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+  "source": "Google News: AI agents",
+  "publisher": "The New Stack",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaVN6ZWVJNnh1c0hEYTZDTmdtZThkTHJVME94VmtyVGlRVnl3dFVKaEN3R0RyM0dBSklsdlFUank2eHN4RC1pai1WSGc5QUpwZGVyc0QwakRIVnRR?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T14:36:50+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Field CISO Matteo Rebeschini emphasizes that the success of agentic AI in security operations hinges on a robust security data layer that provides agents seamless, concurrent access to all historical security data. He predicts this layer will become a foundational component of SOCs by 2027, outweighing advances in model sophistication.",
+  "key_points": [
+   "Matteo Rebeschini argues the security data layer, not model intelligence, will be the biggest barrier to agentic AI.",
+   "Agents need unrestricted, searchable access to all security repositories without manual rehydration.",
+   "The layer must support high concurrency for thousands of simultaneous queries.",
+   "A full historical data trail must remain searchable; predicted emergence in 2027."
+  ],
+  "angle": "Agentic security AI will be limited by data pipelines, not model cleverness—building a searchable, concurrent security data layer is the next frontier.",
+  "relevance": 8
+ },
+ {
+  "id": "0f8db48a21cd",
+  "url": "https://www.msspalert.com/brief/agentic-ai-and-autonomous-operations-to-reshape-cybersecurity-by-2027",
+  "title": "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
+  "source": "Google News: AI agents",
+  "publisher": "MSSP Alert",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkgtRElCVU1NWUNMUkFBUXlMSVNWaWZ0YTdxZTJXZy1nQmlGNzJ1OE9udWg0dHFjZlQ2VTlHV0hiZHJSZEVUdkxCbjdFZVAxOFd6N1YxZktoeDVQM0JJRE9PTmVHSUNlbkNsT0xCSS1TYW1URnUwT3MwU01lYWVKU0taUUJyRS1xbmJtQmMtb1dFakNPVWk3SWdDLXN1a2s5Q3hz?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T14:24:21+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Anomali’s 2027 outlook predicts that human oversight in security will be limited to irreversible decisions while AI agents automate routine tasks, making those agents attractive cyber‑attack targets. The report calls for robust governance, transparent audit trails, and performance‑based metrics to ensure accountable autonomous security operations.",
+  "key_points": [
+   "Anomali forecasts human oversight will focus only on irreversible decisions by 2027.",
+   "Routine security actions are expected to become fully automated by AI agents.",
+   "AI agents will become primary cyber‑attack targets, requiring stronger governance.",
+   "Transparent audit trails and measurable performance metrics will be mandatory."
+  ],
+  "angle": "By 2027, security teams will audit AI‑driven actions rather than manually intervene—how to embed traceability now?",
+  "relevance": 8
+ },
+ {
+  "id": "3bca93ff2291",
+  "url": "https://www.howtogeek.com/i-supercharged-my-galaxy-s21-ultra-with-3-ai-agents-and-now-i-dont-need-a-1300-flagship/",
+  "title": "I supercharged my Galaxy S21 Ultra with 3 AI agents, and now I don't need a $1,300 flagship",
+  "source": "Google News: AI agents",
+  "publisher": "How-To Geek",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObG1qYVI5UHVRMV9TdkY0bEl0enhXWEVoNEJTZ3QtM1hfVGNTWlRjc21Md09wLVFBTUtGTnk3cVlLN1V0UGIwTjVJV0h3M0VJbnV6X0ZlXy12aFhoRGtCV0pkWmZMaXkwTTNHaUJnMXpkN0ZJRXotUUVJN3pONXRsV2R0WDluV01BZmNERE9HNVZDenlCX3dsRjNGNl8wUjZJZ0ZaRk00ZFlmZ1k1OUt6QndQcXM?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T14:00:15+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A tech writer refreshed a 2022 Galaxy S21 Ultra by installing three AI agents to offload intensive workloads, noting that the device’s premium display, battery, and connectivity still hold up in 2026. The experiment suggests that on‑device AI agents can prolong the functional relevance of older flagship hardware.",
+  "key_points": [
+   "The author revived a 2022 Galaxy S21 Ultra (6.8\" AMOLED, 5000 mAh, Wi‑Fi 6E, 5G, Snapdragon 888).",
+   "Three AI agents (including Meta Muse) were added to handle heavy‑lifting tasks.",
+   "The phone still feels like a flagship in 2026, with AI agents providing cross‑app integration."
+  ],
+  "angle": "Deploying multiple on‑device AI agents can extend the life of a 2022 flagship—what does that mean for hardware refresh cycles?",
+  "relevance": 5
+ },
+ {
+  "id": "63ce07933a10",
+  "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-to-every-manager-treat-ai-agents-like-you-just-hired-super-smart-dedicated-employees-not-as-chatbots-give-them-your-hardest-/articleshow/137112554.cms",
+  "title": "Elon Musk to every manager: Treat AI Agents like you just hired super smart, dedicated employees, not as",
+  "source": "Google News: AI agents",
+  "publisher": "The Times of India",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQjRRR2Y4eGJiT185U25oNFVWVW4wVVRzRjNSaGw4NVFjTHJqR2lLdmFwLWtDWVUwWUx4S1lzaUdvR0dBakg0aHplR3Njb19NTmppb1hwRHNTWS1nNlZtTk02dDdRZFFmTi1UT1RhQ3hhNEVNZWYwSlRGWmhlbVhqeVI5S2VuN2NBOTZLNk1EVkxpaE05TTlzSFlnamwwWXhYSW5Ba1U2d2FMemxUYmNvR0dfY0g2WUVvY0J6dEYzWm1qdVBMYjgwN2hpVU1uY3NJNEdabEpSWmNHMkg1Ym1fZ21PaEJJazRIN0M2Q2NEWE52RUhWTncxdlNXcm1iOHk4MVFmWVdpcjZJd3dMR21FQ0txQTlKQU5CYUlYOWdwYk9heXVjQ3NUTFc2cG5yekhBR2tEamh6YWRkdndoeVHSAcMCQVVfeXFMUF9QMEg1VGtaZ1BHU1ZnWTQyODB5QXU4VkRra3BkZGdNcmtJWVZWQWwyVTdXZ1EwbHRqdl85dGRWdmlTZDMtc0JvYS14bS1Yc3UyWW93V0Jmemw1MVZRRjVPWEtTYkRJS3BZU0pfek5McGxpU2NNZFNvT3UwRGZaY2kzNGZHQjdmQ1RKc0ZlLUhJODdVZkZhOTYxSDB1N2Rjem9WRmtJQlItQW5uTnBLbmdxYWg5V3p6NVp5cy0yaUxVUTJiR0c4ZG1NYXRGZ2twVVJ4UUdRMHRwcVQxQWFuQUdBamdaN2NBeS1QUmdFV0JjNjg4dUpfUk1scDdFeUJOQ25LODMxS2Rnek5vVC1taUhzUEMtcGtPckEzcHZQVVlFd0xFUEZvM3RJYUZndl85c2FUZ0xDeGdSWFVHdHY5cU5PN00?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-28T13:46:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Elon Musk urged managers to treat AI agents as highly capable employees, exemplified by a user who used Grok Bot to manage American Express rewards. However, Amex and several major banks have updated terms of service to forbid sharing credentials with AI agents, highlighting a compliance tension.",
+  "key_points": [
+   "Elon Musk advises managers to assign their hardest problems to AI agents like Grok Bot.",
+   "A user employed Grok Bot to enroll in American Express reward offers automatically.",
+   "American Express terms prohibit sharing login credentials with AI agents; similar bans exist at JPMorgan, Bank of America, Citi, and Morgan Stanley."
+  ],
+  "angle": "Musk’s call to treat AI agents as employees collides with banks’ credential bans—how to navigate compliance while leveraging agents?",
+  "relevance": 5
+ },
+ {
+  "id": "bd9ab3c1ae38",
+  "url": "https://alphasignal.ai/news/tencent-s-hypa-lets-coding-agents-control-robots-doubling-task-success-to-64-7?utm_source=rss&utm_medium=feed",
+  "title": "Tencent's Hypa Lets Coding Agents Control Robots, Doubling Task Success to 64.7%",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T13:20:48+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Tencent Hunyuan’s Hypa system equips existing coding agents with five robot‑control primitives, enabling them to achieve up to 64.7 % success on RoboDojo‑Sim and RoboTwin 2.0 benchmarks—almost double the prior rate. The approach also improves cross‑embodiment transfer and reduces task cost, demonstrating a scalable path for turning general‑purpose code models into effective robot controllers.",
+  "key_points": [
+   "Hypa adds five robot‑control commands to unmodified coding agents, raising benchmark success from 34 % to 64.7 %.",
+   "Cross‑embodiment transfer improves from 23 % to 46 % on an unseen mobile single‑arm robot.",
+   "Mean cost per task drops from $1.28 to $0.52.",
+   "Hy4 Base was post‑trained on 300 K general agent and 100 K robot trajectories."
+  ],
+  "angle": "Tencent’s Hypa shows that exposing robot control via simple tool calls can double coding‑agent success—an approach worth replicating in other embodied AI tasks.",
+  "relevance": 8
+ },
+ {
+  "id": "037d4fe2a25f",
+  "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+  "title": "FastAPI now supports MCP (powered by FastMCP)",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51086720",
+  "topic": "agentic development",
+  "published": "2026-12-28T12:43:26+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "FastAPI added support for the Model Context Protocol (MCP) through the FastMCP extension, allowing functions to be exposed as AI‑callable tools. A decorator (@mcp.tool) registers a function, and the server is reachable at /mcp, with the same function optionally also exposed as a regular HTTP endpoint.",
+  "key_points": [
+   "MCP lets AI agents discover and invoke server‑side tools via docstrings and type hints.",
+   "@mcp.tool registers a function as a tool; the server runs at /mcp by default.",
+   "The same function can also be exposed with @app.get() for standard API calls.",
+   "Installation: uv add \"fastapi[standard,mcp]\"."
+  ],
+  "angle": "Expose your business logic as AI‑callable tools with a single FastAPI decorator.",
+  "relevance": 8
+ },
+ {
+  "id": "2961809d2996",
+  "url": "https://alphasignal.ai/repo/liquid-ai-s-cookbook-turns-its-lfms-into-real-on-device-apps?utm_source=rss&utm_medium=feed",
+  "title": "Liquid AI's Cookbook Turns Its LFMs Into Real On-Device Apps",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T12:13:20+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Liquid AI expanded its open‑source cookbook to over 2.7k stars, providing on‑device recipes for text, vision, audio, and decision models across desktop, browser, and mobile platforms, plus fine‑tuning notebooks. The repository bundles LEAP Edge SDK integrations for Android (Kotlin) and iOS (Swift) and runs browser apps entirely on WebGPU.",
+  "key_points": [
+   "2.7k GitHub stars; includes invoice parsing, audio transcription, flight‑booking, and local‑coworker demos.",
+   "Browser apps run on WebGPU; mobile samples use LEAP Edge SDK for native deployment.",
+   "Fine‑tuning notebooks cover SFT, DPO, GRPO, CPT, FTPO across modalities.",
+   "All models and weights are open on Hugging Face with no cloud dependency."
+  ],
+  "angle": "Jump from checkpoint to edge‑ready app in minutes with the Liquid AI cookbook.",
+  "relevance": 6
+ },
+ {
+  "id": "6c4f7f071579",
+  "url": "https://alphasignal.ai/news/unitree-opens-dex5-s-robot-hand-code-hitting-93-4-success-with-just-a-webcam?utm_source=rss&utm_medium=feed",
+  "title": "Unitree Opens Dex5-S Robot Hand Code Hitting 93.4% Success With Just a Webcam",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T11:12:27+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Unitree open‑sourced two Dex5‑S hand projects: a pen‑spinning policy that achieves 93.4% success (86.3% under disturbances) and a zero‑wearable teleoperation system driven by a single USB webcam. Both are released under a BSD‑3‑Clause license.",
+  "key_points": [
+   "Pen‑spinning policy: 93.4% nominal success, 86.3% with disturbances across 10 clips.",
+   "Dex5‑S hand has 22 DoF, peak joint speed 7.02 rad/s (402 °/s).",
+   "Webcam‑only teleop maps controller inputs to all 22 axes, no gloves or trackers.",
+   "Code available on GitHub under BSD‑3‑Clause."
+  ],
+  "angle": "Build dexterous hand policies without expensive motion‑capture using Unitree’s webcam teleop repo.",
+  "relevance": 7
+ },
+ {
+  "id": "3db0844532df",
+  "url": "https://alphasignal.ai/paper/uw-study-finds-llm-personas-catch-more-bugs-but-flood-teams-with-false-alarms?utm_source=rss&utm_medium=feed",
+  "title": "UW Study Finds LLM Personas Catch More Bugs but Flood Teams With False Alarms",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T09:32:22+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A University of Washington study audited 27 human‑centered datasets with eight LLMs (over 350 k calls) to assess persona prompting. Persona prompts reduced overall error from 31% to 28% but increased false positives from 15% to 19%, leading to 11 published design guidelines.",
+  "key_points": [
+   "Error rate dropped from 31% to 28%; false positives rose from 15% to 19%.",
+   "Evaluated 27 datasets, 8 models, 350 k model calls, 650 k human ratings.",
+   "Guidelines released via an interactive site; no code or models provided.",
+   "Effective persona panels equate to 1.2–1.4 calls; real‑human calibration outperformed all panels."
+  ],
+  "angle": "Persona prompts catch more bugs but also raise noise—consider the trade‑off before scaling synthetic users.",
+  "relevance": 6
+ },
+ {
   "id": "7b97474793ab",
   "url": "https://www.chosun.com/english/industry-en/2026/12/28/4BUEV3L4SFBANIOMPB5XWAYQTQ/",
   "title": "AI Agents That Move First Are Set to Dominate",
@@ -17,6 +512,27 @@
   ],
   "angle": "Consider how proactive AI agents could shift competitive dynamics and what early adopters can do.",
   "relevance": 2
+ },
+ {
+  "id": "73cd06a3c51b",
+  "url": "https://alphasignal.ai/repo/microsoft-s-vibevoice-asr-transcribes-full-hour-meetings-and-beats-gemini?utm_source=rss&utm_medium=feed",
+  "title": "Microsoft's VibeVoice-ASR Transcribes Full Hour Meetings and Beats Gemini",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T06:10:59+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Microsoft open‑sourced VibeVoice‑ASR, a 7‑billion‑parameter speech model that can ingest up to 60 minutes of audio in a single pass, delivering transcription, speaker diarization, and timestamps. The model outperforms Gemini 2.5 Pro and Gemini 3 Pro on DER, cpWER, and tcpWER across five benchmarks.",
+  "key_points": [
+   "7B parameters; 60‑minute (64 k token) context window.",
+   "Supports 50+ languages and user‑provided hotwords.",
+   "BitNet quantization reduces size to 1.58 GB for real‑time CPU inference.",
+   "Beats Gemini 2.5 Pro/3 Pro on diarization and word‑error metrics."
+  ],
+  "angle": "Replace multi‑stage meeting transcription pipelines with a single VibeVoice‑ASR model for hour‑long audio.",
+  "relevance": 8
  },
  {
   "id": "2bd89b4361a9",
@@ -38,6 +554,27 @@
   ],
   "angle": "Highlight the security gaps when granting AI agents human-level permissions and push for full NIST‑aligned controls.",
   "relevance": 9
+ },
+ {
+  "id": "0160b68c5a19",
+  "url": "https://alphasignal.ai/news/cohere-labs-drops-transcribe-2-a-2b-open-weight-model-beating-whisper?utm_source=rss&utm_medium=feed",
+  "title": "Cohere Labs Drops Transcribe 2, a 2B Open-Weight Model Beating Whisper",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T05:43:24+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Cohere Labs released Transcribe 2 (2 B parameters) and Transcribe 2 Nano (450 M) as open‑weight ASR models under Apache 2.0. Transcribe 2 achieves 4.97% WER (second among open‑weight models) and runs at >4 k realtime factor on an H100, with pricing of $1.50 per 1 k minutes via OpenRouter.",
+  "key_points": [
+   "2 B‑parameter model; 4.97% WER on Open ASR Leaderboard (#2 open‑weight).",
+   "14 languages, word‑level timestamps, forced alignment, verbatim/clean modes.",
+   "4,310 RTFx on H100 (Nano 8,120 RTFx).",
+   "Hallucinations on non‑speech audio dropped from 48.71% to 0% on HushBench."
+  ],
+  "angle": "Deploy a cheap, high‑accuracy ASR locally with Cohere’s Transcribe 2 and beat Whisper on speed and cost.",
+  "relevance": 7
  },
  {
   "id": "a8077918cf2a",
@@ -375,6 +912,27 @@
   "relevance": 8
  },
  {
+  "id": "33b68e3b19d6",
+  "url": "https://alphasignal.ai/model/crispvae-makes-minimax-h3-video-decoding-2-4x-faster-with-sharper-textures?utm_source=rss&utm_medium=feed",
+  "title": "CrispVAE Makes MiniMax-H3 Video Decoding 2.4x Faster With Sharper Textures",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T01:26:52+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "Indhic AI introduced CrispVAE, a drop‑in video VAE decoder for MiniMax‑H3 that decodes 15 seconds of 1280×736 video in 4.70 seconds—2.2‑2.4× faster than the stock tiled INT8 decoder—while delivering sharper textures via added ContentAnchor2D and DetailHead modules.",
+  "key_points": [
+   "2.4× speedup: 15 s clip decoded in 4.70 s on RTX 5090.",
+   "6‑18% increase in micro‑grit (sharper textures).",
+   "Fine‑tuned from NVIDIA Sol‑H3‑VAE against 36‑layer MiniMax‑H3 teacher.",
+   "Licensed under MiniMax H3 Community License (restricted regions)."
+  ],
+  "angle": "Swap MiniMax‑H3’s VAE for CrispVAE to cut latency and get sharper frames without retraining upstream models.",
+  "relevance": 5
+ },
+ {
   "id": "245b808295b5",
   "url": "https://alphasignal.ai/news/google-s-antigravity-brings-ai-coding-agent-control-to-your-phone?utm_source=rss&utm_medium=feed",
   "title": "Google's Antigravity Brings AI Coding Agent Control to Your Phone",
@@ -417,6 +975,27 @@
   "relevance": 6
  },
  {
+  "id": "f8caf3e6b2d9",
+  "url": "https://echo.ls/smb1-ace/",
+  "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51079811",
+  "topic": "agentic development",
+  "published": "2026-12-28T00:21:13+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "By exploiting a memory‑corruption bug in Super Mario Bros., researchers inserted a tiny 4‑input perceptron and a 1‑layer, 1‑head Transformer (embedding width 4, FFN 12) into the game’s RAM via controller inputs, enabling the game to run neural inference autonomously.",
+  "key_points": [
+   "Exploit allows arbitrary 6502 code insertion using only controller inputs.",
+   "Perceptron uses 284 bytes of weights; Transformer weights also 284 bytes.",
+   "Total RAM usage 1,797 bytes across 8 non‑contiguous segments.",
+   "Demonstrated autonomous play of World 1‑1 and a GPT‑like model inside the game."
+  ],
+  "angle": "Fit a tiny transformer inside an NES game to showcase extreme code‑size constraints and AI‑in‑game hacking.",
+  "relevance": 4
+ },
+ {
   "id": "710c127cbc9a",
   "url": "https://alphasignal.ai/repo/goldman-sachs-lets-ai-coding-agents-navigate-its-gs-quant-finance-library?utm_source=rss&utm_medium=feed",
   "title": "Goldman Sachs Lets AI Coding Agents Navigate its gs-quant Finance Library",
@@ -436,6 +1015,27 @@
   ],
   "angle": "Show how AI coding agents can cut down on manual boilerplate and accelerate quantitative‑finance pipelines using gs‑quant’s new skill bundles.",
   "relevance": 8
+ },
+ {
+  "id": "e654acb34f3f",
+  "url": "https://tldr.tech/ai/2026-12-28",
+  "title": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+  "source": "TLDR AI",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-28T00:00:00+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "TLDR AI’s roundup notes SpaceXSI’s new C++ stack training a 3.6 T model in ~20 days (vs 6 months), Safe Superintelligence filing AI‑as‑a‑service trademarks, frequent algorithmic improvements, and a study showing Llama 3.3 70B’s hidden‑knowledge activation can be removed to raise truthfulness from 1.9% to 63.3% on deceptive prompts.",
+  "key_points": [
+   "SpaceXSI trains 3.6 T model on 220 k GB300s in ~20 days using a C++ stack.",
+   "Safe Superintelligence files trademarks for AI‑as‑a‑service offerings.",
+   "Llama 3.3 70B activation removal improves correct answers from 1.9% to 63.3% on lie‑incentivized trivia.",
+   "New algorithms improve best‑known runtimes daily, though most are impractical."
+  ],
+  "angle": "Watch infrastructure gains (SpaceXSI) and emerging safety‑focused AI services as the field accelerates.",
+  "relevance": 3
  },
  {
   "id": "0cb6ef0bc139",
@@ -541,6 +1141,27 @@
   ],
   "angle": "Collaborative AI agents are arriving—consider how to manage shared context and privacy.",
   "relevance": 6
+ },
+ {
+  "id": "127b325cbd8e",
+  "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+  "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51076992",
+  "topic": "agentic development",
+  "published": "2026-12-27T19:02:55+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A blog post surveys US patents covering MPEG‑1, MPEG‑2, and MPEG‑4 Visual, explaining that many essential patents have expired or will soon, and clarifying the 20‑year utility patent term (or 17 years from grant for pre‑1995 filings). This helps open‑source developers know which codec components are free to implement in 2026.",
+  "key_points": [
+   "MPEG‑1 standardized 1993; MPEG‑2 1995; both basis for VCD, DVD, HDTV.",
+   "US utility patents last 20 years (or 17 years from grant for pre‑1995 applications).",
+   "Essential patents are tracked by patent pools; many are expiring soon.",
+   "Focus is on essential patents, not optional optimizations."
+  ],
+  "angle": "Leverage expiring MPEG patents to safely ship open‑source codecs in 2026.",
+  "relevance": 2
  },
  {
   "id": "8b2eb5ce5fd3",
@@ -872,6 +1493,26 @@
   ],
   "angle": "Highlight the need for AI‑aware identity verification and stricter MFA controls on critical development platforms.",
   "relevance": 8
+ },
+ {
+  "id": "98d6b11e0d4d",
+  "url": "https://news.ycombinator.com/item?id=51073954",
+  "title": "Ask HN: What software is made by humans?",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-27T14:08:15+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A Hacker News post asks the community to name software that was created entirely without any AI assistance, noting that many projects claiming no AI still contain files like AGENTS.md or LLM‑related commits in their repositories. The author highlights the difficulty of finding a truly AI‑free codebase.",
+  "key_points": [
+   "Seeking examples of software built without AI help.",
+   "Existing \"no AI\" lists still show AI‑related files (AGENTS.md, LLM commits).",
+   "Post received 59 points and 71 comments."
+  ],
+  "angle": "Is any code truly AI‑free anymore? Share examples and discuss provenance.",
+  "relevance": 6
  },
  {
   "id": "1b2b52509920",
@@ -1700,6 +2341,28 @@
   ],
   "angle": "Run a 95 B MoE on a single 48 GB GPU with near‑full accuracy using ISTA DASLab’s GSQ‑RCO quantized GGUF builds.",
   "relevance": 9
+ },
+ {
+  "id": "fddc2f1eff37",
+  "url": "https://news.ycombinator.com/item?id=51067587",
+  "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-26T22:31:58+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "The thread invites Hacker News users to list the skills they aim to develop by 2027; the author shares their own 2026 roadmap, mixing technical goals (a revenue‑generating end‑to‑end project, a firmware fork for the CrossPoint Reader, and exploration of visual AI models) with personal objectives (investment optimization, attention‑span restoration, reading 12 books, and improving hand‑eye coordination).",
+  "key_points": [
+   "Goal: build an e2e side‑gig that earns money.",
+   "Fork CrossPoint Reader firmware to add periodic refreshes.",
+   "Explore closed‑ and open‑source visual AI models (video generation, 3D from images).",
+   "Non‑technical aims: optimize investment tax efficiency, restore attention span, read 12 books, improve hand‑eye coordination.",
+   "Post earned 61 points and 71 comments."
+  ],
+  "angle": "How are AI agents shaping your 2027 skill‑building plan? Share your roadmap.",
+  "relevance": 5
  },
  {
   "id": "5c075ecd58c5",
@@ -3343,6 +4006,27 @@
   ],
   "angle": "Share a quick poll of favorite fiction among engineers to spark a light‑hearted break.",
   "relevance": 2
+ },
+ {
+  "id": "10f1a0bf5879",
+  "url": "https://news.ycombinator.com/item?id=51053043",
+  "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-25T19:42:37+00:00",
+  "fetched_at": "2026-12-28T17:10:58+00:00",
+  "summary": "A Hacker News user asks for ideas on how to make productive use of leftover LLM tokens before a subscription reset, proposing automated agents that verify a knowledge vault, hunt for bugs, explore new topics, detect dead code, and refresh documentation, and solicits additional strategies from the community.",
+  "key_points": [
+   "User has surplus token quota each billing cycle.",
+   "Proposed uses: looped agents for knowledge verification, bug detection, exploratory research, dead‑code removal, and doc updates.",
+   "Seeking more creative ways to consume unused tokens.",
+   "Post received 51 points and 33 comments."
+  ],
+  "angle": "Turn idle LLM tokens into continuous code health checks with automated agents.",
+  "relevance": 6
  },
  {
   "id": "95adb17db6a7",
