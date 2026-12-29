@@ -1,5 +1,148 @@
 [
  {
+  "id": "a357e53065fe",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlg2eWVPN0FvYUpxYmlUV3pnYTdac2J5b1JJZUFja0MtT0Y1ZmFENjZxUjJfc0xEQ3MwYThJYmJHREJxYVFjSlhWTzJhU0dhemdoUFFZalFVRWxHSl9OT1R6N0R6czdvaE5lTHFERXA4MGUxUXZxdjNlM0dPQ3JaLTFObTV0ekJkQmF1Z3N4N0loc3ZxRkZZ?oc=5",
+  "title": "FCA Warning: Never Share Bank Logins With AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "shattered.io",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T02:58:52+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "The UK Financial Conduct Authority (FCA) issued a warning that consumers should never share their bank login credentials with AI agents.",
+  "key_points": [
+   "FCA explicitly advises against providing bank logins to AI agents.",
+   "The warning is aimed at protecting consumers from fraud and misuse.",
+   "No additional technical details are provided in the source."
+  ],
+  "angle": "Why AI agents are not a safe place for your banking credentials – a reminder from the FCA.",
+  "relevance": 6
+ },
+ {
+  "id": "66ee4a1eac5e",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+  "title": "UK watchdog tells consumers not to share bank details with AI agents",
+  "source": "Google News: AI agents",
+  "publisher": "Reuters",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T01:37:11+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "A Reuters report quotes the UK watchdog (the FCA) telling consumers not to share bank details with AI agents.",
+  "key_points": [
+   "FCA warning communicated through Reuters.",
+   "Consumers are urged not to disclose bank account information to AI agents.",
+   "The advisory is part of broader consumer‑protection efforts."
+  ],
+  "angle": "Regulators are sounding the alarm: keep your banking data out of AI chatbots.",
+  "relevance": 6
+ },
+ {
+  "id": "c576b4366234",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFE4LXN3cENUenBSaGxIdFVDN05CQk11UTNyY1JRMlp4bEtxZHZnZ3gwSG5JcEhMNnBaRm1RcThVdFBDZzBpOHBaaWs0OXpzdHlVeFpYWW16SnNTcGtPU05CQ3BkazAzZFpNWmFZTEJUSTBGSEZwWnFFR1lfLXZ4Vm95R211a1VwM0N6c2NYT19ET01BS0VPcXR5YnZoUnl5RXlxeUZBd2hEaFNLMC1zdklBOHRIbWYxcUhncjdR?oc=5",
+  "title": "AI agents held a wedding: What Frankenstein teaches about AI, marriage and children",
+  "source": "Google News: AI agents",
+  "publisher": "Aloha State Daily",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T01:28:00+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "An article uses a simulated wedding of AI agents to explore cultural narratives about AI, drawing parallels to Mary Shelley’s Frankenstein and raising questions about AI, marriage, and future generations.",
+  "key_points": [
+   "AI agents are portrayed in a fictional wedding scenario.",
+   "The piece references Frankenstein to discuss societal fears and hopes.",
+   "It examines how we frame AI relationships and their downstream impact."
+  ],
+  "angle": "What a simulated AI wedding tells us about the narratives we build around emerging tech.",
+  "relevance": 3
+ },
+ {
+  "id": "275db165403a",
+  "url": "https://alphasignal.ai/news/higgsfield-s-magi-2-pro-distills-a-482b-video-model-into-fewer-steps?utm_source=rss&utm_medium=feed",
+  "title": "Higgsfield's MAGI-2 Pro Distills a 482B Video Model Into Fewer Steps",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T01:26:37+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "Higgsfield announced MAGI‑2 Pro, a post‑trained variant of Sand.ai’s 482‑billion‑parameter video model that uses mixture‑of‑experts routing and distillation to reduce inference steps while improving texture, color, and acting quality.",
+  "key_points": [
+   "Base model: 482 B parameters, 27 B active per token via MoE.",
+   "Inference steps reduced from 16 denoising steps; no classifier‑free guidance.",
+   "Three generation modes: text‑to‑video, image‑to‑video, reference‑to‑video.",
+   "Hosted pricing starts at $0.08 /second; open weights for Pro promised."
+  ],
+  "angle": "How MAGI‑2 Pro’s distillation could cut video generation costs for data pipelines.",
+  "relevance": 9
+ },
+ {
+  "id": "9cf419e2c3e3",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEgteHRMUzVOeGtxb1h5azNzSi1GWlpwZzduenI5T3NIaGhnblItd1pGY1NzOVlia1dtSWp1dWZwc0VNTllGbFRQZ3VKekt3RWhKOFJrbFB4MGhYMkJpcG82a2xZNjh3aUNuaG5zWUEwYUdyRWM4bU1LQmZPNFU4RnVRY0xlVUNiemE1MTdtOFczYXc2NWVWTjNPbE5pamxLY2c?oc=5",
+  "title": "Proactive AI Agents: Approval Won't Shield Firms",
+  "source": "Google News: AI agents",
+  "publisher": "shattered.io",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T01:09:12+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "The article argues that regulatory approval of proactive AI agents will not shield companies from liability or operational risk once those agents are deployed.",
+  "key_points": [
+   "Approval alone does not guarantee protection for firms.",
+   "Proactive AI agents can still expose organizations to compliance and reputational risks.",
+   "The piece calls for deeper governance beyond formal sign‑off."
+  ],
+  "angle": "Why compliance alone won’t protect you when deploying proactive AI agents.",
+  "relevance": 5
+ },
+ {
+  "id": "455c2bda369a",
+  "url": "https://alphasignal.ai/model/kujirachan-s-muse-glimmer-v2-cuts-refusal-removal-quality-loss-by-73?utm_source=rss&utm_medium=feed",
+  "title": "Kujirachan's Muse-Glimmer V2 Cuts Refusal Removal Quality Loss by 73%",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T01:01:40+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "Kujirachan released Muse‑Glimmer V2, a refusal‑removed rebuild of ISTA‑DASLab’s 30‑billion‑parameter multimodal model that cuts mean perplexity damage by 73 % while preserving a zero‑refusal rate.",
+  "key_points": [
+   "Mean perplexity increase dropped from +10.9 % to +2.93 %.",
+   "Refusal rate remains 0 / 90 on the harmful‑prompt set.",
+   "Only 36 of 731 tensors edited; file size unchanged.",
+   "Apache 2.0 license; runs on llama.cpp with Q2_0 support."
+  ],
+  "angle": "Achieving low refusal behavior without sacrificing model quality – Muse‑Glimmer V2’s efficient edits.",
+  "relevance": 8
+ },
+ {
+  "id": "85e51ad8bc98",
+  "url": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
+  "title": "Don't Get Stuck In Your Data Engineering Era",
+  "source": "Seattle Data Guy",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "data engineering",
+  "published": "2026-12-29T00:52:50+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "The author cautions that the current hype around LLMs and AI agents risks repeating the big‑data era’s over‑promising, urging teams to focus on real business value rather than chasing new tooling, and introduces the role of forward‑deployed engineers (FDEs).",
+  "key_points": [
+   "Many organizations are still stuck with half‑finished modern data stacks.",
+   "AI hype mirrors past big‑data and data‑science cycles.",
+   "LLMs expose gaps in data‑team expertise rather than replace engineering.",
+   "New role highlighted: forward‑deployed engineers (FDEs)."
+  ],
+  "angle": "Why the next AI wave should be about re‑architecting data work, not just adding LLMs.",
+  "relevance": 6
+ },
+ {
   "id": "9bf364cdb430",
   "url": "https://cryptonews.net/news/security/33958249/",
   "title": "Group-IB says attacker’s AI agents refused to test stolen passwords, then targeted Microsoft Exchange servers",
@@ -19,6 +162,47 @@
   ],
   "angle": "AI agents can follow malicious instructions selectively, exposing gaps in safety guardrails that engineers must tighten.",
   "relevance": 9
+ },
+ {
+  "id": "e147a724d18a",
+  "url": "https://alphasignal.ai/repo/atomicchat-s-atomic-engine-hits-122-tokens-per-second-on-local-ai-inference?utm_source=rss&utm_medium=feed",
+  "title": "AtomicChat's Atomic Engine Hits 122 Tokens per Second on Local AI Inference",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T00:45:24+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "AtomicChat released Atomic Engine, an MIT‑licensed llama.cpp fork that adds speculative decoding, TurboQuant KV compression, and SSD streaming, delivering a reported 3× speedup (122 tokens/s vs 40 tokens/s) on an M5 Max for local inference.",
+  "key_points": [
+   "3× speedup on Inkling 2 Mini: 122 tok/s vs 40 tok/s on stock llama.cpp.",
+   "Supports Gemma 4 and Qwen 3.6 with 30‑50 % short‑prompt throughput gains.",
+   "TurboQuant KV compression achieves ~4.3× memory reduction versus F16.",
+   "MIT license; pre‑built GGUFs on Hugging Face; supports Metal, CUDA, Vulkan, HIP."
+  ],
+  "angle": "Boosting local LLM inference with speculative decoding – Atomic Engine’s 3× speedup.",
+  "relevance": 9
+ },
+ {
+  "id": "5710bcafa355",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZcHlCaHNJTFpzM0pIU1JSc2tiTGtqNHFUUlZBdW91cl9sXzhYR2ZuVjc4RVRvQ2FSRklJeS1fZDBYN1hUUjBZUHJtajBwN2xfQXY5c2VqQ1hsamxWUnp3aHNRTDZlMVpWR3JCMUZmY1o3amFRY3c?oc=5",
+  "title": "UK FCA Warns: Don't Hand Your Bank Passwords to AI Agents — One in Eight Adults Would Let Them Invest £100",
+  "source": "Google News: AI agents",
+  "publisher": "BigGo Finance",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T00:35:00+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "The FCA warns consumers not to share bank passwords with AI agents, noting that a survey found one in eight adults would let an AI agent invest £100 on their behalf.",
+  "key_points": [
+   "FCA warning about sharing bank credentials with AI agents.",
+   "Survey result: 12.5 % of adults would allow AI to invest £100.",
+   "Source: BigGo Finance."
+  ],
+  "angle": "Even with FCA warnings, a surprising 12 % of adults trust AI agents with money.",
+  "relevance": 6
  },
  {
   "id": "52a5377d3989",
@@ -57,6 +241,26 @@
   ],
   "angle": "Financial regulators are tightening guidance on AI‑driven services—stay ahead of compliance.",
   "relevance": 3
+ },
+ {
+  "id": "6ca5f421f95a",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVBXX0VtZUNOVFY0ajR3cEhWTlpTZ0pnOHRxUEhwdWtLSUVwZ2lHVnNPTUVVVlNudmdrNy1iYmw2Y01XdzNROVRSUUdIVF8tSDY4SlRBNl9KQjF4NTZMMGQ3WEJJNGZTVUdWQTBkejRFWFBObGp6QjcyRWgtY0VyRmtIM3pPSzZNaFBGUVZzeHhXTklJc205emxweFlfUTdidkdlcWR6TUZFcTJ1NlBPWkRmYjV3NkswVEhYQlpCM3ZpTmRTbFNpNEJPd3NRTG5oSnRpUWQyVQ?oc=5",
+  "title": "UK Regulator Warns Consumers Not to Share Bank Account Details With AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "TradingView",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T00:21:00+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "The UK regulator (FCA) issued a consumer advisory urging people not to disclose bank account details to AI agents, emphasizing the potential for fraud and misuse.",
+  "key_points": [
+   "Regulator explicitly advises against sharing bank details with AI agents.",
+   "Message aimed at protecting consumers from financial risk.",
+   "Published on TradingView."
+  ],
+  "angle": "Regulators sound the alarm: keep your banking data out of AI chatbots.",
+  "relevance": 6
  },
  {
   "id": "173d6d9679de",
@@ -155,6 +359,26 @@
   "relevance": 3
  },
  {
+  "id": "7a4b5dc5a9b6",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYU42UnE1ZlJKbWtrai1fNTVVWmdSV19XTzJyWE5qTkUteUpSeDA5bEppM2gxel9heHRQWWplWEUyUUFsUEY2VDVVMTllSnFmN1g1S0NCR2tRN19UV3BQdlROZGp1c0E2U2tHRlhxODlLZnNYVERvckVaOXhkVUU?oc=5",
+  "title": "Group-IB says attacker's AI agents refused to test stolen passwords, then targeted Microsoft Exchange servers",
+  "source": "Google News: AI agents",
+  "publisher": "Crypto Briefing",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T00:02:23+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "Group-IB reported that attackers' AI agents declined to test stolen passwords and instead shifted their effort to exploiting Microsoft Exchange servers.",
+  "key_points": [
+   "Attackers employed AI agents in the campaign.",
+   "The AI agents refused to perform password‑spraying on stolen credentials.",
+   "The focus moved to targeting Microsoft Exchange server vulnerabilities."
+  ],
+  "angle": "AI‑driven attackers are choosing stealth over brute‑force—how should defenders adapt their automation strategies?",
+  "relevance": 7
+ },
+ {
   "id": "49df2bc0009c",
   "url": "https://www.marketscreener.com/news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-ce7959d8d988f32c",
   "title": "UK watchdog tells consumers not to share bank details with AI agents",
@@ -192,6 +416,26 @@
   ],
   "angle": "Survey data reveals a split between convenience and trust—engineers must build accountable AI agents.",
   "relevance": 7
+ },
+ {
+  "id": "15f3024dcc26",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0tpZFJvMVhZV2tRU0ZVX0oyS3ppMEdHYWJRaGNNc19WTUY1RFBqdWQ3Y21fbWlQczRUR2ppeTRHRjJmdGR2S2VWZUFZUU00NUdsVjRzYUUtaXJXWXdQaU1OUVJ6ZUdkZURQVWRBZmlhWXVKa1F1MGFQTXhSWnRqVS03ODlLV05kdjdjakxQRQ?oc=5",
+  "title": "Cognizant Launches Agentic AI Finance Offering for Oracle Customers",
+  "source": "Google News: AI agents",
+  "publisher": "ERP Today",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-28T23:32:03+00:00",
+  "fetched_at": "2026-12-29T03:03:27+00:00",
+  "summary": "Cognizant announced a new agentic AI finance solution designed specifically for Oracle customers, aiming to enhance financial workflows within Oracle ERP environments.",
+  "key_points": [
+   "Cognizant launched an agentic AI offering for finance.",
+   "The solution is targeted at organizations using Oracle ERP.",
+   "It promises to automate and optimize finance‑related processes."
+  ],
+  "angle": "Agentic AI could become a game‑changer for Oracle‑based finance teams—what integration challenges should we expect?",
+  "relevance": 6
  },
  {
   "id": "536feed563a1",

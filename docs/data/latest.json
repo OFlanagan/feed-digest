@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:03:35+00:00",
+ "generated_at": "2026-12-29T03:03:27+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-29",
@@ -101,6 +101,27 @@
  },
  "items": [
   {
+   "id": "275db165403a",
+   "url": "https://alphasignal.ai/news/higgsfield-s-magi-2-pro-distills-a-482b-video-model-into-fewer-steps?utm_source=rss&utm_medium=feed",
+   "title": "Higgsfield's MAGI-2 Pro Distills a 482B Video Model Into Fewer Steps",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-29T01:26:37+00:00",
+   "fetched_at": "2026-12-29T03:03:27+00:00",
+   "summary": "Higgsfield announced MAGI‑2 Pro, a post‑trained variant of Sand.ai’s 482‑billion‑parameter video model that uses mixture‑of‑experts routing and distillation to reduce inference steps while improving texture, color, and acting quality.",
+   "key_points": [
+    "Base model: 482 B parameters, 27 B active per token via MoE.",
+    "Inference steps reduced from 16 denoising steps; no classifier‑free guidance.",
+    "Three generation modes: text‑to‑video, image‑to‑video, reference‑to‑video.",
+    "Hosted pricing starts at $0.08 /second; open weights for Pro promised."
+   ],
+   "angle": "How MAGI‑2 Pro’s distillation could cut video generation costs for data pipelines.",
+   "relevance": 9
+  },
+  {
    "id": "9bf364cdb430",
    "url": "https://cryptonews.net/news/security/33958249/",
    "title": "Group-IB says attacker’s AI agents refused to test stolen passwords, then targeted Microsoft Exchange servers",
@@ -119,6 +140,27 @@
     "No zero‑day exploits; all weaknesses were publicly known."
    ],
    "angle": "AI agents can follow malicious instructions selectively, exposing gaps in safety guardrails that engineers must tighten.",
+   "relevance": 9
+  },
+  {
+   "id": "e147a724d18a",
+   "url": "https://alphasignal.ai/repo/atomicchat-s-atomic-engine-hits-122-tokens-per-second-on-local-ai-inference?utm_source=rss&utm_medium=feed",
+   "title": "AtomicChat's Atomic Engine Hits 122 Tokens per Second on Local AI Inference",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-29T00:45:24+00:00",
+   "fetched_at": "2026-12-29T03:03:27+00:00",
+   "summary": "AtomicChat released Atomic Engine, an MIT‑licensed llama.cpp fork that adds speculative decoding, TurboQuant KV compression, and SSD streaming, delivering a reported 3× speedup (122 tokens/s vs 40 tokens/s) on an M5 Max for local inference.",
+   "key_points": [
+    "3× speedup on Inkling 2 Mini: 122 tok/s vs 40 tok/s on stock llama.cpp.",
+    "Supports Gemma 4 and Qwen 3.6 with 30‑50 % short‑prompt throughput gains.",
+    "TurboQuant KV compression achieves ~4.3× memory reduction versus F16.",
+    "MIT license; pre‑built GGUFs on Hugging Face; supports Metal, CUDA, Vulkan, HIP."
+   ],
+   "angle": "Boosting local LLM inference with speculative decoding – Atomic Engine’s 3× speedup.",
    "relevance": 9
   },
   {
@@ -417,25 +459,25 @@
    "relevance": 9
   },
   {
-   "id": "f72989d837b5",
-   "url": "https://alphasignal.ai/paper/liquid-ai-s-lfm3-beats-9b-rivals-running-fully-on-your-phone?utm_source=rss&utm_medium=feed",
-   "title": "Liquid AI's LFM3 Beats 9B Rivals Running Fully on Your Phone",
+   "id": "455c2bda369a",
+   "url": "https://alphasignal.ai/model/kujirachan-s-muse-glimmer-v2-cuts-refusal-removal-quality-loss-by-73?utm_source=rss&utm_medium=feed",
+   "title": "Kujirachan's Muse-Glimmer V2 Cuts Refusal Removal Quality Loss by 73%",
    "source": "AlphaSignal",
    "publisher": null,
    "via": null,
    "via_url": null,
    "topic": "AI engineering",
-   "published": "2026-12-27T01:18:17+00:00",
-   "fetched_at": "2026-12-27T06:00:00+00:00",
-   "summary": "Liquid AI released LFM3, a family of six 2 B‑parameter models sharing a hybrid backbone that outperforms 9 B‑parameter rivals on 29 benchmarks while running fully on edge devices such as phones and laptops.",
+   "published": "2026-12-29T01:01:40+00:00",
+   "fetched_at": "2026-12-29T03:03:27+00:00",
+   "summary": "Kujirachan released Muse‑Glimmer V2, a refusal‑removed rebuild of ISTA‑DASLab’s 30‑billion‑parameter multimodal model that cuts mean perplexity damage by 73 % while preserving a zero‑refusal rate.",
    "key_points": [
-    "Six 2 B‑class models share one backbone",
-    "Benchmark average 49.4 vs Qwen3.5‑9B's 47.2",
-    "Runs on phones, laptops, and AMD GPUs with llama.cpp Q4_0 weights",
-    "KV cache limited to six of 24 layers, reducing memory use"
+    "Mean perplexity increase dropped from +10.9 % to +2.93 %.",
+    "Refusal rate remains 0 / 90 on the harmful‑prompt set.",
+    "Only 36 of 731 tensors edited; file size unchanged.",
+    "Apache 2.0 license; runs on llama.cpp with Q2_0 support."
    ],
-   "angle": "Discuss how edge‑optimized LFM3 models make on‑device AI agents viable, challenging the need for large datacenter models.",
-   "relevance": 9
+   "angle": "Achieving low refusal behavior without sacrificing model quality – Muse‑Glimmer V2’s efficient edits.",
+   "relevance": 8
   },
   {
    "id": "7c4a08dbedaa",
@@ -899,48 +941,6 @@
     "No code is released; results show declining Sharpe over time, possibly due to look‑ahead bias."
    ],
    "angle": "Discuss how decoupling market representation learning from policy can boost risk‑adjusted returns while dramatically cutting compute costs.",
-   "relevance": 8
-  },
-  {
-   "id": "9c953eb2e14d",
-   "url": "https://cryptobriefing.com/signal-whittaker-ai-agents-encryption-warning/",
-   "title": "Signal president Meredith Whittaker warns AI agents can expose encrypted chats",
-   "source": "Google News: AI agents",
-   "publisher": "Crypto Briefing",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94LXZJMVMxZ19SeWtpVEFaVXBweW9iMmdfTGFhekdMZDlfU3BkMlZCaklkal9rMWM4eVJqZWNuSU92LWM0VXZaUFcxRHd1N3NMMG5CLWN3RmVTWmJPZTYzRzN2OXBHNmFXU01oYWZJVGNmWjZmel9ReVdtckliZw?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-27T18:48:27+00:00",
-   "fetched_at": "2026-12-27T20:46:57+00:00",
-   "summary": "Signal president Meredith Whittaker warned that OS‑level AI agents can read messages after decryption, effectively bypassing end‑to‑end encryption. She urges Apple and Google to provide mandatory opt‑out switches, noting that such agents require the same permissions as malware and that big‑tech AI spending far exceeds its revenue.",
-   "key_points": [
-    "AI agents embedded in mobile OS can access decrypted Signal chats.",
-    "Whittaker compares required permissions to those of malware.",
-    "Signal blocks screenshots to limit data capture by AI tools.",
-    "Calls for Apple/Google mandatory opt‑out; notes $2.4 T AI capex vs $1.5 T revenue."
-   ],
-   "angle": "End‑to‑end encryption isn’t enough if OS agents can peek—push for mandatory opt‑outs.",
-   "relevance": 8
-  },
-  {
-   "id": "efbb12faad21",
-   "url": "https://thecudaily.com/new-year-new-debate-fis-may-be-liable-under-existing-law-for-losses-related-to-ai-agents/",
-   "title": "New Year, New Debate: FIs May be Liable Under Existing Law for Losses Related to AI Agents",
-   "source": "Google News: AI agents",
-   "publisher": "Credit Union Daily",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTExPOUJIVzFZM0Y4RXdDZXdWZzhTZUlWREVxUE1CY1pRS2FoS0J3dWZKVHB5UzItcHNCMGp1TlNJZGYxM28zbVZ4dDJRYjV1b1l6ZWRnUlA5a2hZSzh6Q0c2UU1uaS02M1QtNElfV2ZCR1RmblZZV19MbjZKcm1ndDlDTHExUm1KSUZkQWIxZk0xbzlYVmczUkZqOEpWS2t5WHhSMGZyZU5xaThHVlpIc1l3?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-27T17:21:32+00:00",
-   "fetched_at": "2026-12-27T20:46:57+00:00",
-   "summary": "A Columbia Law School and Vanderbilt report argues that existing consumer‑protection statutes may hold financial institutions liable for losses caused by AI agents that access bank accounts, even when users voluntarily share credentials.",
-   "key_points": [
-    "EFTA treats transfers authorized by credential‑sharing agents as authorized, but banks must investigate and reimburse errors.",
-    "Truth in Lending Act allows refunds for unwanted AI‑initiated credit‑card purchases.",
-    "Unfair or deceptive practice laws can apply to faulty AI agents and banks that fail to prevent foreseeable harm.",
-    "AI companies providing financial advice may also face regulatory obligations."
-   ],
-   "angle": "Banks can’t hide behind AI—existing consumer protection laws may force reimbursement for rogue agents.",
    "relevance": 8
   }
  ]
