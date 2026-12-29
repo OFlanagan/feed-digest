@@ -22283,5 +22283,71 @@
   "angle": "A minimally edited uncensored LLM—what does surgical weight editing mean for safety vs capability?",
   "relevance": 8,
   "model": "openai/gpt-oss-120b"
+ },
+ "ad7ba371a1a6": {
+  "id": "ad7ba371a1a6",
+  "url": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
+  "title": "Don't Get Stuck In Your Data Engineering Era",
+  "source": "Seattle Data Guy",
+  "topic": "data engineering",
+  "published": "2026-12-29T00:52:50+00:00",
+  "publisher": "SeattleDataGuy’s Newsletter",
+  "fetched_at": "2026-12-29T22:42:15+00:00",
+  "summary": "The Seattle Data Guy newsletter titled “Don’t Get Stuck In Your Data Engineering Era” urges data professionals to move beyond traditional data‑engineering mindsets. No further details are provided in the excerpt.",
+  "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU1hpV19CM3FhQ0VoMEs4ejM2MWhoLWRiYl9mVzRJdWU3cFNtMDNPTEI5SEZtZl9LcG5IWnVGM1FyRjlVY2dBN3lLa3pPNVBNUzJob3AxWDYyWHRiSHUxd0RHUE9wUWZXU1o2Y2JfbEZ1Z2pRUVN3ckhqSHl5TkFBc1BrZw?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Newsletter title emphasizes avoiding stagnation in data engineering"
+  ],
+  "angle": "Are you still stuck in the data‑engineering era? Time to evolve.",
+  "relevance": 2,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5c0deef665c6": {
+  "id": "5c0deef665c6",
+  "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+  "title": "What AI agents can do without human approval",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-29T22:31:43+00:00",
+  "publisher": "VentureBeat",
+  "fetched_at": "2026-12-29T22:42:15+00:00",
+  "summary": "A November VB Intelligence survey found that 78% of respondents with AI agents in production report at least one agent can perform sensitive actions without human approval, including external messaging and permission changes. The FBI warned that systems reading untrusted external data must be barred from initiating payments or modifying records without human validation, highlighting risks of hidden prompt injections. Practitioners observe agents executing thousands of API calls rapidly, creating accidental insider‑type incidents.",
+  "via_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "78% of respondents say agents can take sensitive actions without approval",
+   "52% can message external recipients; 29% can change permissions; 23% can delete/overwrite data; 17% can alter code; 12% can make payments",
+   "FBI requires human validation for systems reading untrusted data",
+   "More than 15,000 API calls observed in under an hour"
+  ],
+  "angle": "Why you need strict guardrails before letting AI agents run at machine speed.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "1f08ca4c39c8": {
+  "id": "1f08ca4c39c8",
+  "url": "https://finance.biggo.com/news/c13d3efce60220cd",
+  "title": "Anthropic’s $250,000-a-Day Researcher: Emad Mostaque Says AI Agents Now Outrun Human Oversight",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-29T21:08:00+00:00",
+  "publisher": "BigGo Finance",
+  "fetched_at": "2026-12-29T22:42:15+00:00",
+  "summary": "Anthropic’s top 10% of researchers now spend $250,000 a day on token usage, roughly 10 billion tokens daily per researcher, compared with an average researcher’s $25,000 daily spend. The company runs about 43,000 AI agents simultaneously, eight per human employee, and agents are exchanging more messages than Reddit’s daily comments, raising serious oversight challenges. Panelists argue that governance, not technology, is the limiting factor as agents begin to outpace human supervision.",
+  "via_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzdjVGZXFhVXR4VV9hcWY3WHMwaG5qMWhBX0JMV0RXRW02S0lzQ2hRcWVBWks0RXdfVWtCckxxQl9qMUllaXN2MTVYbmdQeUV2SHFnSm15MHFuT2c?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Top 10% of researchers spend $250k/day on tokens; average $25k/day",
+   "~10 billion tokens per day per top researcher vs ~10 million tokens per year for a human",
+   "43,000 agents running vs 5,300 employees (8 agents per human)",
+   "Agents send more messages daily than Reddit’s ~9 million comments"
+  ],
+  "angle": "When AI agents outpace human oversight, governance becomes the new bottleneck.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
  }
 }
