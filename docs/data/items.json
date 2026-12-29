@@ -1,5 +1,468 @@
 [
  {
+  "id": "a9a65d1dcedb",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1hiQUZvR3hFNVVrY1NoZzAyYy1pVVVWcW1BUl9OSHJHTFl5bzluWkh0S203d3NoaDhxRldUdnNEQUNqdWx4VmdQODIyVE1DRjctQ3NfbHRuc1E1anBLSDB0ZHFkaVNTSndEZ0UxZVFKQmhDbGZTaTcwTlJFdGs5NXpWMTVBOEVaSVNPR0hVbGxlcEk?oc=5",
+  "title": "How Agentic AI Can Speed Up Identity Threat Response",
+  "source": "Google News: AI agents",
+  "publisher": "BankInfoSecurity",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T17:01:23+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "The article explains how agentic AI can accelerate the detection and remediation of identity‑related security threats, promising faster response times for security teams.",
+  "key_points": [
+   "Focus on using agentic AI for identity threat response",
+   "Claims of speed improvements in security operations"
+  ],
+  "angle": "Discuss how agentic AI could become a new lever for rapid identity‑theft mitigation.",
+  "relevance": 5
+ },
+ {
+  "id": "50beb31f6940",
+  "url": "https://www.indystar.com/press-release/story/165412/mojoauth-launches-machine-identity-for-ai-agents-with-first-50-customers-live/",
+  "title": "MojoAuth Launches Machine Identity for AI Agents With First 50 Customers Live",
+  "source": "Google News: AI agents",
+  "publisher": "IndyStar",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc1hNbG1pc3R6UFNzdF9LVEZxeWVkYVBvOWtfOU5ScUgtdU9pZ2d0SEc0YlVINlhESTV1OG1wcG00T0I2TmdZanhmNFYxMktlWm1UV2F2NG02a21pUzYwUTRfaExkVEQ0dTQ2emhmZnQ4Q193c242V0N6NlBYZmxWR0xYSy1sNTJOeWY0V3BoYU1PaGloeXMyOGFIZGlTTTVZejVJUEdSTVU5YVRwWEVWbjd6Y3YwUWRQSUxrN3hySV8xLWNXYkF4MDFn?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T16:58:06+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "MojoAuth announced a machine‑identity solution designed specifically for AI agents, with the first 50 customers already using the service in production.",
+  "key_points": [
+   "Launch of Machine Identity for AI agents",
+   "First 50 customers live",
+   "Targeted at securing AI‑driven workloads"
+  ],
+  "angle": "Highlight the growing need for machine‑identity controls as AI agents proliferate in enterprise environments.",
+  "relevance": 6
+ },
+ {
+  "id": "f41bd383d3cf",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUZKNjdack44UHYwd003Ri1pRlhKMS1PUk5GTUtPYWJsakJTUnhiLTdLcGQ5R2U0ZWRjbWtJVkdmY1VVX1ZoTF9LaEJhOUNnUVhXbXp5NXR3eVJ6LTdDNlFmc0pnbkRsaU1WMG9YQ3h6ejdHYUlQVmVJajVOaXUwSHJlRlQ5d0l4ZW9HN0JpYnhHdGl4N1doUU9raFA3Z2M0VW9FU1JMMVpFcHplMERR?oc=5",
+  "title": "etisalat UAE Signs Qualtrics MoU to Pilot Agentic AI That Acts on Customer Feedback",
+  "source": "Google News: AI agents",
+  "publisher": "Arageek",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T16:41:01+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Etisalat UAE and Qualtrics signed a memorandum of understanding to pilot an agentic AI system that automatically acts on customer‑feedback data.",
+  "key_points": [
+   "MoU between Etisalat UAE and Qualtrics",
+   "Pilot of agentic AI for feedback‑driven actions",
+   "Focus on improving customer experience"
+  ],
+  "angle": "Explore how agentic AI can turn raw feedback into immediate operational actions.",
+  "relevance": 5
+ },
+ {
+  "id": "c4c331df4bab",
+  "url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up",
+  "title": "People Are Using AI Agents to Deal With Customer Service. Companies Are Scrambling to Keep Up.",
+  "source": "Google News: AI agents",
+  "publisher": "Entrepreneur",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTg2WnY3QVNwMDZxbi1PYldQVmt2ZDhjZUpHVWh2d1JzSGk3T1hlMTc3QVVkamNPemlOSTVpT0NGZ3RyTm94YnpZY3JuZ19xdEI0SHQwRVlJeXQxREQ5OUN3TGZzTm4zcUlqek5oQ01tUXdlWE55OU96WXpWWFZUNWMwY0hhVGlaQmhhOWZ1U01WaVhQZlBHWGhyYkZDcHJuWDBwQ0t1VHV1bzZDbXk2MWJsY19tUkcxYWpNZjRlc1NsNzNjR2dQanJlZFJ0djZ4?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T16:34:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Personal AI agents from firms like OpenAI and Meta are increasingly being used to interact with human customer‑service reps, yet they still represent less than 1 % of all interactions and often do not disclose their non‑human nature, leaving companies scrambling to define policies and detection methods.",
+  "key_points": [
+   "AI agents account for <1 % of customer‑service contacts",
+   "Most bots do not identify themselves as AI",
+   "Companies report difficulty in handling AI‑driven calls"
+  ],
+  "angle": "Examine the operational and ethical challenges of AI agents infiltrating live support channels.",
+  "relevance": 8
+ },
+ {
+  "id": "60bdefac869c",
+  "url": "https://aimmediahouse.com/manufacturing/harman-deploys-ai-agents-sees-defect-rates-fall-37",
+  "title": "Harman Deploys AI Agents, Sees Defect Rates Fall 37%",
+  "source": "Google News: AI agents",
+  "publisher": "AIM Media House",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnB2a1NCdHI3SWZ1c2p1TGpJR2pHUDJsOExDMDJWNm1RREdPZUd4UlJlZ3gwNkNwQVZ0eUJpbzJ1Rm0xWlY3OTdiV012OU5RSF9CLVAwNmF1M21Ga3F1TExhU3ZDdEdtS29VOUg5U3g1OS01TnlJUkJObWlyMXNoNkNLYmZhQzBDemZhQlRvYXR3QXZM?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T16:30:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Harman Automotive deployed AI agents across four manufacturing sites, achieving a 37 % drop in defects per million units, a 30 % rise in component placements, and a 6‑8 point lift in overall equipment effectiveness (OEE).",
+  "key_points": [
+   "37 % reduction in defects per million units",
+   "30 % increase in total component placements",
+   "OEE improved by 6‑8 percentage points"
+  ],
+  "angle": "Showcase how AI agents can act as portable expertise to boost factory quality and throughput.",
+  "relevance": 9
+ },
+ {
+  "id": "b812f051e957",
+  "url": "https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents",
+  "title": "Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents",
+  "source": "Google News: AI agents",
+  "publisher": "CDO Magazine",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmxEZDVJOEw2aHdqeDM3cDNJSVpUdjZuenlpbHYwRUxBRzRwMGo4czU2REFKQk9SNU5FV1JhZ3YyUFctWWx0Vy0tZ0FqUHpzbTU5VzR4VV9FUEQza0RaanJmbVBDbXp2OHNINXNhS25FQlZvWWVPUjdGLU5RLTdRdEVULWgyXzNoTkZTVlZDdzM2b21ObFBHaUxQWV9HMWZCRTkyem52cDZQb3VPUXhZMXdBcWp5UmhmNUNrWWVuQXFUdXc?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T16:14:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "An Anomali survey of 302 U.S. security leaders found that automated response adoption in high‑impact incidents rose from 9 % to 40 % in a year, while human decision‑making fell to 47 %; trust remains high when humans stay in the loop, and 94 % are comfortable delegating irreversible actions to predefined workflows.",
+  "key_points": [
+   "Automated response usage grew from 9 % to 40 % in one year",
+   "Human primary decision‑making dropped to 47 %",
+   "96 % trust AI‑supported decisions with human oversight"
+  ],
+  "angle": "Discuss the trade‑offs between speed and trust as AI takes a larger role in security incident response.",
+  "relevance": 8
+ },
+ {
+  "id": "6e155833effa",
+  "url": "https://www.cdomagazine.tech/aiml/google-adds-gemini-safeguards-to-prevent-ai-assisted-attacks-on-cryptography",
+  "title": "Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography",
+  "source": "Google News: AI agents",
+  "publisher": "CDO Magazine",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVURoS3Vfdmh3aW44M2Q4cTBUcGxualRCdXp6QWdqaXV1Uzk5UTdVcHVnUDJWa1I2eWZuNjFJcE1pXzUxWDNKcWJmNXE0VnZLNWo2ZHVyQzVFNXlRYUY1VHg1U0JLdXNVSDVOMmgzUXJMWnlMLUZpVkItSkxoMWRtajRGOW9LbzhjclpTLVdJd2pOVmg2MkUxUXVZT3ZWc2NfaEpKMUdDNkxGLUh3aTZJ?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T16:04:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Google DeepMind began rolling out safeguards on its Gemini Carbon and Neon models to block requests that would weaken widely used cryptographic schemes, updating its Generative AI Prohibited‑Use Policy while still allowing defensive cryptography work.",
+  "key_points": [
+   "Safeguards applied to Gemini Carbon and Neon models",
+   "Policy now explicitly bans using models to break cryptography",
+   "Defensive cryptography use cases remain permitted"
+  ],
+  "angle": "Analyze why model‑level restrictions are becoming essential for protecting cryptographic integrity.",
+  "relevance": 8
+ },
+ {
+  "id": "b6c27b25661f",
+  "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+  "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+  "source": "LangChain Blog",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T16:00:02+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "LangChain’s blog outlines a framework for measuring coding‑agent ROI using cost per completed task and cost per merged pull request, noting that roughly half of agent spend never reaches a PR and that only 35 % of companies can compute cost per business outcome.",
+  "key_points": [
+   "Two ROI metrics: cost per completed task and cost per merged PR",
+   "~50 % of coding‑agent spend never results in a PR",
+   "Only 35 % of firms can calculate cost per business outcome"
+  ],
+  "angle": "Provide a practical checklist for engineering leaders to quantify the value of coding agents.",
+  "relevance": 7
+ },
+ {
+  "id": "fd2ae6f72b8b",
+  "url": "https://itbrief.com.au/story/moloco-cuts-pipeline-runtimes-65-with-iceberg-lakehouse",
+  "title": "Moloco cuts pipeline runtimes 65% with Iceberg lakehouse",
+  "source": "Google News: data engineering",
+  "publisher": "IT Brief Australia",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3lTMk5hVWItb1ZDWGlvQ2xFcGlKVTgwRnIyMEFhMjQ0YnZLcUhNUHNBdFJFT0M5NThseTlUVWlHaVNkSXFoMnJQbmg1aTJfSzhmYXlPWmZNQUtmUzBFSUdfekM4RUVzMGJYVG8xMDhhaE56YzlUWWFZcEJNM2ZjNHZXdTNIM1BoUXZaaQ?oc=5",
+  "topic": "data engineering",
+  "published": "2026-12-29T16:00:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Moloco reported a 65 % reduction in data‑pipeline runtimes after migrating to an Iceberg‑based lakehouse architecture.",
+  "key_points": [
+   "Pipeline runtimes cut by 65 %",
+   "Adopted Iceberg lakehouse technology",
+   "Performance gains reported by Moloco"
+  ],
+  "angle": "Highlight how modern lakehouse solutions can dramatically accelerate data engineering workloads.",
+  "relevance": 6
+ },
+ {
+  "id": "a2a1b4eb5669",
+  "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "GitHub Blog: AI & ML",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T16:00:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "In an interview, security veteran Niels Provos recounts how Anthropic’s Mythos model uncovered a 27‑year‑old OpenBSD vulnerability linked to his own 1998 commit, and reflects on his role in creating bcrypt, building Google Safe Browsing, and leading security at Stripe.",
+  "key_points": [
+   "Mythos AI model discovered a 27‑year‑old OpenBSD bug tied to Provos’s 1998 code",
+   "Provos co‑created bcrypt and helped build Google Safe Browsing",
+   "Career spans security research, Stripe, and public‑speaking"
+  ],
+  "angle": "Use the story to illustrate how AI agents can surface hidden bugs in legacy code.",
+  "relevance": 7
+ },
+ {
+  "id": "b57de332b9c3",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnBfdFVzd2U3dGFfNDNfbldkV1pxY2ktLXBUeGN6UnYxQW1ObHJ5QnFpQ0NUdFFMYlZfQzNFZlZDdzMyNFFhZ3hvQnVHOHhybW9ac2kwTHpLWE91R2NQVnlPM1p3Q3laU2xvSGc2ejJjSXN4WVR2aFRxUkdDWkdjRFd1VkdYb2htS2c0N2FfVmszOGlaNlNCaW9LWDNnVFJNYVdIaTBfeTJ0LUhTUzNr?oc=5",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "Google News: AI agents",
+  "publisher": "The GitHub Blog",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T16:00:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "A GitHub Blog post features Niels Provos talking about password‑hashing (bcrypt), honeypot techniques, AI agents, and how to anticipate things going wrong.",
+  "key_points": [
+   "Niels Provos discusses bcrypt, honeypots, and AI agents",
+   "The piece appears on the GitHub Blog",
+   "Focus on imagining failure scenarios"
+  ],
+  "angle": "Highlight the need for a security‑first mindset when designing AI agents, drawing on Provos' insights on bcrypt and honeypots.",
+  "relevance": 4
+ },
+ {
+  "id": "4ec6043d8907",
+  "url": "https://www.healthcareitnews.com/news/why-agentic-ai-and-payment-reform-must-advance-together",
+  "title": "Why agentic AI and payment reform must advance together",
+  "source": "Google News: AI agents",
+  "publisher": "Healthcare IT News",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEpWdjAxOXFncXlYTjRueWVHaU8zTF9DR3IyWHg2ZWFOTkxQUEtacnBDODNPTG9hYmI0ajZCSlMzdmpndkFUeEd3S3pHNTl1YnYycnJnSmw0c0FsZE5Db3RNN1JxRGROMW9RMHJWTVZUemZBTDI2NHc4M0RBb3hnU3VPcGQ5Q1hvWVlIc2QzLUgxekdvTGxlbQ?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T15:57:32+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "The article contends that the development of agentic AI should be coordinated with reforms to payment systems, suggesting that the two domains are interdependent.",
+  "key_points": [
+   "Article argues agentic AI and payment reform must progress together",
+   "Published by Healthcare IT News"
+  ],
+  "angle": "Start a conversation about aligning emerging agentic AI capabilities with upcoming payment‑system reforms.",
+  "relevance": 5
+ },
+ {
+  "id": "4b75333f7f21",
+  "url": "https://www.cdomagazine.tech/us-federal-news-bureau/trump-to-let-ai-chip-export-control-bill-become-law-without-his-signature",
+  "title": "Trump to Let AI Chip Export-Control Bill Become Law Without His Signature",
+  "source": "Google News: AI agents",
+  "publisher": "CDO Magazine",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjItUlBQNERXbGpyRUlleHJlNlhzYVNJcW9udjlQMWZUYWhNMGs3b1VxS1VKMUdIVFhBX1A2VmlUclk0TWR2ejFMV0xrNVBBcnJNTWFRa3QtQ3NkcERSYnh3WDlyTzBxQS16RFlSVGlJVFNyTlNnTkJHZUZOZzJpWW1adUpIZUs0ME1kOE5CZUpMNmdleVNHN19BTmdiQTgzUnN3N3Z0TFZTLTlpLVkwTFk5Q1huLXdpcVhUa0dLNlNpVUU?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T15:57:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "President Trump announced he will allow the Export Controls Modernization Act of 2026—aimed at restricting China’s access to advanced U.S. AI chips—to become law without his signature, with the law expected to take effect on January 1 2027, and the article notes the resulting governance considerations for organizations that run cloud‑based AI workloads.",
+  "key_points": [
+   "Export Controls Modernization Act of 2026 passed House 331‑0 and Senate unanimously",
+   "President Trump will let it become law without his signature, effective Jan 1 2027",
+   "Bill targets China’s access to advanced U.S. AI chips and includes remote‑access provisions",
+   "Implications for CDOs to track AI workload locations and enforce AI governance"
+  ],
+  "angle": "Use the upcoming export‑control law as a trigger to audit where your AI workloads run and tighten governance.",
+  "relevance": 7
+ },
+ {
+  "id": "35235407d16d",
+  "url": "https://alphasignal.ai/news/google-s-agile-deliberation-teaches-ai-to-classify-subjective-images-like?utm_source=rss&utm_medium=feed",
+  "title": "Google's Agile Deliberation Teaches AI to Classify Subjective Images Like 'Healthy Food'",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T15:55:47+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Google Research open‑sourced Agile Deliberation, a framework that lets reviewers define and refine subjective image categories through a human‑AI dialogue loop, automatically updating prompt‑based classifier rules and achieving better performance and lower user effort than existing baselines.",
+  "key_points": [
+   "Google Research released Agile Deliberation, an open‑source framework for subjective image classification",
+   "Two‑stage loop: concept scoping (sub‑categories & exclusions) then iterative refinement on borderline images",
+   "Outperformed zero‑shot, Modeling Collaborator, and manual baselines in 18 live sessions on tasks like healthy‑food classification",
+   "Code, paper, and a Colab demo are available on GitHub"
+  ],
+  "angle": "Try Google’s open‑source Agile Deliberation to build subjective image classifiers without endless prompt engineering.",
+  "relevance": 9
+ },
+ {
+  "id": "232de0ce44f3",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3ZMMHpQZ2V1ZTl1dk54ZzJJU0hYYzg3d19RaXBrcWtGXzc2emtTRk5DbEJzelU3TjA5b3p2VU5qUzRhRl9tU3c4U254SUJYVXp2NENmckc3WUhiejJ5NTRzMzRuXzBLeHY2ZkNSN3pDcno3Nld5aWVYX0lIWEpZWTJ2dDVxbjB1NWYtZ3R4VnRnbVBYbExBOWpYQ3ZGQTlf?oc=5",
+  "title": "LabAtlas Benchmark Tests AI Agents on Experimental Data Collection",
+  "source": "Google News: AI agents",
+  "publisher": "Lab Manager",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T15:54:36+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "The LabAtlas benchmark provides a set of tests designed to assess how well AI agents can collect experimental data, offering a standardized way to measure agent performance in laboratory settings.",
+  "key_points": [
+   "LabAtlas is a benchmark that evaluates AI agents on experimental data collection tasks",
+   "Mentioned in a Lab Manager news brief"
+  ],
+  "angle": "Consider benchmarking your experimental‑data‑collection agents with the new LabAtlas suite.",
+  "relevance": 5
+ },
+ {
+  "id": "34815c3a831c",
+  "url": "https://www.businesswire.com/news/home/20261229992652/en/Dynamo-Software-Leads-the-Field-in-Independent-Agentic-AI-Assessment-for-Alternative-Assets-Technology",
+  "title": "Dynamo Software Leads the Field in Independent Agentic AI Assessment for Alternative Assets Technology",
+  "source": "Google News: AI agents",
+  "publisher": "Business Wire",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTjNBU1VFNWI1NkpOZndsXzhrclFNY2ZMcEFoZEpnMG5WR2pXd2FMS1Z0TkdZRmR3V01tMDhxTmJSbmFHUzNyMVFXdmxNWUdzZzZHLVJNSzJ5bVM0T1drM1l3R2ZFR3RWUW9vWmYteFpIR2RvZ1k1QUdNdkxyQWw3d0htUHR1M1ltTFJUMVllZjlrZGNaZXdEZW9PTTgwZzJOSDU5WkdSQXVlQnIxMS05c2RPUGt5cDBRRkVzMEpSdjBTSGdNZFFodWtwYXRpRlNWdkFJcXFrWFo1b0lZc29vYVQyMko3czhtQjE3X3RJZ3Q?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T15:30:47+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Dynamo Software claims to lead the field in providing independent assessments of agentic AI technologies applied to alternative‑asset management, according to a Business Wire announcement.",
+  "key_points": [
+   "Dynamo Software announced leadership in independent agentic AI assessment for alternative assets",
+   "Press release distributed via Business Wire"
+  ],
+  "angle": "Watch Dynamo Software’s independent assessment as a signal that alternative‑asset firms are taking agentic AI credibility seriously.",
+  "relevance": 4
+ },
+ {
+  "id": "d2c577c3bd50",
+  "url": "https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/",
+  "title": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "Unite.AI",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlMxZkNqXzMzU1A4RHFNTGFBSUtlRGJ3ZUw5TVE2RVA4NWRKMkotZFJsb0llX1hoY1FFcFlwUko5VWRnRlpGUDdOT21uVUNGeUtZb0wxeHpxaUZpVy1qRmVSSWI0RGxyU093OXdtaV9RWkpXVUxybVJkX0xIUGZLNVVpQk1SZXp2MDE1b0JIMUVOejR1?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T15:29:05+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Entrust announced the acquisition of runtime‑authorization firm PlainID, adding a platform that checks policies and permissions for people, machines, and AI agents at the moment of action, using a Zero Standing Privileges model with sub‑millisecond latency, as part of building an enterprise Agentic Trust Layer.",
+  "key_points": [
+   "Entrust acquired PlainID to add runtime authorization for AI agents",
+   "PlainID enforces permissions at execution with Zero Standing Privileges and sub‑millisecond latency",
+   "Platform secures >35 million identities and processes billions of decisions daily",
+   "~100 PlainID staff will join Entrust to develop the unfinished Agentic Trust Layer"
+  ],
+  "angle": "Enterprise AI teams should adopt real‑time, zero‑standing‑privilege authorization to keep agents compliant and low‑latency.",
+  "relevance": 8
+ },
+ {
+  "id": "a20dd0f9fed9",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1hIdkkwRXFpcGwzR0otTnBkMDRoSmhibHRrcWluQUdfWmtPa0FwUHFxU1FFRHI4ck5ESzBFQXJtbzRKQ1JocDZDa0lWSXl1NjhhblBsY2xMYm9Ta3VMNi1oX0lzNGR5aEd5b2lTOGJZVTJ2anZxOTREblZfUVpQMHFBbDRnV0ZNWkZobk1VTTRUSjZ6YjNubGFheV9WMHBUNFBwOXhZa0VHSHVVbDV2WVV1a1BkSmN0THBYbzRIdmN3UkNJUlVZa0hBZ2Y?oc=5",
+  "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+  "source": "Google News: AI agents",
+  "publisher": "Business Wire",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-29T15:10:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Business Wire reported that Entrust has acquired PlainID with the intention of building an Enterprise Trust Layer to govern the behavior of agentic AI systems.",
+  "key_points": [
+   "Entrust announced acquisition of PlainID",
+   "Goal: build an Enterprise Trust Layer for agentic AI"
+  ],
+  "angle": "Keep an eye on Entrust’s upcoming Enterprise Trust Layer as it could reshape how firms secure agentic AI actions.",
+  "relevance": 5
+ },
+ {
+  "id": "230362dd2aff",
+  "url": "https://www.techtimes.com/articles/333102/20261229/south-korea-says-ai-agents-can-skip-some-consent-prompts-privacy-blame-stays-firms.htm",
+  "title": "South Korea Says AI Agents Can Skip Some Consent Prompts; Privacy Blame Stays on Firms",
+  "source": "Google News: AI agents",
+  "publisher": "Tech Times",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGM2S2N1U21BUXMxLUY5YU00aFBxdmxlTGFUcERUdm1IRHhyb2RZd2pHN3JiVnUtX1ZsZGRkRkpYM0UwMklMRXZiLWFnSUZaNTRMN1QzdDdOSHZqN2QyS0JPYkI0cjZlUmpFaHp0cFpwTks3bjBkSmo2M3ZqdW1FSXZTeEtPR2NFYU5XN2lOT3BDVnMyMUN4eDZlY0UwbEVJaktXTE9EZWtBZXk1MEYwa19VNmFDTXh3bWFvVWJ0Q1hPVU50M0ttbjlBTEViV0RMeGZ3?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-29T15:05:10+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "South Korea’s privacy regulator issued guidance allowing AI agents to skip new consent prompts for actions that fall within pre‑approved limits, while emphasizing that the operating firms retain full privacy responsibility and that the rules also apply to foreign companies.",
+  "key_points": [
+   "South Korea’s PIPC released an Agentic AI data‑processing guide on Dec 28, 2026",
+   "Agents may act without fresh consent if prior approval covers target, amount, and count (e.g., payments, bulk deletion, hiring)",
+   "Firms remain legally responsible for data protection; agents are not legal persons",
+   "Guidance applies to foreign firms serving Korean users"
+  ],
+  "angle": "Design AI agents with pre‑approved consent flows while remembering that firms retain full privacy liability under Korea’s new guidance.",
+  "relevance": 7
+ },
+ {
+  "id": "f343a8a2fbad",
+  "url": "https://kantiai.com/",
+  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51104266",
+  "topic": "agentic development",
+  "published": "2026-12-29T14:34:56+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Kanti TTS releases two open‑source neural text‑to‑speech models—a 254 KB tiny version and a 5.4 MB small version—implemented in plain C99, requiring no GPU, and designed to run on a wide range of low‑resource devices, with the code and models available on GitHub and Hugging Face.",
+  "key_points": [
+   "Kanti Tiny model is 254 KB; Kanti Small is 5.4 MB",
+   "CPU‑only, plain C99 implementation, 24 kHz output, no GPU or telemetry",
+   "Runs on ESP32‑C3, Raspberry Pi, low‑end smartphones, wearables, etc.",
+   "Open‑source code on GitHub and models on Hugging Face"
+  ],
+  "angle": "Explore Kanti TTS for ultra‑lightweight, CPU‑only speech synthesis on edge devices like ESP32 or wearables.",
+  "relevance": 6
+ },
+ {
+  "id": "414d90c2b347",
+  "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+  "title": "How a global trading firm runs real-time dashboards on 100x more data",
+  "source": "Databricks Blog",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "data engineering",
+  "published": "2026-12-29T14:33:44+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "A proprietary trading firm replaced its Postgres‑based dashboards with a Lakehouse//RT solution on Databricks, moving from pre‑computed cubes to on‑demand queries. This change let the firm compute results for 100× more data in the same latency, using a single copy of data for both real‑time monitoring and historical research.",
+  "key_points": [
+   "Dashboards needed minute‑level updates across tens of thousands of products and venues.",
+   "Pre‑aggregated cubes required a near‑continuous Spark cluster and still lagged.",
+   "Lakehouse//RT on‑demand queries processed 100× more data with unchanged response times.",
+   "ClickHouse was rejected because it would have required moving data out of the lake."
+  ],
+  "angle": "How moving from pre‑computed cubes to on‑demand Lakehouse queries let a trading firm scale dashboards 100‑fold.",
+  "relevance": 8
+ },
+ {
+  "id": "eac6f6a93b44",
+  "url": "https://alphasignal.ai/repo/comfyui-grows-into-a-full-ai-animation-studio-with-153k-stars?utm_source=rss&utm_medium=feed",
+  "title": "ComfyUI Grows Into a Full AI Animation Studio With 153K Stars",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T12:29:05+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "ComfyUI, a node‑based diffusion GUI, has surpassed 153 k GitHub stars and now functions as a full AI animation studio, adding video generation, upscaling, and a simple app view for non‑technical collaborators. Version 0.46.0 introduces PAN 2 core video, HeyGen Video 1.0 (1080p, 30‑second clips), and NVIDIA RTX Video Super Resolution nodes for 4K upscaling on RTX 50 GPUs.",
+  "key_points": [
+   "153,000 GitHub stars indicate broad community adoption.",
+   "v0.46.0 adds PAN 2 video support and HeyGen Video 1.0 with 1080p, 30‑s output.",
+   "NVIDIA contributes FP8, NVFP4, and RTX Video Super Resolution nodes for 4K upscaling.",
+   "New App View exposes ComfyUI workflows as a simple UI for collaborators."
+  ],
+  "angle": "Why ComfyUI is becoming the de‑facto studio for AI‑driven animation, and what its new video nodes mean for production pipelines.",
+  "relevance": 6
+ },
+ {
+  "id": "4988d4e0eadc",
+  "url": "https://alphasignal.ai/repo/astra-coding-agent-beats-neural-baselines-by-writing-its-own-policies?utm_source=rss&utm_medium=feed",
+  "title": "Astra Coding Agent Beats Neural Baselines by Writing Its Own Policies",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T12:12:31+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "The Astra coding agent uses a heuristic learning loop—writing, evaluating, and revising code—to generate executable policies that outperform traditional neural baselines on several benchmarks without any task‑specific neural network. Reported results include a pure‑Python ImageNet classifier at 66 % top‑1, an Atari Montezuma’s Revenge agent scoring 389,348, and a C++ Go program winning 75 % against Pachi 500.",
+  "key_points": [
+   "Heuristic Learning generates code instead of training weights.",
+   "Pure‑Python ImageNet classifier reaches 66.0 % top‑1, beating AlexNet.",
+   "Atari Montezuma’s Revenge score: 389,348 vs Agent57’s 9,352.",
+   "2,000‑line C++ Go program wins 75 % against Pachi 500; robotics script succeeds 89.2 % of the time."
+  ],
+  "angle": "Astra shows that code‑generation loops can replace gradient‑based training—what this means for inference cost and model deployment.",
+  "relevance": 9
+ },
+ {
   "id": "5300268a5ec7",
   "url": "https://www.cbsnews.com/minnesota/news/lakehouse-candle-company-waconia/",
   "title": "Lakehouse Candle Company captures the scents of your favorite Minnesota waters",
@@ -21,6 +484,27 @@
   "relevance": 2
  },
  {
+  "id": "5f2377aef321",
+  "url": "https://alphasignal.ai/repo/free-claude-code-unlocks-1-3b-monthly-tokens-across-61-ai-providers?utm_source=rss&utm_medium=feed",
+  "title": "Free Claude Code Unlocks 1.3B Monthly Tokens Across 61 AI Providers",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T12:03:24+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Free Claude Code (FCC) is an open‑source AGPL‑3.0 proxy that routes requests from 12 coding agents to 61 model providers, aggregating over 1.3 billion free tokens per month across services such as NVIDIA NIM, Groq, Cerebras, and DeepSeek. It offers local endpoints compatible with Anthropic, OpenAI, and Gemini APIs, handling retries, rate limits, and provider fallback.",
+  "key_points": [
+   "Supports 12 coding front‑ends (Claude Code, Codex, Pi, etc.).",
+   "Claims up to 1.3 B free tokens monthly across 61 providers.",
+   "Runs on localhost:8082 exposing Anthropic, OpenAI, and Gemini API compatibility.",
+   "82,000+ GitHub stars; licensed under AGPL‑3.0."
+  ],
+  "angle": "How the Free Claude Code proxy lets developers tap a pooled free‑token pool across dozens of providers, simplifying multi‑model orchestration.",
+  "relevance": 6
+ },
+ {
   "id": "692a7be09729",
   "url": "https://www.dailyvoa.com/technology/fca-warns-uk-consumers-not-to-give-ai-agents-bank-logins",
   "title": "FCA warns UK consumers not to give AI agents bank logins",
@@ -40,6 +524,27 @@
   ],
   "angle": "Fintech engineers must embed strict permission checks to prevent AI agents from misusing banking credentials.",
   "relevance": 7
+ },
+ {
+  "id": "3e80dd1db09c",
+  "url": "https://alphasignal.ai/paper/fudan-s-orepe-rewrites-how-ai-judges-a-single-person-without-touching-the-facts?utm_source=rss&utm_medium=feed",
+  "title": "Fudan's ORepE Rewrites How AI Judges a Single Person Without Touching the Facts",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T12:01:44+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "ORepE extends representation engineering by extracting per‑entity trait vectors via gradients from yes/no judgments, enabling targeted steering of a model’s impression of a specific person while keeping factual evidence unchanged. Experiments recovered 170 traits with human alignment up to r = 0.54 and showed that clamping “warm” raised false approvals of buggy code from 21.7 % to 33.3 %.",
+  "key_points": [
+   "Extracted 170 traits across several LLMs, organized by valence and dominance.",
+   "Human‑rated alignment reaches r = 0.54 without behavioral prompts.",
+   "Clamping “warm” on a patch author increases buggy‑code approval rate to 33.3 % (from 21.7 %).",
+   "Code and direction banks released under MIT license."
+  ],
+  "angle": "ORepE lets you tweak a model’s opinion of a named entity while keeping facts constant—implications for bias control.",
+  "relevance": 5
  },
  {
   "id": "51ffe29eeae7",
@@ -977,6 +1482,26 @@
   "relevance": 7
  },
  {
+  "id": "0c21dda74a5d",
+  "url": "https://tldr.tech/ai/2026-12-29",
+  "title": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+  "source": "TLDR AI",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-29T00:00:00+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "The brief advertises Qualcomm’s Dragonfly accelerator, claiming it improves the tokens‑per‑watt ratio and offers a second silicon source, emphasizing that efficient inference requires optimization across the entire stack rather than simply increasing power budgets.",
+  "key_points": [
+   "Promotes higher tokens‑per‑watt efficiency.",
+   "Provides a second‑source silicon option.",
+   "Stresses end‑to‑end stack optimization for inference."
+  ],
+  "angle": "What to watch for when evaluating hardware claims like Qualcomm’s token‑per‑watt metric.",
+  "relevance": 2
+ },
+ {
   "id": "15f3024dcc26",
   "url": "https://erp.today/cognizant-launches-agentic-ai-finance-offering-for-oracle-customers/",
   "title": "Cognizant Launches Agentic AI Finance Offering for Oracle Customers",
@@ -1015,6 +1540,27 @@
   ],
   "angle": "Why robust human‑in‑the‑loop controls are becoming a must for next‑gen agents.",
   "relevance": 2
+ },
+ {
+  "id": "9a075f8a3e9b",
+  "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+  "title": "Deconstructing Lakebase",
+  "source": "Databricks Blog",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "data engineering",
+  "published": "2026-12-28T23:23:59+00:00",
+  "fetched_at": "2026-12-29T17:10:58+00:00",
+  "summary": "Lakebase is Databricks’ serverless PostgreSQL built on the Neon architecture that separates compute from lake‑backed storage, delivering sub‑second provisioning, instant zero‑copy branching, and autoscaling compute. It adds dynamic shared buffers for online resizing and LTAP (Lake Transactional/Analytical Processing) to enable real‑time analytical reads and bulk loading directly from object storage, with a roadmap toward lossless columnar transcoding.",
+  "key_points": [
+   "Provisioning of a new Postgres instance in under 1 second.",
+   "Supports instant branching, snapshots, and serverless autoscaling.",
+   "Dynamic shared buffers allow online resizing without restart.",
+   "LTAP enables zero‑impact bulk loading and in‑place analytical reads via object storage."
+  ],
+  "angle": "Lakebase shows how disaggregated storage can give PostgreSQL serverless elasticity—lessons for building cloud‑native data warehouses.",
+  "relevance": 8
  },
  {
   "id": "e36e0eaba9e5",

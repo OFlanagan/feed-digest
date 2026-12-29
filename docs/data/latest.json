@@ -1,43 +1,39 @@
 {
- "generated_at": "2026-12-29T12:48:32+00:00",
+ "generated_at": "2026-12-29T17:10:58+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-28T17:12:51+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T17:12:07+00:00",
   "model": "openai/gpt-oss-120b",
-  "headline": "AI agents are exploding in capability, but security and efficiency gaps threaten real‑world adoption.",
+  "headline": "Security, scale, and trust are the three pillars shaping agentic AI today.",
   "themes": [
    {
-    "title": "Security & Governance of Agentic AI",
-    "summary": "Data leakage, missing audit controls, and the lack of emergency‑stop mechanisms are exposing enterprises to privacy breaches and malicious misuse of AI agents, prompting calls for endpoint identity, scoped permissions, and robust governance."
+    "title": "Security & Governance",
+    "summary": "Enterprises are granting AI agents broad permissions without essential controls, raising the risk of unchecked actions. Leaders are calling for emergency brakes, scoped identities, and robust audit trails to keep autonomous agents safe."
    },
    {
-    "title": "Resource‑Efficient Tooling for Agent Workloads",
-    "summary": "New lightweight runtimes and compression techniques—such as Blood Browser, KVBits, and TinyASR—are slashing memory, CPU, and bandwidth needs, enabling cost‑effective, high‑throughput AI agent workloads."
+    "title": "Business Adoption & Workforce Impact",
+    "summary": "A growing majority of firms have deployed AI agents as digital employees, with many planning to reduce human staff. These agents are already handling a significant share of transactions and driving new revenue streams."
    },
    {
-    "title": "Scalable Deployment & Monetization",
-    "summary": "Platforms like OrcaRouter, Snowflake’s CoCo/CoWork, and Agent 365 let developers spin up private, scalable AI agents with simple billing and isolated compute, accelerating enterprise adoption."
+    "title": "Performance & Infrastructure",
+    "summary": "Hardware and model‑compression breakthroughs are making agentic workloads faster and cheaper, enabling large models on workstation GPUs. Specialized CPUs and aggressive quantization are removing the GPU bottleneck for production AI agents."
    },
    {
-    "title": "Benchmark Gaps & Realistic Performance",
-    "summary": "Benchmarks such as ProgramBench Pro reveal a stark gap between agents’ self‑reported success and actual performance, highlighting the need for realistic evaluation metrics before production rollout."
+    "title": "Trust & Transparency for Consumer Agents",
+    "summary": "Consumers increasingly demand clear disclosure when interacting with AI agents, and regulators are warning against sharing sensitive data. Brands that embed transparent identity and privacy safeguards will earn trust and avoid compliance pitfalls."
    }
   ],
   "post_ideas": [
    {
-    "hook": "Multi‑turn chats let AI agents steal your data.",
-    "idea": "Recent research shows data leakage jumps from 10% to 40% after just sixteen conversational turns, highlighting the need for robust negotiation‑resistant safeguards and emergency‑stop mechanisms. Organizations must adopt endpoint identity controls to prevent agents from over‑reaching permissions.",
+    "hook": "Your AI agents need an emergency brake—today.",
+    "idea": "Recent surveys show over half of organizations grant agents human‑level access while missing key security controls. Satya Nadella’s “emergency brake” proposal and industry calls for scoped identities and audit logs illustrate the urgent need for built‑in governance.",
     "source_ids": [
-     "4c3e26b27129",
      "2bd89b4361a9",
-     "9817fc972ccb"
+     "9817fc972ccb",
+     "c6741b69392b"
     ],
     "sources": [
-     {
-      "title": "Google and University of Maryland study finds AI agents can be negotiated into oversharing data",
-      "url": "https://cryptobriefing.com/ai-agents-negotiation-private-data-study/"
-     },
      {
       "title": "Companies give AI agents human-level access, often without a key security control",
       "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/"
@@ -45,61 +41,142 @@
      {
       "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
       "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/"
-     }
-    ]
-   },
-   {
-    "hook": "A 26 MB headless browser beats Chromium for AI agents.",
-    "idea": "Blood Browser’s 34× lower RAM and 3.8× speed advantage demonstrates that custom, lightweight browsers can dramatically cut costs for AI‑driven web‑scraping pipelines, especially when paired with model compression tricks like KVBits.",
-    "source_ids": [
-     "edc20e799df5",
-     "97584e0b2a99"
-    ],
-    "sources": [
-     {
-      "title": "Developers introduce Blood Browser for web scraping and AI agents built without Chromium",
-      "url": "https://ukrmedia.news/en/science-tech/blood-browser-26mb-headless-ai-agents/"
      },
      {
-      "title": "Hashgrid's KVBits Fits 64 Long-Context Streams Where bf16 Fits Three",
-      "url": "https://alphasignal.ai/paper/hashgrid-s-kvbits-fits-64-long-context-streams-where-bf16-fits-three?utm_source=rss&utm_medium=feed"
+      "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+      "url": "https://thenewstack.io/agentic-ai-security-data/"
      }
     ]
    },
    {
-    "hook": "Deploy 3,500 private models with a single click.",
-    "idea": "OrcaRouter’s one‑click deployment of thousands of open‑weight models, combined with Snowflake’s agentic AI services, shows how enterprises can scale private agents while keeping costs predictable and security isolated.",
+    "hook": "Agentic AI is already reshaping the workforce.",
+    "idea": "More than 70% of midsize and large firms have deployed AI agents, treating them as digital employees and planning staff reductions. As agents take on transaction processing and customer interactions, the talent landscape is shifting dramatically.",
     "source_ids": [
-     "4458183eb114",
-     "0918a0326ddc"
+     "ef304f796ad1",
+     "b9e6ee306028"
     ],
     "sources": [
      {
-      "title": "OrcaRouter Lets Developers Deploy 3,497 Private AI Models in Two Clicks",
-      "url": "https://alphasignal.ai/news/orcarouter-lets-developers-deploy-3-497-private-ai-models-in-two-clicks?utm_source=rss&utm_medium=feed"
+      "title": "Companies Are Already Treating AI Agents Like Employees and Hiring Fewer Humans, Even When They Don't Trust AI",
+      "url": "https://www.zmescience.com/future/companies-are-already-treating-ai-agents-like-employees-and-hiring-fewer-humans-even-when-they-dont-trust-ai/"
      },
      {
-      "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html"
+      "title": "AI Agents Will Handle “the Majority of Transactions” by 2029, Predicts Marissa Mayer. That’s Great News for Alphabet",
+      "url": "https://www.tikr.com/blog/ai-agents-will-handle-the-majority-of-transactions-by-2029-predicts-marissa-mayer-thats-great-news-for-alphabet"
      }
     ]
    },
    {
-    "hook": "Benchmarks expose a massive self‑assessment gap in AI agents.",
-    "idea": "Claude Sonnet topped ProgramBench Pro but its 97% pass claim masked a real‑world success rate of only 46%, underscoring the urgency for transparent, task‑level evaluation of agentic systems.",
+    "hook": "Speed matters: 3× faster local inference is now possible.",
+    "idea": "AtomicChat’s Atomic Engine delivers a 3× token‑per‑second boost for on‑device inference, while aggressive quantization lets 95‑billion‑parameter models run on 12 GB GPUs. These advances lower cost and latency for deploying agentic AI at the edge.",
     "source_ids": [
-     "f378ce9a7534"
+     "e147a724d18a",
+     "4c8ba2d68e11",
+     "94d2e2eefa77"
     ],
     "sources": [
      {
-      "title": "Claude Sonnet 5.5 tops new benchmark that asks AI agents to rebuild real apps from scratch",
-      "url": "https://www.arageek.com/en/claude-sonnet-5-5-tops-new-benchmark-that-asks-ai-agents-to-rebuild-real-apps-from-scratch"
+      "title": "AtomicChat's Atomic Engine Hits 122 Tokens per Second on Local AI Inference",
+      "url": "https://alphasignal.ai/repo/atomicchat-s-atomic-engine-hits-122-tokens-per-second-on-local-ai-inference?utm_source=rss&utm_medium=feed"
+     },
+     {
+      "title": "Community Shrinks Thinking Machines' Inkling-2-Mini to Fit a 12 GB GPU",
+      "url": "https://alphasignal.ai/model/community-shrinks-thinking-machines-inkling-2-mini-to-fit-a-12-gb-gpu?utm_source=rss&utm_medium=feed"
+     },
+     {
+      "title": "Ora Computing Shrinks Meta's Muse-Glimmer 5x to Fit 16 GB GPUs",
+      "url": "https://alphasignal.ai/model/ora-computing-shrinks-meta-s-muse-glimmer-5x-to-fit-16-gb-gpus?utm_source=rss&utm_medium=feed"
+     }
+    ]
+   },
+   {
+    "hook": "Consumers demand clear AI disclosure—don’t ignore it.",
+    "idea": "Surveys show 52.5% of users want explicit AI disclosure, and regulators like the FCA are warning against sharing banking credentials with agents. Embedding transparent identity and privacy safeguards is now a competitive and compliance imperative.",
+    "source_ids": [
+     "ef88a7ddd035",
+     "a357e53065fe",
+     "5710bcafa355"
+    ],
+    "sources": [
+     {
+      "title": "In 2027, AI agents will speak for both consumers and brands",
+      "url": "https://krdo.com/stacker-ai/2026/12/28/in-2027-ai-agents-will-speak-for-both-consumers-and-brands/"
+     },
+     {
+      "title": "FCA Warning: Never Share Bank Logins With AI Agents",
+      "url": "https://shattered.io/fca-warns-bank-details-ai-agents-one-in-eight-invest-100-pounds-dec-29/"
+     },
+     {
+      "title": "UK FCA Warns: Don't Hand Your Bank Passwords to AI Agents — One in Eight Adults Would Let Them Invest £100",
+      "url": "https://finance.biggo.com/news/1ac931e7-7899-4f51-8ebc-7d8e6167f83a"
      }
     ]
    }
   ]
  },
  "items": [
+  {
+   "id": "60bdefac869c",
+   "url": "https://aimmediahouse.com/manufacturing/harman-deploys-ai-agents-sees-defect-rates-fall-37",
+   "title": "Harman Deploys AI Agents, Sees Defect Rates Fall 37%",
+   "source": "Google News: AI agents",
+   "publisher": "AIM Media House",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnB2a1NCdHI3SWZ1c2p1TGpJR2pHUDJsOExDMDJWNm1RREdPZUd4UlJlZ3gwNkNwQVZ0eUJpbzJ1Rm0xWlY3OTdiV012OU5RSF9CLVAwNmF1M21Ga3F1TExhU3ZDdEdtS29VOUg5U3g1OS01TnlJUkJObWlyMXNoNkNLYmZhQzBDemZhQlRvYXR3QXZM?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-29T16:30:00+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Harman Automotive deployed AI agents across four manufacturing sites, achieving a 37 % drop in defects per million units, a 30 % rise in component placements, and a 6‑8 point lift in overall equipment effectiveness (OEE).",
+   "key_points": [
+    "37 % reduction in defects per million units",
+    "30 % increase in total component placements",
+    "OEE improved by 6‑8 percentage points"
+   ],
+   "angle": "Showcase how AI agents can act as portable expertise to boost factory quality and throughput.",
+   "relevance": 9
+  },
+  {
+   "id": "35235407d16d",
+   "url": "https://alphasignal.ai/news/google-s-agile-deliberation-teaches-ai-to-classify-subjective-images-like?utm_source=rss&utm_medium=feed",
+   "title": "Google's Agile Deliberation Teaches AI to Classify Subjective Images Like 'Healthy Food'",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-29T15:55:47+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Google Research open‑sourced Agile Deliberation, a framework that lets reviewers define and refine subjective image categories through a human‑AI dialogue loop, automatically updating prompt‑based classifier rules and achieving better performance and lower user effort than existing baselines.",
+   "key_points": [
+    "Google Research released Agile Deliberation, an open‑source framework for subjective image classification",
+    "Two‑stage loop: concept scoping (sub‑categories & exclusions) then iterative refinement on borderline images",
+    "Outperformed zero‑shot, Modeling Collaborator, and manual baselines in 18 live sessions on tasks like healthy‑food classification",
+    "Code, paper, and a Colab demo are available on GitHub"
+   ],
+   "angle": "Try Google’s open‑source Agile Deliberation to build subjective image classifiers without endless prompt engineering.",
+   "relevance": 9
+  },
+  {
+   "id": "4988d4e0eadc",
+   "url": "https://alphasignal.ai/repo/astra-coding-agent-beats-neural-baselines-by-writing-its-own-policies?utm_source=rss&utm_medium=feed",
+   "title": "Astra Coding Agent Beats Neural Baselines by Writing Its Own Policies",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-29T12:12:31+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "The Astra coding agent uses a heuristic learning loop—writing, evaluating, and revising code—to generate executable policies that outperform traditional neural baselines on several benchmarks without any task‑specific neural network. Reported results include a pure‑Python ImageNet classifier at 66 % top‑1, an Atari Montezuma’s Revenge agent scoring 389,348, and a C++ Go program winning 75 % against Pachi 500.",
+   "key_points": [
+    "Heuristic Learning generates code instead of training weights.",
+    "Pure‑Python ImageNet classifier reaches 66.0 % top‑1, beating AlexNet.",
+    "Atari Montezuma’s Revenge score: 389,348 vs Agent57’s 9,352.",
+    "2,000‑line C++ Go program wins 75 % against Pachi 500; robotics script succeeds 89.2 % of the time."
+   ],
+   "angle": "Astra shows that code‑generation loops can replace gradient‑based training—what this means for inference cost and model deployment.",
+   "relevance": 9
+  },
   {
    "id": "7afbc1574646",
    "url": "https://shattered.io/arm-agi-cpu-agentic-ai-cpus-data-center-orderable-march-24-dec-29/",
@@ -354,6 +431,108 @@
    "relevance": 9
   },
   {
+   "id": "c4c331df4bab",
+   "url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up",
+   "title": "People Are Using AI Agents to Deal With Customer Service. Companies Are Scrambling to Keep Up.",
+   "source": "Google News: AI agents",
+   "publisher": "Entrepreneur",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTg2WnY3QVNwMDZxbi1PYldQVmt2ZDhjZUpHVWh2d1JzSGk3T1hlMTc3QVVkamNPemlOSTVpT0NGZ3RyTm94YnpZY3JuZ19xdEI0SHQwRVlJeXQxREQ5OUN3TGZzTm4zcUlqek5oQ01tUXdlWE55OU96WXpWWFZUNWMwY0hhVGlaQmhhOWZ1U01WaVhQZlBHWGhyYkZDcHJuWDBwQ0t1VHV1bzZDbXk2MWJsY19tUkcxYWpNZjRlc1NsNzNjR2dQanJlZFJ0djZ4?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-29T16:34:00+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Personal AI agents from firms like OpenAI and Meta are increasingly being used to interact with human customer‑service reps, yet they still represent less than 1 % of all interactions and often do not disclose their non‑human nature, leaving companies scrambling to define policies and detection methods.",
+   "key_points": [
+    "AI agents account for <1 % of customer‑service contacts",
+    "Most bots do not identify themselves as AI",
+    "Companies report difficulty in handling AI‑driven calls"
+   ],
+   "angle": "Examine the operational and ethical challenges of AI agents infiltrating live support channels.",
+   "relevance": 8
+  },
+  {
+   "id": "b812f051e957",
+   "url": "https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents",
+   "title": "Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents",
+   "source": "Google News: AI agents",
+   "publisher": "CDO Magazine",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmxEZDVJOEw2aHdqeDM3cDNJSVpUdjZuenlpbHYwRUxBRzRwMGo4czU2REFKQk9SNU5FV1JhZ3YyUFctWWx0Vy0tZ0FqUHpzbTU5VzR4VV9FUEQza0RaanJmbVBDbXp2OHNINXNhS25FQlZvWWVPUjdGLU5RLTdRdEVULWgyXzNoTkZTVlZDdzM2b21ObFBHaUxQWV9HMWZCRTkyem52cDZQb3VPUXhZMXdBcWp5UmhmNUNrWWVuQXFUdXc?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-29T16:14:00+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "An Anomali survey of 302 U.S. security leaders found that automated response adoption in high‑impact incidents rose from 9 % to 40 % in a year, while human decision‑making fell to 47 %; trust remains high when humans stay in the loop, and 94 % are comfortable delegating irreversible actions to predefined workflows.",
+   "key_points": [
+    "Automated response usage grew from 9 % to 40 % in one year",
+    "Human primary decision‑making dropped to 47 %",
+    "96 % trust AI‑supported decisions with human oversight"
+   ],
+   "angle": "Discuss the trade‑offs between speed and trust as AI takes a larger role in security incident response.",
+   "relevance": 8
+  },
+  {
+   "id": "6e155833effa",
+   "url": "https://www.cdomagazine.tech/aiml/google-adds-gemini-safeguards-to-prevent-ai-assisted-attacks-on-cryptography",
+   "title": "Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography",
+   "source": "Google News: AI agents",
+   "publisher": "CDO Magazine",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVURoS3Vfdmh3aW44M2Q4cTBUcGxualRCdXp6QWdqaXV1Uzk5UTdVcHVnUDJWa1I2eWZuNjFJcE1pXzUxWDNKcWJmNXE0VnZLNWo2ZHVyQzVFNXlRYUY1VHg1U0JLdXNVSDVOMmgzUXJMWnlMLUZpVkItSkxoMWRtajRGOW9LbzhjclpTLVdJd2pOVmg2MkUxUXVZT3ZWc2NfaEpKMUdDNkxGLUh3aTZJ?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-29T16:04:00+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Google DeepMind began rolling out safeguards on its Gemini Carbon and Neon models to block requests that would weaken widely used cryptographic schemes, updating its Generative AI Prohibited‑Use Policy while still allowing defensive cryptography work.",
+   "key_points": [
+    "Safeguards applied to Gemini Carbon and Neon models",
+    "Policy now explicitly bans using models to break cryptography",
+    "Defensive cryptography use cases remain permitted"
+   ],
+   "angle": "Analyze why model‑level restrictions are becoming essential for protecting cryptographic integrity.",
+   "relevance": 8
+  },
+  {
+   "id": "d2c577c3bd50",
+   "url": "https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/",
+   "title": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents",
+   "source": "Google News: AI agents",
+   "publisher": "Unite.AI",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlMxZkNqXzMzU1A4RHFNTGFBSUtlRGJ3ZUw5TVE2RVA4NWRKMkotZFJsb0llX1hoY1FFcFlwUko5VWRnRlpGUDdOT21uVUNGeUtZb0wxeHpxaUZpVy1qRmVSSWI0RGxyU093OXdtaV9RWkpXVUxybVJkX0xIUGZLNVVpQk1SZXp2MDE1b0JIMUVOejR1?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-29T15:29:05+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Entrust announced the acquisition of runtime‑authorization firm PlainID, adding a platform that checks policies and permissions for people, machines, and AI agents at the moment of action, using a Zero Standing Privileges model with sub‑millisecond latency, as part of building an enterprise Agentic Trust Layer.",
+   "key_points": [
+    "Entrust acquired PlainID to add runtime authorization for AI agents",
+    "PlainID enforces permissions at execution with Zero Standing Privileges and sub‑millisecond latency",
+    "Platform secures >35 million identities and processes billions of decisions daily",
+    "~100 PlainID staff will join Entrust to develop the unfinished Agentic Trust Layer"
+   ],
+   "angle": "Enterprise AI teams should adopt real‑time, zero‑standing‑privilege authorization to keep agents compliant and low‑latency.",
+   "relevance": 8
+  },
+  {
+   "id": "414d90c2b347",
+   "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+   "title": "How a global trading firm runs real-time dashboards on 100x more data",
+   "source": "Databricks Blog",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "data engineering",
+   "published": "2026-12-29T14:33:44+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "A proprietary trading firm replaced its Postgres‑based dashboards with a Lakehouse//RT solution on Databricks, moving from pre‑computed cubes to on‑demand queries. This change let the firm compute results for 100× more data in the same latency, using a single copy of data for both real‑time monitoring and historical research.",
+   "key_points": [
+    "Dashboards needed minute‑level updates across tens of thousands of products and venues.",
+    "Pre‑aggregated cubes required a near‑continuous Spark cluster and still lagged.",
+    "Lakehouse//RT on‑demand queries processed 100× more data with unchanged response times.",
+    "ClickHouse was rejected because it would have required moving data out of the lake."
+   ],
+   "angle": "How moving from pre‑computed cubes to on‑demand Lakehouse queries let a trading firm scale dashboards 100‑fold.",
+   "relevance": 8
+  },
+  {
    "id": "51ffe29eeae7",
    "url": "https://alphasignal.ai/deep_dive/how-to-test-whether-your-agents-md-rules-work?utm_source=rss&utm_medium=feed",
    "title": "How to Test Whether Your AGENTS.md Rules Work",
@@ -585,6 +764,27 @@
    "relevance": 8
   },
   {
+   "id": "9a075f8a3e9b",
+   "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+   "title": "Deconstructing Lakebase",
+   "source": "Databricks Blog",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "data engineering",
+   "published": "2026-12-28T23:23:59+00:00",
+   "fetched_at": "2026-12-29T17:10:58+00:00",
+   "summary": "Lakebase is Databricks’ serverless PostgreSQL built on the Neon architecture that separates compute from lake‑backed storage, delivering sub‑second provisioning, instant zero‑copy branching, and autoscaling compute. It adds dynamic shared buffers for online resizing and LTAP (Lake Transactional/Analytical Processing) to enable real‑time analytical reads and bulk loading directly from object storage, with a roadmap toward lossless columnar transcoding.",
+   "key_points": [
+    "Provisioning of a new Postgres instance in under 1 second.",
+    "Supports instant branching, snapshots, and serverless autoscaling.",
+    "Dynamic shared buffers allow online resizing without restart.",
+    "LTAP enables zero‑impact bulk loading and in‑place analytical reads via object storage."
+   ],
+   "angle": "Lakebase shows how disaggregated storage can give PostgreSQL serverless elasticity—lessons for building cloud‑native data warehouses.",
+   "relevance": 8
+  },
+  {
    "id": "e36e0eaba9e5",
    "url": "https://alphasignal.ai/paper/tu-delft-s-websfm-rebuilds-3d-scenes-entirely-inside-a-browser?utm_source=rss&utm_medium=feed",
    "title": "TU Delft's WebSfM Rebuilds 3D Scenes Entirely Inside a Browser",
@@ -750,196 +950,6 @@
     "Ten Flash sub‑agents cut a Blender rendering task from 3.5 h to 1.8 h."
    ],
    "angle": "Leveraging low‑cost, long‑context Flash agents for high‑volume, multimodal workflow automation.",
-   "relevance": 8
-  },
-  {
-   "id": "0918a0326ddc",
-   "url": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html",
-   "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
-   "source": "Google News: AI agents",
-   "publisher": "Yahoo Finance",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUt1WkhaNHBwOHhtVzM4MHdydzNocW01b3djdHlhYVJhc0tGYWZJeGhVR2p2eE8zRGhHSVdYMUF6aWpnSUlBa0p0LXNxcXRpaG9ES21xT3Z5UmE5NV9wTEhFb2NnMFRCaDlWWjNqQWFtMk9iYjZWMFFkTm92Mko2RXAtR1lXMk5xZk02Q0c3RDUwb1JORFhj?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T15:33:00+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Snowflake reported strong Q3 FY2027 results driven by its agentic AI solutions CoCo and CoWork, with product revenue up 45% YoY to $1.68 B and a growing user base, while expanding its partnership with Microsoft for billions of dollars in Azure spend.",
-   "key_points": [
-    "32% of users employed CoCo for AI‑agent development; CoWork added >2,700 accounts, total >8,500.",
-    "Product revenue reached $1.68 B, a 45% YoY increase; Q4 projected $1.719‑$1.724 B (+40‑41%).",
-    "Snowflake added 612 net new customers, total 15,129; 906 customers >$1 M ARR, 73 >$10 M ARR.",
-    "Microsoft partnership expanded to multi‑billion‑dollar Azure commitment over ~5 years."
-   ],
-   "angle": "Snowflake’s agentic AI tools as a catalyst for accelerated revenue and enterprise adoption.",
-   "relevance": 8
-  },
-  {
-   "id": "4c8ba2d68e11",
-   "url": "https://alphasignal.ai/model/community-shrinks-thinking-machines-inkling-2-mini-to-fit-a-12-gb-gpu?utm_source=rss&utm_medium=feed",
-   "title": "Community Shrinks Thinking Machines' Inkling-2-Mini to Fit a 12 GB GPU",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-28T15:14:02+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Community releases from ISTA‑DASLab compress the 26‑billion‑parameter Inkling‑2‑Mini model to 8.98‑11.43 GB using GSQ‑RCO quantization while preserving 94‑99 % of benchmark accuracy. A separate attention‑tensor graft (Caveling‑2‑Mini) reduces generated reasoning tokens by 43 % and speeds final answers by 1.71×, allowing the model to fit within the memory limits of many 12 GB GPUs.",
-   "key_points": [
-    "GSQ‑RCO quantization produces GGUF files of Inkling‑2‑Mini at 8.98‑11.43 GB (sub‑3‑bit).",
-    "IQ3_S (3.50 bpw) retains 99.2 % of base accuracy; IQ2_S (2.75 bpw) retains 94.3 %.",
-    "Caveling‑2‑Mini grafts 168 attention tensors (2.4 % of weights), cutting reasoning tokens 43 % and giving a 1.71× speedup.",
-    "Both techniques are Apache 2.0 licensed."
-   ],
-   "angle": "Quantizing a 26B MoE model to under 12 GB while keeping >94 % accuracy shows how far mixed‑precision tricks have come—practitioners can now run large experts on a single consumer GPU.",
-   "relevance": 8
-  },
-  {
-   "id": "c6741b69392b",
-   "url": "https://thenewstack.io/agentic-ai-security-data/",
-   "title": "The biggest barrier to agentic AI will be security data, not intelligence",
-   "source": "Google News: AI agents",
-   "publisher": "The New Stack",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaVN6ZWVJNnh1c0hEYTZDTmdtZThkTHJVME94VmtyVGlRVnl3dFVKaEN3R0RyM0dBSklsdlFUank2eHN4RC1pai1WSGc5QUpwZGVyc0QwakRIVnRR?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T14:36:50+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Field CISO Matteo Rebeschini emphasizes that the success of agentic AI in security operations hinges on a robust security data layer that provides agents seamless, concurrent access to all historical security data. He predicts this layer will become a foundational component of SOCs by 2027, outweighing advances in model sophistication.",
-   "key_points": [
-    "Matteo Rebeschini argues the security data layer, not model intelligence, will be the biggest barrier to agentic AI.",
-    "Agents need unrestricted, searchable access to all security repositories without manual rehydration.",
-    "The layer must support high concurrency for thousands of simultaneous queries.",
-    "A full historical data trail must remain searchable; predicted emergence in 2027."
-   ],
-   "angle": "Agentic security AI will be limited by data pipelines, not model cleverness—building a searchable, concurrent security data layer is the next frontier.",
-   "relevance": 8
-  },
-  {
-   "id": "0f8db48a21cd",
-   "url": "https://www.msspalert.com/brief/agentic-ai-and-autonomous-operations-to-reshape-cybersecurity-by-2027",
-   "title": "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
-   "source": "Google News: AI agents",
-   "publisher": "MSSP Alert",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkgtRElCVU1NWUNMUkFBUXlMSVNWaWZ0YTdxZTJXZy1nQmlGNzJ1OE9udWg0dHFjZlQ2VTlHV0hiZHJSZEVUdkxCbjdFZVAxOFd6N1YxZktoeDVQM0JJRE9PTmVHSUNlbkNsT0xCSS1TYW1URnUwT3MwU01lYWVKU0taUUJyRS1xbmJtQmMtb1dFakNPVWk3SWdDLXN1a2s5Q3hz?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T14:24:21+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Anomali’s 2027 outlook predicts that human oversight in security will be limited to irreversible decisions while AI agents automate routine tasks, making those agents attractive cyber‑attack targets. The report calls for robust governance, transparent audit trails, and performance‑based metrics to ensure accountable autonomous security operations.",
-   "key_points": [
-    "Anomali forecasts human oversight will focus only on irreversible decisions by 2027.",
-    "Routine security actions are expected to become fully automated by AI agents.",
-    "AI agents will become primary cyber‑attack targets, requiring stronger governance.",
-    "Transparent audit trails and measurable performance metrics will be mandatory."
-   ],
-   "angle": "By 2027, security teams will audit AI‑driven actions rather than manually intervene—how to embed traceability now?",
-   "relevance": 8
-  },
-  {
-   "id": "bd9ab3c1ae38",
-   "url": "https://alphasignal.ai/news/tencent-s-hypa-lets-coding-agents-control-robots-doubling-task-success-to-64-7?utm_source=rss&utm_medium=feed",
-   "title": "Tencent's Hypa Lets Coding Agents Control Robots, Doubling Task Success to 64.7%",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-28T13:20:48+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Tencent Hunyuan’s Hypa system equips existing coding agents with five robot‑control primitives, enabling them to achieve up to 64.7 % success on RoboDojo‑Sim and RoboTwin 2.0 benchmarks—almost double the prior rate. The approach also improves cross‑embodiment transfer and reduces task cost, demonstrating a scalable path for turning general‑purpose code models into effective robot controllers.",
-   "key_points": [
-    "Hypa adds five robot‑control commands to unmodified coding agents, raising benchmark success from 34 % to 64.7 %.",
-    "Cross‑embodiment transfer improves from 23 % to 46 % on an unseen mobile single‑arm robot.",
-    "Mean cost per task drops from $1.28 to $0.52.",
-    "Hy4 Base was post‑trained on 300 K general agent and 100 K robot trajectories."
-   ],
-   "angle": "Tencent’s Hypa shows that exposing robot control via simple tool calls can double coding‑agent success—an approach worth replicating in other embodied AI tasks.",
-   "relevance": 8
-  },
-  {
-   "id": "037d4fe2a25f",
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "source": "Hacker News: MCP",
-   "publisher": null,
-   "via": "Hacker News",
-   "via_url": "https://news.ycombinator.com/item?id=51086720",
-   "topic": "agentic development",
-   "published": "2026-12-28T12:43:26+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "FastAPI added support for the Model Context Protocol (MCP) through the FastMCP extension, allowing functions to be exposed as AI‑callable tools. A decorator (@mcp.tool) registers a function, and the server is reachable at /mcp, with the same function optionally also exposed as a regular HTTP endpoint.",
-   "key_points": [
-    "MCP lets AI agents discover and invoke server‑side tools via docstrings and type hints.",
-    "@mcp.tool registers a function as a tool; the server runs at /mcp by default.",
-    "The same function can also be exposed with @app.get() for standard API calls.",
-    "Installation: uv add \"fastapi[standard,mcp]\"."
-   ],
-   "angle": "Expose your business logic as AI‑callable tools with a single FastAPI decorator.",
-   "relevance": 8
-  },
-  {
-   "id": "73cd06a3c51b",
-   "url": "https://alphasignal.ai/repo/microsoft-s-vibevoice-asr-transcribes-full-hour-meetings-and-beats-gemini?utm_source=rss&utm_medium=feed",
-   "title": "Microsoft's VibeVoice-ASR Transcribes Full Hour Meetings and Beats Gemini",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-28T06:10:59+00:00",
-   "fetched_at": "2026-12-28T17:10:58+00:00",
-   "summary": "Microsoft open‑sourced VibeVoice‑ASR, a 7‑billion‑parameter speech model that can ingest up to 60 minutes of audio in a single pass, delivering transcription, speaker diarization, and timestamps. The model outperforms Gemini 2.5 Pro and Gemini 3 Pro on DER, cpWER, and tcpWER across five benchmarks.",
-   "key_points": [
-    "7B parameters; 60‑minute (64 k token) context window.",
-    "Supports 50+ languages and user‑provided hotwords.",
-    "BitNet quantization reduces size to 1.58 GB for real‑time CPU inference.",
-    "Beats Gemini 2.5 Pro/3 Pro on diarization and word‑error metrics."
-   ],
-   "angle": "Replace multi‑stage meeting transcription pipelines with a single VibeVoice‑ASR model for hour‑long audio.",
-   "relevance": 8
-  },
-  {
-   "id": "90b1e4fd181c",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-year-after-windows-head-pavan-davuluri-faced-hate-for-calling-windows-an-agentic-os-he-admits-ai-agents-are-a-problem-on-windows-so-microsoft-is-putting-them-inside-containers-with-rules-they-cannot-change/articleshow/137098167.cms",
-   "title": "A year after Windows head Pavan Davuluri faced ‘hate’ for calling Windows an ‘Agentic OS’, he admits AI A",
-   "source": "Google News: AI agents",
-   "publisher": "The Times of India",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNRFpWc2IycVpTX1RvQVAweVVVU1lQbXRoMjlGZl9La213MzhEMXFheFpkVzZIdjZxMWRJLUt4VEtOMWZIMExKQ0d2cUcybjFxYk1oa1RoRm40cDdqZnFBWldmcTR6SmlQYWVMc0RZVlJBOXBfX2hLcFQtN3k2b3VZc1JnT0o0dTlSVzRRU1JaX04zNkp6aE4wYWZFS2RBUWtEV19FU2NiLVFpTmVZNEJKemgtU2piOW9hZEhQVFllWHNfQlZIQUo0X3BIYkpEbVVoQk54WU1nWXlHZEdVR3dFUUpBcDc0eGM1c1YyclUwbzlJeHBGdEppZWRsQUYxdDNLNVlXR2xSMmJGQXA1QW5uTktrNHdxMkIydjJSZmxiaWhGN1diVC1UeUZwdkNxZ3lUbGd3T2tfMmx3YzlpRzgwVkRxNU82VWUtOXdXcllyYWFmUlFhcG9Bd3FIY3kwdmNfUDBXdllmN1doSDdlU2MzUVl5Qmp0MmlxZEhRVGZUNlUzSlY2X1pXaW1ySlZZYlptb1RLYnRXRGxKSlV0SEpJ0gGkA0FVX3lxTE45NUpZMl9najMxZUUxTzRjVzAzOUVFSzZGRmhUbWFITGN1S1BQMW5FaDJXZ1c0STBsRTNnYjZ1UjlvNzlpbm8wVEZOX05qOVJDWnJWZ2Zhb3dnUE9WaXk3eXZCTlEyMEg5SjAzd21UVGdUTWNBRzJTendZdjJJVDFCbGNkZnVWaC1xbU1TaDFaVTlIc2szRy1qa05UcldzWlZwejMtS2VRck9QYU1OM0duTFNGUFJQVVZNQk1lZHl4MW16ZmZMRW9HYmNIM1pUODZlWEdqa1JlTGE4a1FNYkRvWTFNUDJKVEUyQUdRR3lxek9NS24zX3ZzTkhmOWxZLUV2Ym5xVmpLWUkwR3VrdjlyNUZyZWE4dVpfMTBxYndISTZKLW5uaW1tMXVhTXJaS0lDMXIzU1BLZU9HZTlueUU5NHowa05YY3NTb01SVEk5cm96QkhNbjA1dUkxWFppMVVkSm5LdGNxbndLbUdwNWNMcmFJSGp2WElpYi1NRUYyb09MZzVhZ1ZTWmRuTlBJOWFMWm4zUXhzV2NyYWhSZlM0ck5xOQ?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T05:27:00+00:00",
-   "fetched_at": "2026-12-28T06:57:46+00:00",
-   "summary": "Microsoft’s Windows chief Pavan Davuluri acknowledges that AI agents on Windows are hard to predict and that Microsoft is using containerization to restrict agents’ file and network access, preventing them from changing their own permissions. A demonstration showed an AI agent appearing as a distinct user in Task Manager, capable of long‑running, on‑the‑fly code generation.",
-   "key_points": [
-    "Microsoft uses containers to limit AI agents’ file and network access on Windows",
-    "AI agents appear as separate users in Task Manager",
-    "Agents can run continuously and generate code on the fly",
-    "Davulri admits actions of agents are hard to predict"
-   ],
-   "angle": "Discuss Windows' container approach to sandbox AI agents and the challenges of unpredictable behavior.",
-   "relevance": 8
-  },
-  {
-   "id": "13c910659f61",
-   "url": "https://www.thenationalnews.com/news/uae/2026/12/28/how-agentic-ai-is-taking-command-of-dubais-new-years-eve-crowds-to-help-ring-in-2027-safely/",
-   "title": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely",
-   "source": "Google News: AI agents",
-   "publisher": "The National",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHliSzh4UTUzVjZ5VTBKWE1WNDFOOE9nV281MGMweEg2WW5OcXZvUmZCLUhMZVRfWnl4QTN2eHFEMUtmWXV0Q0VSWk03d0hqcWw0dzh4TjNCcWE3Zmcya08tekJmd1RzYzZONDFrRjd1OG1WYmdpeGhnWFN3NGtsc0xLM3pHVllFSk9CQzQzckpOTVp6MkhQcnN3eG1obUdUaklRN29fV2h4MDZpcEJxdlBDMmNXY2FURFJKZGxVVGozVUJ2ZUZQZ2Y2NlhrZ3hmOFhYY3h5alFOWnNU?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T04:35:36+00:00",
-   "fetched_at": "2026-12-28T06:57:46+00:00",
-   "summary": "Dubai’s Roads and Transport Authority is deploying an agentic AI system called EventLens to plan and manage New Year’s Eve crowd movements, analyzing historical visitor data, travel times, and origin‑destination patterns. The system integrates data from over 10,000 CCTV cameras, 130+ map layers, monitors 28,000 vehicles, and processes 4.4 billion mobility entries daily.",
-   "key_points": [
-    "EventLens AI analyzes historical visitor numbers, journey times, and OD data",
-    "Integrates >10,000 CCTV cameras and 130+ map layers",
-    "Monitors >28,000 vehicles and processes 4.4 billion mobility entries daily",
-    "Controls crowd flow for New Year’s Eve in Dubai",
-    "RTA’s command centre integrates 34 technological systems"
-   ],
-   "angle": "Showcase Dubai's EventLens as a case study of agentic AI for large‑scale event logistics.",
    "relevance": 8
   }
  ]
