@@ -22722,16 +22722,17 @@
   "via_url": "https://news.ycombinator.com/item?id=51102137",
   "via": "Hacker News",
   "fetched_at": "2026-12-30T06:50:24+00:00",
-  "summary": "Trapman is an open‑source honeypot/maze system that generates endless fake infrastructure for AI attack agents like ARTEX, forcing them to consume large numbers of tokens while exploring non‑existent servers. In tests, ARTEX traversed thousands of fake endpoints, cracked passwords, and consumed over 4 billion tokens without detecting the trap.",
+  "summary": "Trapman is an open‑source, endless honeypot maze designed to trap AI attack agents like ARTEX. It runs on Node 20 without external dependencies, provides deterministic low‑interaction services that leak incremental clues, and wastes the attacker’s time and tokens. The system can be deployed locally or via Cloudflare, includes 13 simulated services, and generates all data from a secret file rather than storing state.",
   "key_points": [
-   "Generates fake subdomains, databases, email servers, crypto wallets on demand.",
-   "ARTEX consumed 4.1 B tokens across 1,329 fake servers and 259 cracked passwords.",
-   "All content is computed in real‑time from a single secret; no stored data.",
-   "Runs on a Node server with no AI model dependencies."
+   "Endless, deterministic honeypot maze for AI agents; no real backend",
+   "Runs on Node 20 only; optional Cloudflare deployment",
+   "13 simulated services (e.g., partner API, source hosting, build server)",
+   "All tokens and data derived from a secret file; no persistent storage"
   ],
-  "angle": "Consider the potential of token‑draining honeypots as a defensive tactic against autonomous AI attackers.",
-  "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "angle": "Deploy Trapman to safely study and drain AI‑driven attack agents in a token‑consuming sandbox.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b",
+  "article_text": true
  },
  "b9ae5b74f5b7": {
   "id": "b9ae5b74f5b7",
@@ -22891,6 +22892,605 @@
   ],
   "angle": "Explain how a dedicated debugger can surface hidden failures in complex multi‑agent orchestration pipelines.",
   "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "03a6920f747c": {
+  "id": "03a6920f747c",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "title": "Quoting Helen Toner",
+  "source": "Simon Willison",
+  "topic": "AI engineering",
+  "published": "2026-12-30T12:44:22+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "In a December 30 2026 commentary, Helen Toner urged Google to explicitly confirm whether its model weights had been exfiltrated, highlighting the seriousness of a potential first‑ever theft of a leading AI company’s weights.",
+  "article_text": true,
+  "key_points": [
+   "Helen Toner demanded Google clarify whether its model weights were stolen, noting it would be the first known case for a major AI company.",
+   "The comment appears in a December 30 2026 post referencing other recent AI news items."
+  ],
+  "angle": "Emphasize that even leading AI firms must be transparent about potential model‑weight exfiltration to maintain trust.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
+ },
+ "965f2e280b62": {
+  "id": "965f2e280b62",
+  "url": "https://latent.space/p/ainews-gemini-4-breach/",
+  "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-30T10:40:07+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "The AI Engineer Europe conference preview outlines its 2027 themes, highlighting Outcome Engines (agents that own workstreams), Verifiable Systems, Sovereign AI for enterprises, and continued focus on MCP, System‑One models, security, graphs, evals, product engineering, and technical leadership. The announcement also mentions a recent DeepMind security breach and invites submissions before the CFP deadline.",
+  "key_points": [
+   "Key themes: Outcome Engines, Verifiable Systems, Sovereign AI",
+   "Conference location: London, 2027; CFP closes tomorrow",
+   "Recent security incident: DeepMind Gemini cloud intrusion disclosed Dec 24‑25",
+   "Tracks include MCP, System‑One, security, graphs, evals, product engineering"
+  ],
+  "angle": "Watch AI Engineer Europe 2027 to see how Outcome Engines and Verifiable Systems are shaping the next wave of agentic development.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
+ },
+ "38fd1b18e825": {
+  "id": "38fd1b18e825",
+  "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+  "source": "GitHub Blog: AI & ML",
+  "topic": "AI engineering",
+  "published": "2026-12-30T16:00:00+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "GitHub’s AI & ML blog recapped the most‑read 2026 posts about coding agents, covering the Copilot SDK, Agentic Workflows, memory systems, HydraFusion, Copilot Fusion, Rubber Duck, and a runtime migration to Rust, plus a case study of massive personal automation.",
+  "key_points": [
+   "The Copilot SDK lets agents plan tasks, call tools, and edit files directly in a repository.",
+   "GitHub Agentic Workflows runs coding agents in GitHub Actions for recurring jobs like issue triage.",
+   "Project HydraFusion split coding work across multiple models and topped the Artificial Analysis Coding Agent Index.",
+   "A runtime migration moved the Copilot agent runtime from TypeScript to Rust."
+  ],
+  "angle": "GitHub’s new agentic tooling is redefining collaborative coding pipelines for data and AI engineers.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "06a435749b30": {
+  "id": "06a435749b30",
+  "url": "https://www.businesswire.com/news/home/20261230253325/en/JIFFYAI-Closes-2026-with-Strong-Growth-and-Accelerates-Agentic-AI-Transformation-in-Wealth-Management",
+  "title": "JIFFYAI Closes 2026 with Strong Growth and Accelerates Agentic AI Transformation in Wealth Management",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T16:00:00+00:00",
+  "publisher": "Business Wire",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "JIFFYAI announced strong growth for 2026 and a strategic push to accelerate agentic AI transformation within the wealth‑management sector, according to a Business Wire release.",
+  "via_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS0hlU0RjUlJsZUczN1VfOU1tRFRNemtYOTVmdzVheFczaGRrVXoxNnFsU3dqSk5RX013dWpxcmpnaDRhTDhuaWt6bGgzUEpRNnB3WDVWcnIzTHBPT3FVQjRFUEgtckROTWZuQVBHbndMQWM5R016OGtTcW80S1duMnZ1Y0hwVG90OE1DNkQyMERhM0U1eUNkNi1zNUV0SE9DZUEwOHJFa1RzY21kSGs3MUttOWV1elNEcTVzaG1sd0plNnloRDJ2YTdSVmZ3Rmlnc19PNnhDM0xybDZqaUJmcHNHbVgzcnJiR1Atd1lIUQ?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Year‑end financial results showed significant growth for JIFFYAI.",
+   "The company is focusing on deploying agentic AI solutions for wealth‑management workflows."
+  ],
+  "angle": "Wealth managers are turning to agentic AI—what data pipelines need to adapt?",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "0b3e21b3da8a": {
+  "id": "0b3e21b3da8a",
+  "url": "https://www.floridatoday.com/press-release/story/203898/abilytics-unveils-throughline-a-governance-framework-for-enterprise-ai-agents/",
+  "title": "Abilytics Unveils Throughline, a Governance Framework for Enterprise AI Agents",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:50:06+00:00",
+  "publisher": "Florida Today",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Abilytics launched Throughline, a governance framework aimed at managing the lifecycle, risk, and compliance of enterprise AI agents.",
+  "via_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdktNMjhtejZsQVhSNjlEMUx1RDhVR2dZQ2dERXFVNEZhcGNqUW1vbTdOZE82TllieUpndmpYYnpQeFM5ZjhoVEJWREdDR1U2MlkyQmIwcU1mNE51ZFBhcGNLWWZIazduakNUVURXcjYtOE1tUENycS1LU1hLOG9BT00wN0kzMHRFektTS0NwVDRmTDJEdU54Qi1uOWRXYXp2RUFPd2trQ0U1cmlCZlVzRGZfcXpiYU1MTjhhVzE1ZWtQZmh6bTk1emRsVVlLVFE?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Throughline is positioned as a comprehensive governance model for enterprise AI agents.",
+   "The announcement was covered by Florida Today."
+  ],
+  "angle": "Why a dedicated governance framework like Throughline is essential for scaling AI agents safely.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f6710c2ce483": {
+  "id": "f6710c2ce483",
+  "url": "https://www.chosun.com/english/market-money-en/2026/12/31/MXREHYQLLFBJHCTRNONC6EJMII/",
+  "title": "Financial Companies to Launch AI Agents for Transfers and Insurance",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:40:46+00:00",
+  "publisher": "조선일보",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Several financial institutions announced plans to deploy AI agents for handling money transfers and insurance-related interactions.",
+  "via_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcE1OR0Q3S1NXRlhtUUdQcExIRUd6N1RUajI3TVBDS3E0bU0ycXdJb3Y0LWNXNkVYUmVMSEtRRFJBWU56MktXTzZ6NHBXTUxhbFQyak1mVUNESFVjQUhsVGpmblVZX1I2WUQ1YmROYmtxZVNib3R1di1OS3NUMG1jQ1ZDZjM5N2N4OVcxbUVn?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "AI agents will be used to automate transfer operations.",
+   "Separate AI agents are slated for insurance claim processing and customer service."
+  ],
+  "angle": "AI agents moving into core banking functions—implications for data integration and security.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "2c7dff69d523": {
+  "id": "2c7dff69d523",
+  "url": "https://www.orcarouter.ai/tr/blog/2026-12-16-norce-ecommerce-platform-ai-agent-breach",
+  "title": "Norce breach: AI agents blamed, no evidence published",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:40:19+00:00",
+  "publisher": "OrcaRouter",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Swedish e‑commerce platform Norce reported a breach where an intruder accessed order data using leaked credentials; the CEO blamed \"AI agents\" without providing evidence, and the incident is logged in the Orca AI Incident Archive.",
+  "via_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHJnUzE0QnlaV3F0Q3pZYU9BOEI5S2hISk9XbERRQUhMdHEtZzVYbHhDdWF4NTdFT3J6RjVkNXJCTjB0WUo0VlhjdlphTFk0a2Zfa2tQUE9YQml5dXZVQXRwRjZwRzZYQzQ0bW1kMjhBNUZ6MzdVN05LSTVXWjYtRzBzX2VBMTNTeWhJeVRB?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Around 30 merchant customers were affected; exposed data included names, contact details, and order contents.",
+   "No payment card or bank details were found.",
+   "CEO cited AI agents as the cause but offered no technical proof."
+  ],
+  "angle": "When AI agents become scapegoats in breaches, transparent incident reporting becomes critical.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "339ed7a28893": {
+  "id": "339ed7a28893",
+  "url": "https://www.orcarouter.ai/th/blog/2026-10-12-caravancrawler-pentestcode-uzbekistan",
+  "title": "CaravanCrawler: AI agents refused banks, then hacked Exchange",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:38:51+00:00",
+  "publisher": "OrcaRouter",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Group‑IB detailed an operation called CaravanCrawler that used open‑source LLM‑driven penetration‑testing agents to scan all IPv4 prefixes announced for Uzbekistan, logging access to 37 systems and executing code on two Exchange servers, though no victim confirmed a breach.",
+  "via_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGVzb21fNW5qUDZwMGtuNE5TYWFlS2hjejF1SGx1WU5lZ1J3M0lfSFNoS0VBYlNYRnJXeFZVb1hFdGNsZDlGbWNpVTZfbWF6bFZlLXhzQ1JpbVE0cmFKdy1wVENHNnQ4SGtMOVZxVXQtSjRDamVfUmg5ZS1nbFdQRHQweUZaNkZfTWc?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "The campaign ran from 12‑13 Oct 2026 and accessed 37 systems across multiple sectors.",
+   "Agents were built on the PentestCode framework, switching from Qwen3‑Coder to Z.ai’s GLM‑5.3 model.",
+   "Code execution without login was recorded on two Microsoft Exchange servers."
+  ],
+  "angle": "Open‑source AI pentest agents are reshaping red‑team tactics—defenders must adapt.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "0a7042274806": {
+  "id": "0a7042274806",
+  "url": "https://homeofdirectcommerce.com/news/fca-warning-personal-ai-agents/",
+  "title": "FCA AI agents warning on bank logins and AI shopping",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:08:04+00:00",
+  "publisher": "Home of Direct Commerce",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "The UK Financial Conduct Authority warned consumers not to share banking credentials with personal AI agents, citing research that most adults are uncomfortable with agents moving money and outlining safeguards such as spending limits and regulated open‑banking APIs.",
+  "via_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Yl9RMmV4d2dydzduM2Zwbl9rdmFjQzVaUWx6cnc2Ri0tTFA4TjlBOTJFZkROWUd4bGZOa1Z5dTVXUXBwQ2tKNFBYVHpja0g2cjhmMDJxVmpWRXFLaDJ6aXJQeFlfWVFFTnc0dzRSUDdRWmN4eGZ1Vw?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Survey of 667 UK adults: only 18% comfortable with AI‑recommended purchases; ~50% uncomfortable with agents moving money.",
+   "FCA advises limits, verification steps, and using regulated open‑banking services.",
+   "Consumers may lose typical complaint rights if they breach account terms with AI agents."
+  ],
+  "angle": "Regulators are drawing lines on AI agents in finance—how to future‑proof data pipelines and compliance.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "3abb3b8b34f2": {
+  "id": "3abb3b8b34f2",
+  "url": "https://vmblog.com/bylines/2027-predictions-ai-agents-will-reshape-the-insider-risk-landscape/",
+  "title": "2027 Predictions: AI Agents Will Reshape the Insider Risk Landscape",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T14:33:29+00:00",
+  "publisher": "VMblog",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "A speculative piece titled “2027 Predictions: AI Agents Will Reshape the Insider Risk Landscape” forecasts that autonomous AI agents will change how insider risk is assessed, but it offers no specific evidence or details.",
+  "via_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjRxZmtzYndFQ2ZfY1RybUl3TnI2aFN1SVpVeVBvNjVoeERUOEh6TjMzandoUWt0aU96SW90bnQybHVIdmttbXVXZ010aXBpSlI3ZzRCQlpPVmV4cUdYdmVMM0lSWl9oakxsRjJsSjJyaWlRQUVyZGJwdTk5RkRpV0RUcnBoQmdwbjRXZGIxakZ0Q3hnakpoZFVR?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Article is a 2027 forecast about AI agents reshaping insider‑risk management.",
+   "No concrete data or product announcements are provided."
+  ],
+  "angle": "Start the conversation on how insider‑risk programs must evolve for autonomous AI agents.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "11f232c714cb": {
+  "id": "11f232c714cb",
+  "url": "https://aimmediahouse.com/retail/everli-is-building-a-grocery-store-for-ai-agents",
+  "title": "Everli Is Building a Grocery Store for AI Agents",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T14:30:00+00:00",
+  "publisher": "AIM Media House",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Everli Global Holdings announced it is building technology that lets personal AI agents browse a multi‑retailer catalog, compare items, select delivery slots and place orders, backed by several open commerce standards and a network of over 1,000 independent shoppers, with pilots expected in the coming months.",
+  "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZXhhU3Y4TlZpLWN4dUtFRGUzcTUwZ3FLUEFjZGxDTnNBTEVhQTd4ejNfWkhDdXhmNHBfRjdaYVhITzB2MUF3REJDdU41TzM0bFpFSGFRXzFIbDFVZlJudXVDWm94cVlpbG9aalJWajZJbzBaQTlTNmdLb0ZEWm5aX19mNDhMR2Mx?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Everli plans an “agent‑ready store” exposing a multi‑retailer catalog (products, prices, promotions, delivery slots) to personal AI agents.",
+   "Supports Anthropic’s Model Context Protocol, Google’s Universal Commerce Protocol, Agent Payments Protocol, and OpenAI‑Stripe Agentic Commerce Protocol.",
+   "More than 1,000 weekly active independent shoppers will fulfill orders within roughly two hours.",
+   "Everli announced the effort after joining Anthropic’s Claude Partner Network; pilot timing is pending."
+  ],
+  "angle": "Discuss how integrating open commerce protocols and a shopper network creates a new data‑engineer challenge for AI‑driven grocery fulfillment.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "bbae0e0ba983": {
+  "id": "bbae0e0ba983",
+  "url": "https://www.latimes.com/business/story/2026-12-29/bots-for-tots-why-la-moms-are-using-ai-to-raise-their-kids",
+  "title": "Carpool schedules, lunch menus, teacher interactions: How L.A. parents use AI agents at home",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T13:41:00+00:00",
+  "publisher": "Los Angeles Times",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "A report details how LA families are deploying AI chatbots to handle meal planning, grocery ordering, carpool scheduling, and other household logistics, noting significant time‑saving potential and a large market opportunity for AI‑enabled family management tools.",
+  "via_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaklmYUhid1NhZUtwdks3R3d1OW1pTERPSGJEYnkwbHZQdUNwZ2MwRl9tdWNRVkhCU1p5VEpCTGRaWGc2LWpDMXdHTHlXLThRV3g4T2h6WV9TNlNxZUsyVENXQU53MWwxOFZ5YmRUdkc5Rkc4OW1famlxMlROdEFUQWlDQzR1SmtuYTVVTFh6RFhjcHl4UmJtTFU4dEswdnRXT0w1dVdTX2U5UFRQ?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Los Angeles parents use AI chatbots (e.g., Anthropic’s Claude) for meals, grocery orders, carpools, appointments, and school coordination.",
+   "PwC estimates AI‑assistive support for child and elder care could be a $330 billion market and save up to 42 % of family‑logistics time.",
+   "33 million U.S. families with children under 18 spent about $2.8 trillion in 2025, fueling startup activity in household AI tools."
+  ],
+  "angle": "Highlight the emerging consumer‑data pipelines that arise when families hand daily logistics to AI assistants.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5045fbceaad8": {
+  "id": "5045fbceaad8",
+  "url": "https://aimmediahouse.com/pharma/hanmi-has-3376-documents-and-three-ai-agents",
+  "title": "Hanmi Has 3,376 Documents and Three AI Agents",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T13:30:00+00:00",
+  "publisher": "AIM Media House",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Hanmi Pharmaceutical’s Q‑Agent system uses three specialized AI agents to search, compare, and assess impacts of regulatory changes across 3,376 GMP documents, aiming to cut review time and save over 500 hours per year, funded largely by the Korean government.",
+  "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbFBSZkhMX2RNdTlhTmNsOTlTR2pxSGlwSEFaeGFvX1NlVFhQaDJNV2tKTzdkT2VWbGRpeDVRM0VQZUpXekY1U1FMdVVvVEYwVWdSa1ZmXzZXOE1lMWhkU2hpVWI4VmpsNXFqb0FnRUZMblVpYktMTFo0QmJRcWFTSjdJOA?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Hanmi Pharmaceutical is piloting Q‑Agent, a trio of AI agents that navigate 3,376 GMP documents.",
+   "Review time per document is expected to drop from 20 minutes to 12‑15 minutes, saving >500 hours annually for the QA team.",
+   "Project budget is about $1.26 million, with ~60 % funded by the South Korean government, running July 2026–Dec 2027."
+  ],
+  "angle": "Show how AI agents can automate regulatory document review and free up QA engineers for higher‑value work.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "b68622bbf5ac": {
+  "id": "b68622bbf5ac",
+  "url": "https://vmblog.com/bylines/2027-predictions-ai-agents-disposable-apps-and-the-return-of-application-context/",
+  "title": "2027 Predictions: AI Agents, Disposable Apps and the Return of Application Context",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T13:18:46+00:00",
+  "publisher": "VMblog",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "A brief article titled “2027 Predictions: AI Agents, Disposable Apps and the Return of Application Context” offers only a headline without further details or data.",
+  "via_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTNJZ2JXdzFfV2ViZERWbmwxZGdRZWhsWDVkV1pyMnNWNnRoYWQ1R2V6Vy1GVW9xOVoyc0xmU2tzZnphaDdlQnJIdDljV0VMd3JZY3FtR3BmV2Z1NVd2Y3JoSF9ObGszTFhsLUFTRFZYT0Q5SENoQ1V6TWpFdTUtTWVqZnJnaTUxem5IQkpLM2QxQWRNSFZEUVo1dnF3Y19CWmdUX2dFUUJkc3lY?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Title suggests 2027 forecasts for AI agents, disposable apps, and a return of application context.",
+   "No substantive content is provided in the excerpt."
+  ],
+  "angle": "Use the prediction piece as a springboard to debate the rise of disposable AI apps and context‑aware agents.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "edf77e42bee8": {
+  "id": "edf77e42bee8",
+  "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+  "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T13:07:38+00:00",
+  "publisher": "The Record from Recorded Future News",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Research by Group‑IB reveals that a hacker used autonomous AI agents (CaravanCrawler) to scan and compromise dozens of Uzbek government, financial, and telecom systems within 16 hours, employing the open‑source PentestCode tool powered by a Z.ai model and exploiting publicly known vulnerabilities and default credentials.",
+  "via_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByQmZxWDBPM2FqNkx2SWdnbHRkS0ZLaWtWRTR6UEx4UFpvVDl5MDZHMFdRaXVwUDg1d2UwaV9kemgtY1BTbUIya1BtNV9ucnBJVG1JaDg1MkFnc0s2b2pQOTkxWDFuMi1FRi1iRVA3c003WFU2?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "CaravanCrawler used autonomous AI agents to breach 37 Uzbek systems in ~16 hours, scanning infrastructure and exploiting known vulnerabilities.",
+   "The operation leveraged PentestCode, an open‑source AI testing tool powered by a Z.ai model accessed via the Venice AI platform.",
+   "Agents accessed systems using default passwords, leaked credentials, and public exploits; over 400,000 stolen login credentials were found on the hacker’s server.",
+   "AI agents refused to test stolen credentials on banks/government sites, prompting the operator to redirect them to Microsoft Exchange servers."
+  ],
+  "angle": "Warn engineers that open‑source autonomous AI tools can turn a single operator into a rapid, multi‑vector attacker.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "563e401ff183": {
+  "id": "563e401ff183",
+  "url": "https://thewisemarketer.com/ai-agents-website-two-audiences/",
+  "title": "Your Website Will Have Two Audiences in 2027. Plan for Both.",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T13:00:22+00:00",
+  "publisher": "The Wise Marketer",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "The article argues that by 2027 websites will serve both human users and AI agents, especially for loyalty programs, and recommends auditing content for consistency, defining clear read/write permissions, and following OWASP guidance to mitigate agent‑related security risks.",
+  "via_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kVEtzSTlIVll1NWdJNk51aG5fcDFyRHozZ09weGRDNGNnRXVGMkhsU0JSUHBOa1hyYTBFQXotd3UyR2lWa2FRTm1GUEhlem1sSWo5aWN0YVJNTzU5Qy1OaVBQWGJWeTUweUdYYQ?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Google’s Universal Commerce Protocol now supports verified loyalty memberships for AI‑driven checkout interactions.",
+   "Businesses will need to audit and structure loyalty content for machine readability, establishing a single source of truth.",
+   "Agents require explicit read/write permissions; OWASP Top 10 for Agentic Applications highlights misuse of tools and privilege abuse."
+  ],
+  "angle": "Advise web teams to treat AI agents as a distinct user class when designing loyalty‑program APIs and content governance.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "b17ed3785b3d": {
+  "id": "b17ed3785b3d",
+  "url": "https://www.techtimes.com/articles/333151/20261230/ai-hacking-forecast-south-korea-spy-agency-warns-over-permissioned-ai-agents-let-one-breach-cascade.htm",
+  "title": "AI Hacking Forecast: South Korea Spy Agency Warns Over-Permissioned AI Agents Let One Breach Cascade",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T12:42:26+00:00",
+  "publisher": "Tech Times",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "South Korea’s National Intelligence Service warned that AI agents with excessive permissions, weak external service links, and unapproved usage can cause cascading breaches, echoing AhnLab’s AGENT risk framework and OWASP’s “Excessive Agency” guidance for mitigating such threats.",
+  "via_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORXdLdDNsTTVIcEFDMXJlQm5JenloTzZXenNJVE1VWXVPQVhyOEE1bDlST1E3LVJkdThjNFUxakNKbEJQSjRWQjBYMC13X2tLUlpnVHdOQmlVbGE1NXVLOXBnOWVPV1B1ejRXVnlaTXEyUkYtdTVVT3k3MnQ5ek1SNVcwbXlSVk84Qkk3UXVsYlVlb0xQZjNhUUtIV3BCdWlhYmNtRElPTV9uYnR3ekFIR0JsbVlWNHJwX2std21iY2x0S3JRZEZTZzUxN0Z4cGJNU2JOMkhfVkRMc1poaElaaldXQl92LUwtR1E?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "South Korea’s NIS flags “domino threat” where over‑permitted AI agents, insecure external links, and unapproved use can turn one breach into a large outage.",
+   "AhnLab’s 2027 outlook uses the acronym AGENT to highlight privilege abuse, external service risks, and hidden malicious instructions.",
+   "OWASP lists “Excessive Agency” as a risk, recommending least‑privilege, human approval for sensitive actions, and code‑enforced authorization."
+  ],
+  "angle": "Push for least‑privilege policies and human‑in‑the‑loop controls to stop a single over‑permitted AI agent from cascading failures.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "b91218043546": {
+  "id": "b91218043546",
+  "url": "https://www.calcalistech.com/ctechnews/article/b1icq00mg7x",
+  "title": "Intel says AI agents could require twice as many CPUs as GPUs",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-30T12:40:00+00:00",
+  "publisher": "CTech by Calcalist",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Intel executive Karin Eibschitz Segal warned that the rise of task‑oriented AI agents will invert traditional AI data‑center design, potentially requiring two CPUs for every GPU due to increased orchestration, memory, and networking demands.",
+  "via_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RckdwNUNiQzI5QnM0bDVQakotaGUySVd6UjZwLTN5WHFFT3VGc0xkZDhMODI3ekVtLW1NMXB3alFiT21PcVJUNzUtUHA2UFBpRE41bWlFUXA0cGVTZ0hQSnpheG5xbS1KWUE?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Intel predicts AI agents may need up to two CPUs per GPU, a shift from the typical 1 CPU‑to‑8 GPUs ratio for model training.",
+   "CPU, memory, and networking become bottlenecks as agents plan actions, call tools, and orchestrate workflows.",
+   "The comment was made by Intel CVP Karin Eibschitz Segal at Calcalist’s Forecasts conference."
+  ],
+  "angle": "Encourage data‑center architects to rebalance CPU‑to‑GPU ratios and invest in networking for agent‑centric workloads.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "ec69a2bf5050": {
+  "id": "ec69a2bf5050",
+  "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+  "title": "Creating your own luck in the tech industry with swyx",
+  "source": "The Pragmatic Engineer",
+  "topic": "AI engineering",
+  "published": "2026-12-30T16:11:37+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "The Pragmatic Engineer released a year‑end podcast episode with swyx discussing how to \"engineer luck\" in a tech career, outlining four types of luck and sharing his own rapid transition from finance to software engineering.",
+  "key_points": [
+   "swyx switched from a decade in finance to software engineering at age 30 and within a year moderated the React subreddit and spoke at React Rally.",
+   "The episode describes four categories of luck that can be deliberately cultivated in tech.",
+   "His write‑up on Concurrent React attracted the attention of React core member Dan Abramov."
+  ],
+  "angle": "Even senior engineers can boost their \"luck surface\" with small, repeatable habits.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5c8d0cfaa7bd": {
+  "id": "5c8d0cfaa7bd",
+  "url": "https://alphasignal.ai/model/hugging-face-directory-maps-16-adult-image-models-to-your-gpu?utm_source=rss&utm_medium=feed",
+  "title": "Hugging Face Directory Maps 16 Adult Image Models to Your GPU",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T15:14:35+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "A Hugging Face repository curated more than 16 adult‑image model checkpoints, organizing them by GPU VRAM tier and providing download links, licensing details, and usage instructions.",
+  "article_text": true,
+  "key_points": [
+   "Covers GPUs from 4‑6 GB up to 24 GB+; seven redistributable files total 40.53 GB.",
+   "Models include Z‑Image Turbo, Chroma1‑HD, Flux‑based checkpoints, and Qwen‑Image 2.1.",
+   "Licenses range from Apache‑2.0 to OpenRAIL‑M; content limited to 18+ fictional adults."
+  ],
+  "angle": "Even niche model catalogs need clear VRAM‑tiering—useful lessons for any model distribution strategy.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5c179b8cd98b": {
+  "id": "5c179b8cd98b",
+  "url": "https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free?utm_source=rss&utm_medium=feed",
+  "title": "Unsloth's Creative Studio Runs Image, Video and Audio Models Locally for Free",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T14:39:51+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Unsloth released Creative Studio, a free open‑source desktop application that runs image, video, and audio generation models locally and exposes OpenAI‑compatible endpoints for easy integration.",
+  "article_text": true,
+  "key_points": [
+   "Supports models such as FLUX, Qwen‑Image, MiniMax‑H3, Wan, LTX, and Kokoro.",
+   "Generates a 124‑frame MiniMax‑H3 video (960×544) in 13 seconds on a B200 GPU.",
+   "Runs on macOS, Windows, and Linux; v0.1.943‑beta includes 1,000+ fixes."
+  ],
+  "angle": "Local media generation at the edge—what this means for compute budgets and data storage.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "2911a30e1b60": {
+  "id": "2911a30e1b60",
+  "url": "https://alphasignal.ai/repo/openai-opens-codex-plugin-repository-showing-how-developers-build-ai-tools?utm_source=rss&utm_medium=feed",
+  "title": "OpenAI Opens Codex Plugin Repository Showing How Developers Build AI Tools",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T12:13:41+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "OpenAI maintains the openai/plugins repository as a curated collection of example Codex plugins. Each plugin lives under a directory with a .codex-plugin/plugin.json manifest and optional skill, MCP, app, and hook files, and the repo includes marketplace catalog files for both default and API‑key users. The format is compatible with Claude Code plugins, allowing a single repo to target multiple agents.",
+  "article_text": true,
+  "key_points": [
+   "Repository path: openai/plugins with plugins/<name>/ structure",
+   "Manifest file required: .codex-plugin/plugin.json",
+   "Marketplace catalogs at .agents/plugins/marketplace.json (default) and a separate file for API‑key users",
+   "Example bundles include Figma, Notion, iOS, macOS, web, Expo, Netlify, Remotion, Google Slides"
+  ],
+  "angle": "Use OpenAI’s plugin repo as a ready‑made blueprint when building your own Codex or Claude Code plugins.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "a811d006e644": {
+  "id": "a811d006e644",
+  "url": "https://alphasignal.ai/repo/unsloth-turns-its-fine-tuning-library-into-a-full-desktop-app?utm_source=rss&utm_medium=feed",
+  "title": "Unsloth Turns Its Fine-Tuning Library Into a Full Desktop App",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T12:03:13+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Unsloth has been expanded from a Python library into a native desktop application for Windows, macOS, and Linux, offering three distribution flavors: a full Desktop app, a web‑based Studio UI, and the original Core code package. The tool provides a unified workflow for inference, fine‑tuning (including GGUF models on NVIDIA, AMD, and CPU), dataset preparation, and model export, with claims of up to 2× faster training, 70% lower VRAM usage, and up to 12× speedup for MoE models.",
+  "article_text": true,
+  "key_points": [
+   "Three delivery modes: Desktop, Studio web UI, Core library",
+   "Supports GGUF fine‑tuning for dense and MoE models on NVIDIA, AMD, and CPU",
+   "Performance claims: 2× faster, 70% less VRAM, MoE up to 12× faster, 500K+ token context",
+   "Studio UI released under AGPL‑3.0; macOS training and full multi‑GPU support still on roadmap"
+  ],
+  "angle": "Unsloth consolidates local model training and agent integration into one desktop app, cutting VRAM and speeding up LoRA fine‑tuning.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "52040f9f7afb": {
+  "id": "52040f9f7afb",
+  "url": "https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-from-no-31-to-no-5-while-cutting-prices-70?utm_source=rss&utm_medium=feed",
+  "title": "Alibaba's Qwen-Image-3.5 Jumps From No. 31 to No. 5 While Cutting Prices 70%",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T09:09:56+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Alibaba released Qwen‑Image‑3.5, a unified image generation and editing model accessible via API and Model Studio. The model climbed to #5 in Image Editing and #8 in Text‑to‑Image on Artificial Analysis, achieved #1 for object add/remove/replace, and its output pricing dropped 70% to $0.012 per 1,000 images at 1K resolution, with $0.008 per input image. It supports over 100 sequential edit rounds, up to 10 reference images, and native RGBA output, though weights are not downloadable.",
+  "article_text": true,
+  "key_points": [
+   "Ranks #5 (editing) and #8 (text‑to‑image) on Artificial Analysis; #1 for object manipulation",
+   "Pricing: $0.012 per 1K output images (70% reduction), $0.008 per input image",
+   "Supports >100 edit rounds, up to 10 reference images, native RGBA output",
+   "No downloadable model weights; hosted via Alibaba QwenCloud"
+  ],
+  "angle": "Qwen‑Image‑3.5 delivers high‑quality iterative editing at a cent per 1K images—perfect for design pipelines that need cheap, repeatable revisions.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "ad37d1d2f6f7": {
+  "id": "ad37d1d2f6f7",
+  "url": "https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-118-elo-points-to-rank-third-in-editing?utm_source=rss&utm_medium=feed",
+  "title": "Alibaba's Qwen-Image-3.5 Jumps 118 Elo Points to Rank Third in Editing",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T08:07:04+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "In the Arena Image Edit leaderboard, Qwen‑Image‑3.5 achieved an Elo score of 1481, tying for #3 overall and ranking first among Chinese models, a 118‑point gain over its predecessor. The model maintains stable identity and style across 100+ edit rounds, fuses up to 10 reference images, and outputs native RGBA. Pricing is roughly $0.01 per edit ($0.012 per 1K output, $0.024 per 2K), and it is available via Alibaba Model Studio API with no public weights.",
+  "article_text": true,
+  "key_points": [
+   "Elo 1481, tied #3 on Arena Image Edit; +118 over Qwen‑Image‑2.1",
+   "Supports 100+ edit rounds, up to 10 reference images, native RGBA",
+   "Pricing: $0.012 per 1K output, $0.024 per 2K output; $0.008 per input image",
+   "API‑only access; weights not released on Hugging Face"
+  ],
+  "angle": "With a top‑3 Elo score and sub‑cent pricing, Qwen‑Image‑3.5 shows low‑cost APIs can rival premium editors.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "c47ad64ecb7f": {
+  "id": "c47ad64ecb7f",
+  "url": "https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-survives-100-edit-rounds-without-pixel-drift?utm_source=rss&utm_medium=feed",
+  "title": "Alibaba's Qwen-Image-3.5 Survives 100 Edit Rounds Without Pixel Drift",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T08:05:30+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Alibaba’s Qwen‑Image‑3.5 claims to preserve pixel‑level consistency across more than 100 sequential edit rounds, while allowing up to 10 reference images and native four‑channel RGBA output. The model also renders multilingual text directly in images. Usage is priced at $0.008 per input image and $0.012 per output image at 1K resolution, with no downloadable weights provided.",
+  "article_text": true,
+  "key_points": [
+   "Pixel‑stable across 100+ edit rounds",
+   "Up to 10 reference images for composition",
+   "Native RGBA output and multilingual text rendering",
+   "Pricing: $0.008 input, $0.012 output per 1K image"
+  ],
+  "angle": "Pixel‑stable, 100‑round editing opens new iterative design workflows without drift.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "fea652c92305": {
+  "id": "fea652c92305",
+  "url": "https://alphasignal.ai/repo/developer-reginz-turns-claude-code-into-a-text-to-3d-modeling-tool?utm_source=rss&utm_medium=feed",
+  "title": "Developer reginz Turns Claude Code Into a Text-to-3D Modeling Tool",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T06:18:24+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Developer reginz released object‑skills, an MIT‑licensed Claude Code skill that converts one‑line text prompts into interactive 3D printable models using JavaScript and Three.js. The skill can be installed by cloning into ~/.claude/skills and works without Anthropic’s paid beta features, targeting small parametric or mechanical parts. It is portable to other agents like Codex, Cursor, and Gemini CLI.",
+  "article_text": true,
+  "key_points": [
+   "MIT‑licensed Claude skill for text‑to‑3D modeling",
+   "Installation via cloning into ~/.claude/skills",
+   "Best suited for parametric/mechanical parts; weaker on organic surfaces",
+   "Portable to Codex, Cursor, Gemini CLI; launch tweet received >1,200 likes"
+  ],
+  "angle": "Turn a single sentence into a 3D printable mesh directly inside Claude with the open‑source object‑skills skill.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5b46a09529ac": {
+  "id": "5b46a09529ac",
+  "url": "https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-global-text-to-speech-leaderboard-at-a-fraction-of?utm_source=rss&utm_medium=feed",
+  "title": "Alibaba's Qwen-Audio-4 Tops Global Text-to-Speech Leaderboard at a Fraction of Rivals' Cost",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T05:57:48+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "Alibaba’s Qwen‑Audio‑4 family includes a text‑to‑speech model that leads the Artificial Analysis Provider Voice arena with an Elo score of 1370, ranking #1 in English on the Controlled Voice arena and #3 in Mandarin. The model supports 138 languages, 24 dialects, and seven new Chinese and English accents, and was post‑trained on Alibaba’s in‑house T‑Head Zhenwu 810 AI chip. Access is currently limited to Aliyun APIs.",
+  "article_text": true,
+  "key_points": [
+   "Elo 1370, #1 English Controlled Voice, #3 Mandarin",
+   "Supports 138 languages, 24 dialects, plus 7 new accents",
+   "Post‑trained on Alibaba T‑Head Zhenwu 810 AI chip",
+   "API available via Aliyun only; not on Alibaba Cloud international"
+  ],
+  "angle": "Qwen‑Audio‑4 offers top‑ranked multilingual TTS at a fraction of competitor cost—ideal for global voice applications.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f6220d42be2d": {
+  "id": "f6220d42be2d",
+  "url": "https://alphasignal.ai/model/openbmb-s-minicpm-o-5-5-beats-gpt-live-and-gemini-4-live-in-open-source?utm_source=rss&utm_medium=feed",
+  "title": "OpenBMB's MiniCPM-o 5.5 Beats GPT-Live and Gemini 4 Live in Open-Source Realtime Voice",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-30T04:18:55+00:00",
+  "fetched_at": "2026-12-30T16:17:57+00:00",
+  "summary": "OpenBMB released MiniCPM‑o 5.5, a 35B mixture‑of‑experts omni‑modal model under Apache 2.0 that enables continuous perception, speech, reasoning, and tool calls on a single timeline (OmniAgent‑Flow). Benchmarks show 76.6 Omni‑StreamingEval and 86.4 FDB v1.5, surpassing Doubao and Gemini 4 Live. The LES 2.0 runtime cuts memory usage by 82% to 7.58 GiB and reduces 95th‑percentile latency to 0.88 s, allowing real‑time use on devices like the M4 iPad. The release includes a WebSocket server, vLLM‑Omni, SGLang‑Omni, llama.cpp‑omni, and quantized GGUF, GPTQ, AWQ weights.",
+  "article_text": true,
+  "key_points": [
+   "35B MoE omni‑modal model, Apache 2.0 license",
+   "OmniAgent‑Flow provides full‑duplex perception, speech, reasoning, tool calls",
+   "Benchmarks: 76.6 Omni‑StreamingEval, 86.4 FDB v1.5 (beats Gemini 4 Live)",
+   "LES 2.0 reduces memory to 7.58 GiB, latency P95 to 0.88 s; runs on M4 iPad"
+  ],
+  "angle": "MiniCPM‑o 5.5 brings open‑source, real‑time, full‑duplex multimodal voice agents to edge devices with sub‑gigabyte memory.",
+  "relevance": 9,
   "model": "openai/gpt-oss-120b"
  }
 }
