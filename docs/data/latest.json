@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:15:15+00:00",
+ "generated_at": "2026-12-30T22:45:30+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2026-12-31",
@@ -118,6 +118,27 @@
   ]
  },
  "items": [
+  {
+   "id": "f151e8b5e550",
+   "url": "https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html",
+   "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
+   "source": "Google News: AI agents",
+   "publisher": "Yahoo Tech",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmNST0xXWDdQZGJQcmZsQXVKbXpnY3poYVdTb2VsZTZhdjBPVDBZQndMWGU1SlVSMEtYZGJTekg2VWlKV21zd28zWkYyOVR5UUptNGlqT2RnblZHeXBmbmR3QzVaU1Q4aXp3QWtza2dIaUN4cEctd1o1RXlKXzMwV3hnQV82LU5aOFJV?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-30T22:12:16+00:00",
+   "fetched_at": "2026-12-30T22:45:30+00:00",
+   "summary": "Two recent surveys reveal that while most executives see AI agents as assistive, a substantial share already grant them material decision‑making authority, and almost all have experienced problems or near‑misses, highlighting the need for stronger controls before broader autonomy is pursued.",
+   "key_points": [
+    "78% of executives view AI as augmenting human decisions rather than fully autonomous.",
+    "41% of organizations allow agents to make or approve material business decisions.",
+    "99% of surveyed executives reported at least one AI‑agent issue or near‑miss in the past year.",
+    "53% reported a near‑miss with potential impact such as data exposure or IP loss."
+   ],
+   "angle": "Survey data shows near‑universal glitches in autonomous AI agents – time to tighten governance.",
+   "relevance": 9
+  },
   {
    "id": "75e3fb4b0001",
    "url": "https://cryptobriefing.com/openphysics-bench-ai-agents-open-physics-problems/",
@@ -641,25 +662,46 @@
    "relevance": 9
   },
   {
-   "id": "b9e6ee306028",
-   "url": "https://www.tikr.com/blog/ai-agents-will-handle-the-majority-of-transactions-by-2029-predicts-marissa-mayer-thats-great-news-for-alphabet",
-   "title": "AI Agents Will Handle “the Majority of Transactions” by 2029, Predicts Marissa Mayer. That’s Great News for Alphabet",
-   "source": "Google News: AI agents",
-   "publisher": "TIKR.com",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjlrMndxNEI5aTlja29tNXFCUjJ2RGI3Z2NEZGwzOHJna2ZlR3dOTTk0VjMtR2pHN0N5VzdwYkxVVDk4aEM3a0F0Y0VudDlKemxaLVFrRl9EeTFjTUdlYWNHay1HM3IwdWgxdXl3ZXhPZDc3NEhCRGhvQWcxUVBSN1RDNjdQUHNLc3BReUJ2MC1pZVE0NS05QkZJV2ttVnZsUk1nZmxhYzIyZUNkVlNQNUdDZTJ1TmRZSkJVYjIzNmUwQXZaV1ZnZTVDVlk1TEVFVkx3?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-28T22:30:00+00:00",
-   "fetched_at": "2026-12-29T01:03:35+00:00",
-   "summary": "Former Yahoo CEO Marissa Mayer told the Money Rehab podcast that AI agents will handle the majority of economic transactions by 2028‑29, which she believes will expand Google’s reach. She also coined “agentic engine optimization” as the new priority for marketers, while noting that Alphabet’s Q3 2026 search revenue grew 12% to $63.4 billion and query volume hit a five‑year high.",
+   "id": "c4f6b8014174",
+   "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "source": "Latent Space",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-30T22:38:12+00:00",
+   "fetched_at": "2026-12-30T22:45:30+00:00",
+   "summary": "Commure’s platform uses AI agents to automate the majority of healthcare billing tasks, writing 70% of appeals and handling 90% of portal interactions. The interview notes that insurers still reject 15‑20% of first‑time claims and that several insurers prohibit bot usage, threatening contract termination if bots are caught.",
    "key_points": [
-    "AI agents predicted to handle >50% of transactions by 2028‑29",
-    "Alphabet Q3 2026 search revenue up 12% to $63.4 B",
-    "Query growth reached a five‑year high",
-    "Mayer recommends “agentic engine optimization” over traditional SEO"
+    "Commure AI agents write and send about 70% of insurance appeals.",
+    "Agents perform roughly 90% of the work logging into insurers' portals.",
+    "Insurers reject 15‑20% of claims on the first submission.",
+    "Some insurers ban bots in contracts and can cancel agreements if detected."
    ],
-   "angle": "What Mayer’s forecast means for SEO teams and the shift toward agent‑centric commerce.",
-   "relevance": 9
+   "angle": "AI agents now handle most billing work, but insurer push‑back means practices must balance automation with compliance.",
+   "relevance": 8
+  },
+  {
+   "id": "b8ab4d1271a1",
+   "url": "https://alphasignal.ai/model/ant-group-s-agent-venus-scores-83-1-on-desktop-control-with-just-3b-active?utm_source=rss&utm_medium=feed",
+   "title": "Ant Group's Agent-Venus Scores 83.1% on Desktop Control With Just 3B Active Parameters",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-30T22:01:35+00:00",
+   "fetched_at": "2026-12-30T22:45:30+00:00",
+   "summary": "Ant Group’s Venus team announced an open‑weight multimodal mixture‑of‑experts agent (Agent‑Venus‑35BA3B) that activates only 3 B of its 35 B parameters per token, achieving top‑tier benchmark scores, high safety metrics, and significant token‑generation efficiency for GUI and tool‑use tasks.",
+   "key_points": [
+    "Ant Group released Agent‑Venus‑35BA3B, a 35 B parameter MoE model with 3 B active parameters per token.",
+    "The model scores 83.1% on OSWorld‑Verified and beats its Qwen4 base on 19 of 20 benchmarks.",
+    "Behavioral safety mean of 81.6 across ten benchmarks.",
+    "Reduces generated tokens by 61‑81% on VisBrowse while improving accuracy."
+   ],
+   "angle": "Open‑weight MoE agent delivers desktop control with 3 B active params – a new efficiency sweet spot.",
+   "relevance": 8
   },
   {
    "id": "935a08bca168",
@@ -739,6 +781,27 @@
     "Strict data‑governance kept production identity data isolated; all AI‑generated changes required human approval."
    ],
    "angle": "Showcase a real‑world case where AI coding agents accelerated a legacy government system upgrade.",
+   "relevance": 8
+  },
+  {
+   "id": "3325aaa13b8e",
+   "url": "https://www.biometricupdate.com/202612/entrust-buys-plainid-to-add-real-time-authorization-for-ai-agents",
+   "title": "Entrust buys PlainID to add real-time authorization for AI agents",
+   "source": "Google News: AI agents",
+   "publisher": "Biometric Update",
+   "via": "Google News",
+   "via_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXdrcmsxTV84SHUtenRDeGRKXzBFdklpMmxlVDdfYzlET2ZScWVwellsQVl2X0tiazFodHdlVkNaS0hXU2wzRTFUeGsxTmlPOE9nWDFsU28wYzYybWttU19hRkx0WlJXRndNS1hGWW9xc1NoRE9CWFp6VUs5U1BNc3NadEZEZndfQ19YMWhxa3JPNDQ2aXI5QXdxbDlGcWVCOHhGVEVaSQ?oc=5",
+   "topic": "agentic development",
+   "published": "2026-12-30T17:53:00+00:00",
+   "fetched_at": "2026-12-30T22:15:15+00:00",
+   "summary": "Entrust bought Israeli authorization firm PlainID, valued around $250 M, to embed real‑time access control for AI agents, addressing security gaps as enterprises shift from question‑answering assistants to autonomous agents, a trend projected to reach 40% of apps by 2026 and potentially $450 B in revenue by 2035.",
+   "key_points": [
+    "Entrust acquired PlainID for an estimated $250 million.",
+    "PlainID adds real‑time authorization for AI agents, expanding Entrust’s Agentic Trust Layer.",
+    "Gartner forecasts 40% of enterprise applications will include task‑specific agents by end‑2026.",
+    "Analysts project agentic AI could generate $450 billion in enterprise software revenue by 2035."
+   ],
+   "angle": "Real‑time authorization becomes a must‑have as AI agents move from assistants to autonomous workers.",
    "relevance": 8
   },
   {
@@ -883,69 +946,6 @@
     "OWASP lists “Excessive Agency” as a risk, recommending least‑privilege, human approval for sensitive actions, and code‑enforced authorization."
    ],
    "angle": "Push for least‑privilege policies and human‑in‑the‑loop controls to stop a single over‑permitted AI agent from cascading failures.",
-   "relevance": 8
-  },
-  {
-   "id": "a811d006e644",
-   "url": "https://alphasignal.ai/repo/unsloth-turns-its-fine-tuning-library-into-a-full-desktop-app?utm_source=rss&utm_medium=feed",
-   "title": "Unsloth Turns Its Fine-Tuning Library Into a Full Desktop App",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-30T12:03:13+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "Unsloth has been expanded from a Python library into a native desktop application for Windows, macOS, and Linux, offering three distribution flavors: a full Desktop app, a web‑based Studio UI, and the original Core code package. The tool provides a unified workflow for inference, fine‑tuning (including GGUF models on NVIDIA, AMD, and CPU), dataset preparation, and model export, with claims of up to 2× faster training, 70% lower VRAM usage, and up to 12× speedup for MoE models.",
-   "key_points": [
-    "Three delivery modes: Desktop, Studio web UI, Core library",
-    "Supports GGUF fine‑tuning for dense and MoE models on NVIDIA, AMD, and CPU",
-    "Performance claims: 2× faster, 70% less VRAM, MoE up to 12× faster, 500K+ token context",
-    "Studio UI released under AGPL‑3.0; macOS training and full multi‑GPU support still on roadmap"
-   ],
-   "angle": "Unsloth consolidates local model training and agent integration into one desktop app, cutting VRAM and speeding up LoRA fine‑tuning.",
-   "relevance": 8
-  },
-  {
-   "id": "52040f9f7afb",
-   "url": "https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-from-no-31-to-no-5-while-cutting-prices-70?utm_source=rss&utm_medium=feed",
-   "title": "Alibaba's Qwen-Image-3.5 Jumps From No. 31 to No. 5 While Cutting Prices 70%",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-30T09:09:56+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "Alibaba released Qwen‑Image‑3.5, a unified image generation and editing model accessible via API and Model Studio. The model climbed to #5 in Image Editing and #8 in Text‑to‑Image on Artificial Analysis, achieved #1 for object add/remove/replace, and its output pricing dropped 70% to $0.012 per 1,000 images at 1K resolution, with $0.008 per input image. It supports over 100 sequential edit rounds, up to 10 reference images, and native RGBA output, though weights are not downloadable.",
-   "key_points": [
-    "Ranks #5 (editing) and #8 (text‑to‑image) on Artificial Analysis; #1 for object manipulation",
-    "Pricing: $0.012 per 1K output images (70% reduction), $0.008 per input image",
-    "Supports >100 edit rounds, up to 10 reference images, native RGBA output",
-    "No downloadable model weights; hosted via Alibaba QwenCloud"
-   ],
-   "angle": "Qwen‑Image‑3.5 delivers high‑quality iterative editing at a cent per 1K images—perfect for design pipelines that need cheap, repeatable revisions.",
-   "relevance": 8
-  },
-  {
-   "id": "ad37d1d2f6f7",
-   "url": "https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-118-elo-points-to-rank-third-in-editing?utm_source=rss&utm_medium=feed",
-   "title": "Alibaba's Qwen-Image-3.5 Jumps 118 Elo Points to Rank Third in Editing",
-   "source": "AlphaSignal",
-   "publisher": null,
-   "via": null,
-   "via_url": null,
-   "topic": "AI engineering",
-   "published": "2026-12-30T08:07:04+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "In the Arena Image Edit leaderboard, Qwen‑Image‑3.5 achieved an Elo score of 1481, tying for #3 overall and ranking first among Chinese models, a 118‑point gain over its predecessor. The model maintains stable identity and style across 100+ edit rounds, fuses up to 10 reference images, and outputs native RGBA. Pricing is roughly $0.01 per edit ($0.012 per 1K output, $0.024 per 2K), and it is available via Alibaba Model Studio API with no public weights.",
-   "key_points": [
-    "Elo 1481, tied #3 on Arena Image Edit; +118 over Qwen‑Image‑2.1",
-    "Supports 100+ edit rounds, up to 10 reference images, native RGBA",
-    "Pricing: $0.012 per 1K output, $0.024 per 2K output; $0.008 per input image",
-    "API‑only access; weights not released on Hugging Face"
-   ],
-   "angle": "With a top‑3 Elo score and sub‑cent pricing, Qwen‑Image‑3.5 shows low‑cost APIs can rival premium editors.",
    "relevance": 8
   }
  ]

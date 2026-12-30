@@ -1,5 +1,44 @@
 [
  {
+  "id": "c4f6b8014174",
+  "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "source": "Latent Space",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-30T22:38:12+00:00",
+  "fetched_at": "2026-12-30T22:45:30+00:00",
+  "summary": "Commure’s platform uses AI agents to automate the majority of healthcare billing tasks, writing 70% of appeals and handling 90% of portal interactions. The interview notes that insurers still reject 15‑20% of first‑time claims and that several insurers prohibit bot usage, threatening contract termination if bots are caught.",
+  "key_points": [
+   "Commure AI agents write and send about 70% of insurance appeals.",
+   "Agents perform roughly 90% of the work logging into insurers' portals.",
+   "Insurers reject 15‑20% of claims on the first submission.",
+   "Some insurers ban bots in contracts and can cancel agreements if detected."
+  ],
+  "angle": "AI agents now handle most billing work, but insurer push‑back means practices must balance automation with compliance.",
+  "relevance": 8
+ },
+ {
+  "id": "896342167062",
+  "url": "https://bdglobaltimes.com/en/ai-agents-to-supermarket-fridges-cyberattacks-2026/",
+  "title": "From AI agents to supermarket fridges, nothing was safe in 2026",
+  "source": "Google News: AI agents",
+  "publisher": "bdglobaltimes.com",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRTJCSzA3d0xJSEgxRHZQZGlJMmZGbVpoTlB5dkJELUVzamNUMjl5NmRZMFdlQ0FPeUhhSmtRRGZBMnJhMms0NGY0OVZiSXBRVG1wSnRTMHRXdFBxQng3QkpNUE1MZFVxR1htUEFaQ3d0eVdjRTE3THEtRHFiT3FwWFo0Q3R3Z2s?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T22:28:04+00:00",
+  "fetched_at": "2026-12-30T22:45:30+00:00",
+  "summary": "The only information provided is a headline suggesting that in 2026 AI agents and connected devices like supermarket fridges face security challenges, without further details.",
+  "key_points": [
+   "Article title: \"From AI agents to supermarket fridges, nothing was safe in 2026\"."
+  ],
+  "angle": "Even a headline hints at growing security worries around AI agents in everyday devices.",
+  "relevance": 2
+ },
+ {
   "id": "80fd1536f5ea",
   "url": "https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/",
   "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
@@ -18,6 +57,48 @@
   ],
   "angle": "Share a concise checklist for teams to safely increase AI agent autonomy.",
   "relevance": 5
+ },
+ {
+  "id": "f151e8b5e550",
+  "url": "https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html",
+  "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "Yahoo Tech",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmNST0xXWDdQZGJQcmZsQXVKbXpnY3poYVdTb2VsZTZhdjBPVDBZQndMWGU1SlVSMEtYZGJTekg2VWlKV21zd28zWkYyOVR5UUptNGlqT2RnblZHeXBmbmR3QzVaU1Q4aXp3QWtza2dIaUN4cEctd1o1RXlKXzMwV3hnQV82LU5aOFJV?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T22:12:16+00:00",
+  "fetched_at": "2026-12-30T22:45:30+00:00",
+  "summary": "Two recent surveys reveal that while most executives see AI agents as assistive, a substantial share already grant them material decision‑making authority, and almost all have experienced problems or near‑misses, highlighting the need for stronger controls before broader autonomy is pursued.",
+  "key_points": [
+   "78% of executives view AI as augmenting human decisions rather than fully autonomous.",
+   "41% of organizations allow agents to make or approve material business decisions.",
+   "99% of surveyed executives reported at least one AI‑agent issue or near‑miss in the past year.",
+   "53% reported a near‑miss with potential impact such as data exposure or IP loss."
+  ],
+  "angle": "Survey data shows near‑universal glitches in autonomous AI agents – time to tighten governance.",
+  "relevance": 9
+ },
+ {
+  "id": "b8ab4d1271a1",
+  "url": "https://alphasignal.ai/model/ant-group-s-agent-venus-scores-83-1-on-desktop-control-with-just-3b-active?utm_source=rss&utm_medium=feed",
+  "title": "Ant Group's Agent-Venus Scores 83.1% on Desktop Control With Just 3B Active Parameters",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-30T22:01:35+00:00",
+  "fetched_at": "2026-12-30T22:45:30+00:00",
+  "summary": "Ant Group’s Venus team announced an open‑weight multimodal mixture‑of‑experts agent (Agent‑Venus‑35BA3B) that activates only 3 B of its 35 B parameters per token, achieving top‑tier benchmark scores, high safety metrics, and significant token‑generation efficiency for GUI and tool‑use tasks.",
+  "key_points": [
+   "Ant Group released Agent‑Venus‑35BA3B, a 35 B parameter MoE model with 3 B active parameters per token.",
+   "The model scores 83.1% on OSWorld‑Verified and beats its Qwen4 base on 19 of 20 benchmarks.",
+   "Behavioral safety mean of 81.6 across ten benchmarks.",
+   "Reduces generated tokens by 61‑81% on VisBrowse while improving accuracy."
+  ],
+  "angle": "Open‑weight MoE agent delivers desktop control with 3 B active params – a new efficiency sweet spot.",
+  "relevance": 8
  },
  {
   "id": "5270112d671b",
@@ -279,21 +360,24 @@
  },
  {
   "id": "3325aaa13b8e",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXdrcmsxTV84SHUtenRDeGRKXzBFdklpMmxlVDdfYzlET2ZScWVwellsQVl2X0tiazFodHdlVkNaS0hXU2wzRTFUeGsxTmlPOE9nWDFsU28wYzYybWttU19hRkx0WlJXRndNS1hGWW9xc1NoRE9CWFp6VUs5U1BNc3NadEZEZndfQ19YMWhxa3JPNDQ2aXI5QXdxbDlGcWVCOHhGVEVaSQ?oc=5",
+  "url": "https://www.biometricupdate.com/202612/entrust-buys-plainid-to-add-real-time-authorization-for-ai-agents",
   "title": "Entrust buys PlainID to add real-time authorization for AI agents",
   "source": "Google News: AI agents",
   "publisher": "Biometric Update",
-  "via": null,
-  "via_url": null,
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXdrcmsxTV84SHUtenRDeGRKXzBFdklpMmxlVDdfYzlET2ZScWVwellsQVl2X0tiazFodHdlVkNaS0hXU2wzRTFUeGsxTmlPOE9nWDFsU28wYzYybWttU19hRkx0WlJXRndNS1hGWW9xc1NoRE9CWFp6VUs5U1BNc3NadEZEZndfQ19YMWhxa3JPNDQ2aXI5QXdxbDlGcWVCOHhGVEVaSQ?oc=5",
   "topic": "agentic development",
   "published": "2026-12-30T17:53:00+00:00",
   "fetched_at": "2026-12-30T22:15:15+00:00",
-  "summary": "Entrust announced it has bought PlainID to incorporate real‑time authorization mechanisms that can govern the actions of autonomous AI agents.",
+  "summary": "Entrust bought Israeli authorization firm PlainID, valued around $250 M, to embed real‑time access control for AI agents, addressing security gaps as enterprises shift from question‑answering assistants to autonomous agents, a trend projected to reach 40% of apps by 2026 and potentially $450 B in revenue by 2035.",
   "key_points": [
-   "Entrust’s acquisition of PlainID is aimed at adding real‑time authorization capabilities for AI agents."
+   "Entrust acquired PlainID for an estimated $250 million.",
+   "PlainID adds real‑time authorization for AI agents, expanding Entrust’s Agentic Trust Layer.",
+   "Gartner forecasts 40% of enterprise applications will include task‑specific agents by end‑2026.",
+   "Analysts project agentic AI could generate $450 billion in enterprise software revenue by 2035."
   ],
-  "angle": "Real‑time policy enforcement: Entrust’s playbook for AI agent safety.",
-  "relevance": 6
+  "angle": "Real‑time authorization becomes a must‑have as AI agents move from assistants to autonomous workers.",
+  "relevance": 8
  },
  {
   "id": "ce236245ad3c",
