@@ -1,5 +1,130 @@
 [
  {
+  "id": "91a4358b7675",
+  "url": "https://alphasignal.ai/paper/uc-davis-brain-implant-reads-sentence-meaning-directly-from-cortical-activity?utm_source=rss&utm_medium=feed",
+  "title": "UC Davis Brain Implant Reads Sentence Meaning Directly From Cortical Activity",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-30T17:00:18+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "UC Davis researchers built a prototype brain‑computer interface that maps motor‑cortex activity to sentence‑level embeddings derived from a large language model, enabling direct decoding of meaning rather than phonemes. In a single ALS participant with 256 microelectrodes, the system achieved 88% top‑1 sentence retrieval accuracy from a pool of 122,000 candidates and conveyed the intended meaning in roughly 87% of closed‑loop trials.",
+  "key_points": [
+   "256 microelectrodes implanted in the left precentral gyrus",
+   "88% top‑1 sentence retrieval accuracy from 122,000 candidates",
+   "Closed‑loop generative decoder succeeded in ~87% of trials",
+   "Semantic signals appeared earlier than phoneme signals"
+  ],
+  "angle": "LLM‑based sentence embeddings can bridge neural activity to text, hinting at a new class of meaning‑first neuro‑interfaces for AI‑enhanced communication.",
+  "relevance": 7
+ },
+ {
+  "id": "35227ce58a12",
+  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains/",
+  "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
+  "source": "Google News: AI agents",
+  "publisher": "PYMNTS.com",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRsTXFJRHRrZ1JCcjF5dU1EWWZ2T21WYi1kd2NjbVFJdkpfMmxfWnlsZ0ZMeTJsYWdvaEJBcXNWWUZ0SnZtdVpwdEQtbm9RUjV6SlF3WVFSN0lHeERsYXFRZ3VRaENXT2c2TVV1UXlDVDFybGF0OHJQakZSRlplZDdfZ2pZUzdiSUlvNFBZVXFNM3VuR3RSMVNiYW9YRnJfZDRWUGdzbFg?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T16:59:56+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "AI agents are being used by consumers to negotiate car purchases, contacting dealers repeatedly and handling all legwork, while dealerships report rising adoption of AI tools across sales and service functions. Industry surveys indicate about 57% of U.S. dealers now use AI in some capacity, and services like CarEdge automate unlimited dealer outreach using alias identities.",
+  "key_points": [
+   "AI agents negotiate without fatigue and can contact unlimited dealers",
+   "CarEdge automates email/text outreach using alias names",
+   "57% of dealerships report using AI tools in some part of their work",
+   "Dealers see AI agents as both a threat and a potential sales channel"
+  ],
+  "angle": "AI bots are becoming the new car‑buyer – how dealers can turn these agents from a disruption into a revenue‑generating asset.",
+  "relevance": 5
+ },
+ {
+  "id": "bec341efc35e",
+  "url": "https://www.calcalistech.com/ctechnews/article/rygq00czz7l",
+  "title": "Intel is developing an AI accelerator in Israel as the industry shifts to AI agents",
+  "source": "Google News: AI agents",
+  "publisher": "CTech by Calcalist",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HWTE2VEhBTVdPb2xlTUZuNXBOcDRIdUtoRnh3b0xzVlpJUGFNS2hDZGpkam1EM0dJVG9wNVFZODk3RmJJOXRZcE82LVhtRDV2R3d2bDZCOGVfSmxKZUFNeTdRYXQ0T1ZrRVE?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T16:53:00+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "Intel unveiled a development‑stage AI accelerator built in Israel that is optimized for inference of autonomous agents, complementing its upcoming Diamond Rapids CPU and IPU networking chip. The company argues that the rise of agentic AI shifts data‑center design from GPU‑centric performance to holistic system balance, potentially requiring multiple CPUs per GPU.",
+  "key_points": [
+   "Accelerator designed for inference of AI agents (runtime use)",
+   "Developed at Intel’s Israeli R&D center alongside Diamond Rapids CPU",
+   "Shift toward agentic AI may need two CPUs for every GPU",
+   "Emphasis on whole‑system performance rather than GPU alone"
+  ],
+  "angle": "Intel’s inference‑focused accelerator signals that the next data‑center bottleneck will be orchestrating CPUs, GPUs, and agents at scale.",
+  "relevance": 8
+ },
+ {
+  "id": "ea5f50e88c43",
+  "url": "https://superpowerdaily.com/posts/entrust-buys-plainid-to-control-what-enterprise-ai-agents-can-do",
+  "title": "Entrust buys PlainID to control what enterprise AI agents can do",
+  "source": "Google News: AI agents",
+  "publisher": "Superpower Daily",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlFhNEo5cWhNbThlT0NkVGtBSWdpdTk0VTlrWGhsREp0ZkRiaGxDZzdQNnB3blc4Rjh6aU5wbEdPWm8za0c5ZnA2V2Z0R2pqNmtQM1lQdzJnbHBMUzhqMWl4cHhuQnhaZG9aU1MwLUxaSk93UEZlazFSWlRFbW9mRUhUUkMwUlVQSDVSeU0zeTk3Ti1RenZicEs5dGo4ZkE?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T16:51:06+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "Entrust acquired PlainID, adding a runtime, policy‑based access‑control platform that secures over 35 million identities and processes billions of authorization decisions daily, to build an “Agentic Trust Layer” that enforces permissions for AI agents at the moment of action. The combined solution aims to provide sub‑millisecond decision times and auditable records for enterprise AI agents.",
+  "key_points": [
+   "PlainID secures >35 million identities and handles billions of decisions daily",
+   "Authorization decisions claimed to take <1 ms",
+   "~100 PlainID staff across Israel, U.S., and U.K. join Entrust",
+   "Layer will couple identity verification with real‑time permission checks"
+  ],
+  "angle": "Runtime authorization, not just identity, is emerging as the cornerstone of trustworthy enterprise AI agents.",
+  "relevance": 8
+ },
+ {
+  "id": "145eb0bb91b1",
+  "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+  "title": "When AI agents call, South Korea says it's OK to hang up",
+  "source": "Google News: AI agents",
+  "publisher": "The Decoder",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclItRkNMNlF1dVR2R0xkZTBlS2R6LVlpN2JlOFp5TGhKUEVGWlcyaWw2RzZFZTd4dkFTbEdFY0RKX21OM3F4THJmTHhBOGR0aUU5WHRjT29adlhNM0xnNjU0dm1HbzA1RU5pMHJfT2xORmItZ0oxR1ZCclU3TUtIWXJGcDhHdw?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T16:38:56+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "South Korea issued emergency guidelines allowing government employees to hang up on AI‑agent calls that are abusive, overly long, or fail to identify themselves, without penalty to performance metrics. The move follows a surge in usage of the Pickle AI‑calling app, which reached 1.17 million weekly users by early December, 50 × its October level.",
+  "key_points": [
+   "Pickle AI‑calling app reached 1.17 million weekly users by early December",
+   "Employees may now end AI‑agent calls without affecting performance scores",
+   "Guidelines require agents to identify themselves and use filters to prevent abuse",
+   "Future measures will address legal status and liability of AI agents"
+  ],
+  "angle": "Regulators are learning to say ‘hang up’ on AI‑driven spam – a cautionary tale for enterprises deploying outbound agents.",
+  "relevance": 5
+ },
+ {
+  "id": "afae1962f938",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY0VwM3lpVUVMNURNeThYaEFfWHRoTEF5UEo3c05xaWh1dlhMNzdSNlRhX3FJMUhQZ0xka2J3SjJJQkxZbktiMm16SmtqTTAyT09ETjc4QXJZV2V5TDFRRFJobndJb1RKZGFuRmR5UXh0NXFsZERGRnVCbFc3eF9QaTduVkNPMzNqaVBLLUVPUC1ERU1RLU5fdU55QnBTelQ2RTZXcmNMQzVSV1J2eEdfMGhsZVNXbHpV?oc=5",
+  "title": "Agent harness security: what the updated Five Eyes agentic AI guidance asks for",
+  "source": "Google News: AI agents",
+  "publisher": "Security Boulevard",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-30T16:28:09+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "The Five Eyes intelligence alliance released updated guidance on securing agentic AI systems, outlining new expectations for risk assessment, access control, and monitoring of autonomous AI agents operating in sensitive environments.",
+  "key_points": [
+   "Five Eyes issued revised security guidance for agentic AI",
+   "Guidance emphasizes risk assessment, access control, and continuous monitoring",
+   "Target audience includes governments and enterprises handling autonomous agents"
+  ],
+  "angle": "Stay ahead of the Five Eyes’ new AI‑agent security checklist before it becomes a compliance baseline.",
+  "relevance": 3
+ },
+ {
   "id": "ec69a2bf5050",
   "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
   "title": "Creating your own luck in the tech industry with swyx",
@@ -77,6 +202,26 @@
   ],
   "angle": "Why a dedicated governance framework like Throughline is essential for scaling AI agents safely.",
   "relevance": 6
+ },
+ {
+  "id": "e74da6d409a4",
+  "url": "https://www.detroitnews.com/press-release/story/214732/abilytics-unveils-throughline-a-governance-framework-for-enterprise-ai-agents/",
+  "title": "Abilytics Unveils Throughline, a Governance Framework for Enterprise AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "The Detroit News",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS05kR0JtQVJWMXpmd0tZN1FUQ2lOUHpCR2NoTmxxZVJJSUlmZHAtNG55dERmVUd3NDlqeDNSOUZKalEyVnF3VXl0R2Z0clViNW1OampYa1V6bGtWaTR5RjIybS1xZnNRRG9mNDJ0YW5pem5za0xJUUljdTZLM1VVZHFocDN6ODBmdGRvbGlzYjdTQmNkQUpTcEtTajY3cVh4dnFvR19IZXE2aktWUExMZUtRNzF1MnBmN0lwREd0OEFhM0Mydkt5SnZnQ3psdw?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T15:42:05+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "Abilytics announced Throughline, a governance framework designed to help enterprises manage the lifecycle, compliance, and risk of AI agents deployed across business processes.",
+  "key_points": [
+   "Framework name: Throughline",
+   "Focuses on governance, compliance, and risk management for AI agents",
+   "Targeted at enterprise deployments"
+  ],
+  "angle": "A fresh governance framework could give your organization a structured way to police AI‑agent behavior.",
+  "relevance": 4
  },
  {
   "id": "f6710c2ce483",
@@ -236,6 +381,27 @@
   ],
   "angle": "Discuss how integrating open commerce protocols and a shopper network creates a new data‑engineer challenge for AI‑driven grocery fulfillment.",
   "relevance": 9
+ },
+ {
+  "id": "21eea4f39cba",
+  "url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+  "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+  "source": "Google News: AI agents",
+  "publisher": "SiliconANGLE",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1hUbnViTEZRQW1wMGkzMi1BcGhmZWt5aTd6UFp0bGVzcXBIRDlVdEh6ZWR2WkNUR1VGZk53N2FBMzlaTTh6QkV4Z2trbkFoWnNiQlZOVGtfdXZ2Z0M3WDNnRnR2V1daQVVvcUhCaWdNRW1NR3dSd3dnRTRwUEE1c0h4cGVqanl2aHlsTjVzZnZ2U1FuMXlYTGxZMmxtaDlMbDk3MkpOTWUtZVE?oc=5",
+  "topic": "agentic development",
+  "published": "2026-12-30T14:25:00+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "Entrust’s acquisition of PlainID adds a runtime authorization platform that processes billions of decisions per day with sub‑millisecond latency, forming the backbone of an “Agentic Trust Layer” that couples identity verification with real‑time permission enforcement for AI agents across enterprise systems.",
+  "key_points": [
+   "PlainID handles billions of authorization decisions daily with <1 ms latency",
+   "Secures more than 35 million identities",
+   "Acquisition adds ~100 employees to Entrust’s AI‑agent security team",
+   "Layer will integrate identity, cryptography, and policy‑based controls"
+  ],
+  "angle": "Entrust’s move highlights that real‑time policy enforcement is the missing piece for trustworthy AI agents in the enterprise.",
+  "relevance": 8
  },
  {
   "id": "bbae0e0ba983",
@@ -1003,6 +1169,48 @@
   ],
   "angle": "Discuss the engineering challenges and cost trade‑offs of self‑hosting a 482 B MoE video model versus using a hosted API.",
   "relevance": 8
+ },
+ {
+  "id": "78f96e115e84",
+  "url": "https://motherduck.com/blog/most-of-your-users-are-agents-redesigning-data-platforms",
+  "title": "Most of Your Users are Agents: Redesigning Data Platforms",
+  "source": "MotherDuck Blog",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "data engineering",
+  "published": "2026-12-30T00:00:00+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "MotherDuck’s blog post shows that autonomous agents have become the dominant users of data platforms, with agent‑generated query volume outpacing human queries by 4× in early 2026 and reaching over 225× by December, while agents also create the majority of new databases and consume >75% of Azure telemetry queries.",
+  "key_points": [
+   "Agent query volume 4× human by March 2026, 225× by December",
+   "Agents created 4× more Lakebase databases than humans by March",
+   ">75% of Azure telemetry queries originated from agents as of December",
+   "Agents issue >2 orders of magnitude more queries on MotherDuck than humans"
+  ],
+  "angle": "If agents are now your primary users, redesign your data platform for bot‑scale workloads and resource patterns.",
+  "relevance": 9
+ },
+ {
+  "id": "35f272691b2a",
+  "url": "https://tldr.tech/ai/2026-12-30",
+  "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+  "source": "TLDR AI",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-30T00:00:00+00:00",
+  "fetched_at": "2026-12-30T17:10:55+00:00",
+  "summary": "Google disclosed that a credential‑based breach on Dec 24‑25 copied code from Gemini 4 Hydrogen and Carbon, while Mustafa Suleyman warned that AI safety will demand anti‑commercial, collaborative actions over the next year. The article also explains the pass@k metric for evaluating code‑generation models and notes an independent audit of an 18‑million‑line Lean proof library.",
+  "key_points": [
+   "Gemini 4 code (Hydrogen & Carbon) stolen via employee credential breach on Dec 24‑25",
+   "Suleyman predicts AI industry must prioritize safety over short‑term commercial gains",
+   "Pass@k metric described as probability that at least one of k generated solutions succeeds",
+   "18 million‑line Lean proof library audited with no rejections so far"
+  ],
+  "angle": "A breach of Gemini code and safety‑first warnings underscore the growing security and governance challenges for cutting‑edge AI models.",
+  "relevance": 6
  },
  {
   "id": "c5171609078d",
