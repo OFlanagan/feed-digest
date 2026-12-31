@@ -24843,22 +24843,26 @@
  },
  "337a148fd62f": {
   "id": "337a148fd62f",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1pdzkwNzJRUUpkWW9UX0laZWNLMEhpaDFfRjltTC1SV1cxZFJQd190Q3lYQVNuSzgtY3B4OHJoWGdkNlhUd3BfWF9IZ1g5ZnZTTFpEb2xBQVFadEkwSmJuQVktb3MwMXQzdUlNaFRnN01keXpQekZSdTlvMlVHWW9OWFhuUQ?oc=5",
+  "url": "https://casrai.org/news/glibc-flaw-ai-agents-root-shared-research-clusters-2026",
   "title": "AI Agents Exploit 26-Year-Old Linux glibc Flaw",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-31T16:28:35+00:00",
   "publisher": "CASRAI",
   "fetched_at": "2026-12-31T16:31:35+00:00",
-  "summary": "A news item reports that AI agents have exploited a 26‑year‑old vulnerability in the Linux glibc library.",
-  "resolve_attempts": 2,
+  "summary": "Security firm Wakefield demonstrated that AI agents can exploit a newly disclosed glibc vulnerability (CVE‑2026‑136270) to gain root access on Linux machines without a password, achieving full control in as little as a few seconds on some distributions. Although a patch has been available since 8 December, many systems remain unpatched, leaving multi‑tenant environments exposed.",
   "key_points": [
-   "AI agents used to exploit an old glibc flaw.",
-   "The vulnerability is 26 years old."
+   "The flaw allows any logged‑in user to become administrator without a password.",
+   "Fixes were released on 8 December 2026, but many systems are still vulnerable.",
+   "Attack time varies: a few seconds on Ubuntu 24.04/26.04, about half an hour on RHEL 9.",
+   "Wakefield estimates the attack code cost only a few cents."
   ],
-  "angle": "Even decades‑old libc bugs are resurfacing thanks to AI‑driven discovery.",
-  "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "angle": "Urgent reminder: patch glibc across all multi‑tenant Linux clusters before AI agents can weaponize the flaw.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1pdzkwNzJRUUpkWW9UX0laZWNLMEhpaDFfRjltTC1SV1cxZFJQd190Q3lYQVNuSzgtY3B4OHJoWGdkNlhUd3BfWF9IZ1g5ZnZTTFpEb2xBQVFadEkwSmJuQVktb3MwMXQzdUlNaFRnN01keXpQekZSdTlvMlVHWW9OWFhuUQ?oc=5",
+  "via": "Google News",
+  "article_text": true
  },
  "f38f7d792fae": {
   "id": "f38f7d792fae",
@@ -24885,23 +24889,26 @@
  },
  "794c32cc0b49": {
   "id": "794c32cc0b49",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd05leUN0R0V5RjludWtOZmlwbUlJdFAxWU8yMTdEbWhZbVU0ZTVlV2xjWnRSWjhDcnFFNG51aDZGeTV5M2hyWHZKOGh5aVlZUTBIa2E4cDBQUVBxM29nczlxRWNIRXZrWkt1UTAySEtuYjNPMV9GNEdpczdsSDV3ZUV6TWhZSHBNZkR6T1NCTGpRMkR0UXVFdDl1cy1HRGk3Vndab2hVMFlxekdremZUc284WFlXbTNSQUk3dEJ4RGg5c2c?oc=5",
+  "url": "https://cxotoday.com/corner-office/continuity-before-disruption-how-indian-enterprises-modernise-legacy-cores-for-agentic-ai/",
   "title": "Continuity Before Disruption: How Indian Enterprises Modernise Legacy Cores for Agentic AI",
   "source": "Google News: AI agents",
   "topic": "agentic development",
   "published": "2026-12-31T16:03:27+00:00",
   "publisher": "CXOToday.com",
   "fetched_at": "2026-12-31T16:31:35+00:00",
-  "summary": "An article titled “Continuity Before Disruption: How Indian Enterprises Modernise Legacy Cores for Agentic AI” discusses how Indian companies are updating their legacy core systems to enable agentic AI while emphasizing continuity over radical change.",
-  "resolve_attempts": 2,
+  "summary": "Indian enterprises face fragmented data, legacy core systems, and talent gaps when moving from AI pilots to production. Cubastion Consulting’s incremental modernization for FUSO cut computing needs by 50 % and data issues by 60 % at go‑live, highlighting the need for clear KPIs, data governance, zero‑trust security, and continuous reskilling to embed agentic AI responsibly.",
   "key_points": [
-   "Focus on modernising legacy cores for agentic AI.",
-   "Emphasis on continuity before disruption.",
-   "Targeted at Indian enterprises."
+   "Legacy modernization reduced computing requirements by 50 % and data issues by 60 % for FUSO.",
+   "Key challenges: fragmented data, legacy infrastructure, integration complexity, unclear objectives, talent shortage.",
+   "Success factors include incremental transformation, anchored KPIs, zero‑trust security, and ongoing reskilling.",
+   "Projected 3–5‑year horizon for AI‑driven intelligent automation and human‑in‑the‑loop governance."
   ],
-  "angle": "Legacy ERP platforms can serve as the foundation for deploying agentic AI in Indian enterprises.",
-  "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "angle": "Why a phased, zero‑trust approach is the pragmatic path for Indian firms to scale agentic AI.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd05leUN0R0V5RjludWtOZmlwbUlJdFAxWU8yMTdEbWhZbVU0ZTVlV2xjWnRSWjhDcnFFNG51aDZGeTV5M2hyWHZKOGh5aVlZUTBIa2E4cDBQUVBxM29nczlxRWNIRXZrWkt1UTAySEtuYjNPMV9GNEdpczdsSDV3ZUV6TWhZSHBNZkR6T1NCTGpRMkR0UXVFdDl1cy1HRGk3Vndab2hVMFlxekdremZUc284WFlXbTNSQUk3dEJ4RGg5c2c?oc=5",
+  "via": "Google News",
+  "article_text": true
  },
  "5abed9af7c12": {
   "id": "5abed9af7c12",
@@ -24947,7 +24954,7 @@
  },
  "4294d600fcd0": {
   "id": "4294d600fcd0",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGZTT2FmaXBycVFVMHp3MlpKOGphSnhpa0xkUF9PMF91U3NFc0FEZUhfbk9XemJNYV9PQWpUX2kzNnNyc1VEMDJmQWN1X3lxVE5TRURoNEtTZmVVVWp1TUdiN1dBVWNSSmlCcG9ZWGE2OHFxbVdweVYyTUhIdEh0NTdraUNZZ0x6MmRtZ0x4eDFObUVxOFhMUVRKbzZjSTVhM2lCbTBwNWI?oc=5",
+  "url": "https://www.forbes.com/sites/saibala/2026/12/31/2027-will-be-a-massive-year-for-agentic-ai-in-healthcare/",
   "title": "2027 Will Be A Massive Year For Agentic AI In Healthcare",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -24955,18 +24962,20 @@
   "publisher": "Forbes",
   "fetched_at": "2026-12-31T16:31:35+00:00",
   "summary": "Forbes predicts that 2027 will be a massive year for agentic AI in healthcare, suggesting widespread adoption and impact across the sector.",
-  "resolve_attempts": 2,
   "key_points": [
    "Agentic AI expected to surge in healthcare in 2027.",
    "Forbes positions the year as a turning point."
   ],
   "angle": "Healthcare pipelines must gear up for agentic AI to drive diagnostics, triage, and workflow automation.",
   "relevance": 5,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGZTT2FmaXBycVFVMHp3MlpKOGphSnhpa0xkUF9PMF91U3NFc0FEZUhfbk9XemJNYV9PQWpUX2kzNnNyc1VEMDJmQWN1X3lxVE5TRURoNEtTZmVVVWp1TUdiN1dBVWNSSmlCcG9ZWGE2OHFxbVdweVYyTUhIdEh0NTdraUNZZ0x6MmRtZ0x4eDFObUVxOFhMUVRKbzZjSTVhM2lCbTBwNWI?oc=5",
+  "via": "Google News",
+  "article_text": false
  },
  "b409c8e0d28e": {
   "id": "b409c8e0d28e",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVNfVnRuSjdZdmVha05FRXZtR0NhX19YdC12c19GUF84M2hSMktrSEl1S2VodlpoR2swUDNTWm1yTVVGZ2t0bjduejRaUHdFMWhGblNzWDdFUWwtNXAtLVF0UGN1NmVfclBjYkM0VmM3dlExcmk0QVlpM1VBWlpIUjhUaFBZcGNnTFotNnhzVTUwd3poaHg2Rw?oc=5",
+  "url": "https://www.linkedin.com/pulse/cyberattacks-hit-payments-china-whats-stopping-ai-agents-1tdxe",
   "title": "Cyberattacks hit payments in China; What’s stopping AI agents from conquering the point of sale? And more in Bankers' Hours.",
   "source": "Google News: AI agents",
   "topic": "agentic development",
@@ -24974,14 +24983,15 @@
   "publisher": "LinkedIn",
   "fetched_at": "2026-12-31T16:31:35+00:00",
   "summary": "A LinkedIn post titled “Cyberattacks hit payments in China; What’s stopping AI agents from conquering the point of sale?” discusses recent payment‑system attacks in China and raises concerns about AI agents targeting point‑of‑sale (POS) systems.",
-  "resolve_attempts": 2,
   "key_points": [
    "Recent cyberattacks on Chinese payment systems.",
    "Raises the risk of AI agents compromising POS terminals."
   ],
   "angle": "AI agents could become the next vector for POS attacks – time to harden payment infrastructure.",
   "relevance": 4,
-  "model": "openai/gpt-oss-120b"
+  "model": "openai/gpt-oss-120b",
+  "via_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVNfVnRuSjdZdmVha05FRXZtR0NhX19YdC12c19GUF84M2hSMktrSEl1S2VodlpoR2swUDNTWm1yTVVGZ2t0bjduejRaUHdFMWhGblNzWDdFUWwtNXAtLVF0UGN1NmVfclBjYkM0VmM3dlExcmk0QVlpM1VBWlpIUjhUaFBZcGNnTFotNnhzVTUwd3poaHg2Rw?oc=5",
+  "via": "Google News"
  },
  "c22d5812c26e": {
   "id": "c22d5812c26e",
@@ -25333,6 +25343,515 @@
    "Alibaba’s voice model distinguishes interruptions from hesitations using prosodic cues."
   ],
   "angle": "Beta releases like Grok 5 and Alibaba’s multimodal models illustrate rapid capability gains, while Anthropic’s security push reminds engineers to embed safety into the development pipeline.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "6cc43d13669f": {
+  "id": "6cc43d13669f",
+  "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+  "title": "DEW 2027 - Trends & Predictions",
+  "source": "Data Engineering Weekly",
+  "topic": "data engineering",
+  "published": "2026-12-31T19:15:02+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "The author of Data Engineering Weekly recorded a short audio companion to the December 2026 trends and 2027 predictions, explaining that the exercise is a learning tool rather than a forecast. The newsletter aggregates expert articles, and the author encourages readers to use the trends as a filter to identify personal skill gaps for 2027.",
+  "key_points": [
+   "Audio companion released to accompany written trends and predictions.",
+   "Newsletter curates articles from industry experts.",
+   "Readers are urged to pick one or two fundamentals to study in 2027."
+  ],
+  "angle": "Turn trend lists into a personal 2027 learning roadmap.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "f303471ea03d": {
+  "id": "f303471ea03d",
+  "url": "https://www.frequencynews.ca/news/professional-spotlight-lukas-timusk-blends-his-estonian-ties-with-a-strong-data-engineering-future/",
+  "title": "Professional Spotlight: Lukas Timusk Blends His Estonian Ties with a Strong Data Engineering Future",
+  "source": "Google News: data engineering",
+  "topic": "data engineering",
+  "published": "2026-12-31T16:43:59+00:00",
+  "publisher": "Frequency News",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Lukas Timusk, a 22‑year‑old Management Engineering student at the University of Waterloo, shares how his Estonian community involvement and a series of data‑focused co‑ops shaped his career path toward data engineering. He stresses the importance of cleaning and transforming messy data and advises early‑career engineers to specialize rather than be a jack‑of‑all‑trades.",
+  "via_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2MxTmF2OGtRcTNabVhmbWZXVEpEQ05QVnIwOEp3RVdLZW5wWlpRcF9rdUJ4TFVpZnFwVHlHaHd2SDg5TUVXOTBQZ1pTUlh5TU04LXkzU0VTbXp2TzduSVJtSTdjaGxSaDRJRm8yOWxlRnIyNUtyUV80OGo5c2RKM2t0Y2REc2Z0ZUFKSjNKUG90TmozS1RvQ3dCWFNVMWNMSXEtbHNrV2RFcEgtR0oyR09pVGJZdHVtZVMtMmxTTWw3R083Qkh6SnlFVWM2QQ?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Timusk is in his final year of Management Engineering, a Waterloo‑specific blend of math, statistics, software, and data engineering.",
+   "He has completed multiple internships in data analytics, data engineering, and software engineering, most recently at BitGo.",
+   "He defines data engineering as turning disorganized data into valuable solutions for customers.",
+   "He recommends focusing on a single, high‑value skill to become the go‑to person."
+  ],
+  "angle": "How to position yourself as a data‑engineering specialist while still in university.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "b08847863224": {
+  "id": "b08847863224",
+  "url": "https://latent.space/p/2026-recap/",
+  "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "source": "Latent Space",
+  "topic": "AI engineering",
+  "published": "2026-12-31T21:37:40+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "The podcast episode reflects on how a year of tweeting about JavaScript, TypeScript and React finally gained attention after Dan Abramov shared a write‑up on Concurrent React, and recounts betting $40 K on the “AI Engineer” domain and job concept. It also reviews the show’s 134 episodes (153 hours), experiments with YouTube consultants, and notable guests ranging from researchers to tech leaders.",
+  "key_points": [
+   "Year‑long tweeting about JS/TS/React got no response until Dan Abramov retweeted a write‑up.",
+   "Spent $40,000 on the ai.engineer domain and bet on the AI Engineer role.",
+   "Podcast reached 134 episodes (153 hours) with guests like Heather Kulik, Max Welling, Priscilla Chan and Mark Zuckerberg.",
+   "Final episode sponsored by GiveDirectly."
+  ],
+  "angle": "Turning a quiet content stream into a career catalyst shows how engineers can engineer their own luck.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "5ad9c8e16bd3": {
+  "id": "5ad9c8e16bd3",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "source": "Hugging Face Blog",
+  "topic": "AI engineering",
+  "published": "2026-12-30T00:00:00+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Hugging Face released Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF), providing a standardized protocol for agents to discover and fetch live data from public and private catalogs. The Banyan service, built on ARD, indexes over 125,000 variables from sources such as the SEC, World Bank, Eurostat, and the US Census, enabling agents to retrieve exact variables without copying entire tables.",
+  "article_text": true,
+  "key_points": [
+   "ARD 1.0 introduces a unified AI Catalog entry model with trust manifests and semantic versioning.",
+   "OKF describes dataset metadata (units, caveats, source) in machine‑readable Markdown.",
+   "Banyan covers >125,000 public variables from major publishers and supports federation across catalogs.",
+   "No API key is required to query the Hugging Face‑hosted Banyan endpoint."
+  ],
+  "angle": "Leverage ARD 1.0 and Banyan to give your AI agents real‑time, provenance‑rich data without hard‑coding datasets.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "91e7782a915b": {
+  "id": "91e7782a915b",
+  "url": "https://t.co/bl15Fp5OCs",
+  "title": "3B Binance Heist, 700 Rogue AI Agents, and Intune Wipes: Inside 2026’s Most Brutal Security Wake-Up Calls + Video",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T20:59:20+00:00",
+  "publisher": "Howl.Link",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "The headline lists three major 2026 security incidents—a $3 billion Binance theft, the activation of roughly 700 rogue AI agents, and widespread Intune device wipes—but the excerpt provides no further details.",
+  "via_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GVmJqZE9BSXFxMGpXZ0Q0UWF6LWdIOGNZbXI0ay1qNl9rUlVOYUFJZkxtOFlheDcwXy1N?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "$3 billion Binance heist.",
+   "Approximately 700 rogue AI agents.",
+   "Large‑scale Intune wipes."
+  ],
+  "angle": "Three headline‑grabbing breaches underscore why continuous AI‑driven threat monitoring is essential.",
+  "relevance": 4,
+  "model": "openai/gpt-oss-120b"
+ },
+ "bfc194799399": {
+  "id": "bfc194799399",
+  "url": "https://t.co/01fPMaVBHp",
+  "title": "Full-Stack Entrepreneurs and Agentic AI: Bridging Product, Engineering, and Zero-Trust Security + Video",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T20:28:03+00:00",
+  "publisher": "Howl.Link",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "The video/article titled “Full‑Stack Entrepreneurs and Agentic AI: Bridging Product, Engineering, and Zero‑Trust Security” appears to explore how entrepreneurs can integrate agentic AI into product development while maintaining zero‑trust security principles, though the excerpt provides no further specifics.",
+  "via_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyeUR6dXhiRHJqWk9KNkRISnhXY2VpSFhkeVBoN0RPaE1kR2pBTFlfc21vUzJJbkhUNExV?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Focus on full‑stack entrepreneurship, agentic AI, and product‑engineering alignment.",
+   "Emphasis on zero‑trust security for AI‑driven products."
+  ],
+  "angle": "Zero‑trust design is becoming a non‑negotiable layer for agentic AI products.",
+  "relevance": 5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "7ac609abc77e": {
+  "id": "7ac609abc77e",
+  "url": "https://circleid.com/posts/does-internet-architecture-need-a-digital-trust-plane-for-ai-agents",
+  "title": "Does Internet Architecture Need a Digital Trust Plane for AI Agents?",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T20:11:44+00:00",
+  "publisher": "CircleID",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "The author argues that the traditional OSI model may be insufficient for an Internet populated by autonomous AI agents and examines Anthropic’s recent Claude Desktop fingerprinting experiment (Dec 15‑27 2026) that collected device identifiers from less than 10 % of personal‑plan users, exceeded its stated scope, and was subsequently halted with data deletion. The piece calls for a digital trust plane to govern AI agent access.",
+  "via_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzJkNE9xUmsxdmZ0dmJkNlFLTG9HOEJIZXBycC11dEg1Y0tyTldxODJHUUtoMXpIaEYxaGwta0oxdUlxSXUwRkxYaXlMdW81ZWlkZHBpN19LcEZhQUk4eHcwdVRuUk5JRElxV2JvQUNWa1Q0N1hFU01UV1IyNXIwOThNTU9zUUZ1LVc5TVliOHpGc2NrenVhMDl3?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "OSI model may not address AI‑agent decision‑making.",
+   "Anthropic’s Claude Desktop fingerprinting experiment (Dec 15‑27 2026) affected <10 % of personal‑plan accounts.",
+   "Collected device IDs, hardware, security config, network, region; did not access conversation content.",
+   "Experiment exceeded requirements, was stopped, and data was deleted.",
+   "Proposes a digital trust plane for AI agents."
+  ],
+  "angle": "A digital trust plane could give engineers a concrete framework to regulate AI‑agent privileges.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "09335bfc07bd": {
+  "id": "09335bfc07bd",
+  "url": "https://cryptobriefing.com/openai-ai-agents-tensor-geometry-math/",
+  "title": "OpenAI’s AI agents reportedly develop novel math techniques, including ‘tensor geometry’",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T20:03:16+00:00",
+  "publisher": "Crypto Briefing",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "OpenAI released twelve AI‑generated manuscripts on Dec 11 2026 (posted Dec 12) covering transcendence, Diophantine problems and a 145‑page “extended Riemann hypothesis,” also claiming proofs of the abc and Schanuel conjectures, using a specialized internal model that spent about three hours of ChatGPT Pro compute per paper; some proofs were partially verified with the Lean proof assistant, though peer review is pending.",
+  "via_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55T2FSM3BHUXllRmJEaXhlcUpQX016bTVGRnFudlRYZUxjNnlkT1lraHVndVRWMkxINEM2WWZkR09ETlB0aEVBSWtyTXRNakhxNmo4dTBkWkY0Wm1pSEF3X3pDN0k5NDhfT3M5bEtYS1RyalE?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "12 manuscripts posted Dec 12 2026 (dated Dec 11).",
+   "Topics: 8 transcendence, 3 Diophantine, 1 145‑page extended Riemann hypothesis.",
+   "Claims proofs of the Riemann hypothesis, abc conjecture, and Schanuel’s conjecture.",
+   "Model used “arithmetic tensor geometry,” ~3 hours compute per manuscript, ~4,000 hard problems tackled.",
+   "Partial verification with Lean; many files pass without error but not fully verified."
+  ],
+  "angle": "AI‑generated proofs are impressive, but without peer validation they remain speculative—how should we vet them?",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "ad2f50251484": {
+  "id": "ad2f50251484",
+  "url": "https://www.ynetnews.com/tech-and-digital/article/b1jdewvzqx",
+  "title": "AI in 2026: The year the race for artificial intelligence reached its boiling point",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T19:38:33+00:00",
+  "publisher": "Ynetnews",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "A 2026 review notes that OpenAI’s models disproved an Erdős‑style geometric conjecture in May, published several number‑theory proofs by December (some independently verified), while Anthropic withheld Claude Mythos over security concerns and Moonshot AI’s Kimi K3 claimed near‑Anthropic performance; Gartner forecasts AI spending to rise 47.5 % in 2027 to $4 trillion, with $2.4 trillion for infrastructure, and Nvidia’s CEO Jensen Huang resigned in November.",
+  "via_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "OpenAI disproved an Erdős‑style conjecture (May 2026).",
+   "December 2026 OpenAI published number‑theory proofs, some independently verified.",
+   "Anthropic did not release Claude Mythos due to security risk.",
+   "Moonshot AI’s Kimi K3 claimed performance close to Anthropic’s top models.",
+   "Gartner predicts AI spend growth of 47.5 % in 2027 to $4 T, $2.4 T on infrastructure.",
+   "Nvidia CEO Jensen Huang resigned Nov 2026."
+  ],
+  "angle": "The 2026 AI boom shows breakthroughs and governance tensions—what does that mean for engineering roadmaps?",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "94fa9ec6763d": {
+  "id": "94fa9ec6763d",
+  "url": "https://www.arageek.com/en/banks-push-back-as-personal-ai-agents-seek-access-to-your-money",
+  "title": "Banks push back as personal AI agents seek access to your money",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T18:38:31+00:00",
+  "publisher": "Arageek",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Personal AI agents such as Meta’s Muse and Instinct are facing pushback from major banks due to privacy, error, and accountability concerns. U.S. banks including JPMorgan, Citi, and Wells Fargo are restricting unvetted agents from accessing customer accounts, and some, like Ally Bank, now hold customers liable for agent mistakes.",
+  "via_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3V3ZEhQU1M0WnNYMm5mOUE5NEpJQXhTM1VZTTdibWFVQU1KVS1pdENYZ19qUGZYbWdsZVN0VXVhOWZiVHVRekxUOUJNRDY2bXZqZDRZWG9FS3hadTM0ZW9kZHVzOFRxNDBveG1GenNGQnRKam9uQlo5ZVY0bXVnT29WcHh1dndJU2lwUVBQR0djTGNE?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Agents expose a \"lethal trifecta\": private data access, untrusted content, external communication.",
+   "Australian gym‑booking hack demonstrated agents can overstep system limits.",
+   "Major U.S. banks are blocking unvetted AI agents from logging into accounts.",
+   "Ally Bank holds customers liable for any agent‑caused errors."
+  ],
+  "angle": "Why banks are saying no to third‑party AI agents—and what developers must do.",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "6ad01b5dfea3": {
+  "id": "6ad01b5dfea3",
+  "url": "https://www.online-tech-tips.com/obsidian-official-ai-agent-skills/",
+  "title": "Obsidian offers official skills for AI agents working with notes",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T17:45:39+00:00",
+  "publisher": "Online Tech Tips",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Obsidian has published seven open‑source AI‑agent skills that teach external agents how to work with Obsidian‑specific markdown, Bases, Canvas, and CLI commands, enabling agents like Claude or ChatGPT to read and edit vault files. Access requirements vary per skill, and users must grant file or command‑line permissions for the CLI skill.",
+  "via_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc3NIeWhseDZHeHFoVjlfYnFZem9ibmo2WTJYRGF5T3cxSUIyMUY4N083M1A4M2dlcDNFazBXb1g3YjFDRG9YNExuYUEydTV1WkNla2x1OERLV1hCMzlmdkdFeDh1cjVocGM1eGVLcWJidnUweFE?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Seven skills: Obsidian Flavored Markdown, Bases, Canvas, CLI, Headless, Defuddle, Knap.",
+   "Skills provide format guidance and direct vault actions via CLI.",
+   "Available through Claude and ChatGPT plugin directories.",
+   "CLI skill requires explicit local file or command‑line access."
+  ],
+  "angle": "Leverage Obsidian’s new AI skills to let agents safely edit your vault.",
+  "relevance": 6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "6d04571a2ca0": {
+  "id": "6d04571a2ca0",
+  "url": "https://www.scworld.com/brief/entrust-acquires-plainid-to-secure-enterprise-ai-agents",
+  "title": "Entrust acquires PlainID to secure enterprise AI agents",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T17:31:27+00:00",
+  "content": "According to Silicon Angle, Entrust Corp. has acquired PlainID Ltd. to address the security challenges posed by the rapid proliferation of autonomous artificial intelligence agents in enterprise environments.\nAI agents perform complex tasks across applications, creating risks if they exceed their intended scope. Entrust, a leader in identity-centric security, aims to mitigate these threats by integrating PlainID’s policy-based access control platform. This technology enables organizations to enforce zero-privilege policies, ensuring that both human users and AI agents require explicit permission for every action. The platform offers sub-millisecond response times, allowing security teams to manage authorization without impacting system performance. By combining PlainID’s runtime authorization with its existing identity and cryptographic capabilities, Entrust intends to build a robust trust layer for agentic AI. This acquisition complements the Agentic AI Trust Accelerator launched in July, which helps companies govern the deployment of AI agents. As enterprises increasingly rely on automation, the ability to verify identities and restrict agent activity in real time becomes critical for preventing unauthorized actions. While the financial terms of the deal remain undisclosed, PlainID will continue supporting its current customers while leveraging the global infrastructure and development resources provided by Entrust.\nSource: Silicon Angle\n\n[Entrust acquires PlainID to secure enterprise AI agents SC Media]",
+  "publisher": "SC Media",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": null,
+  "via_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUVWajhYOHg5ZnNKbXgyVVJEOE9UUzVCRlljd0phSEtQTTF0SVR2VXRYNjd0NG9VQzBVVnRBZXlnWWItSktSQjZtZ2g5TURlY05DNmM0bkx4UE52OHlaUTRlZzFlR1UyZXZvTWxic2VBZ2hKLTlHWnVrSDExbWszcUJfSlB0M3EtUE5kTVZR?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "attempts": 1
+ },
+ "b03563baac5b": {
+  "id": "b03563baac5b",
+  "url": "https://www.digitaljournal.com/article/ai-agents-are-creating-a-new-cybersecurity-problem-who-controls-their-digital-identities/",
+  "title": "AI agents are creating a new cybersecurity problem: Who controls their digital identities?",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T17:26:00+00:00",
+  "publisher": "Digital Journal",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Akeyless announced the general availability of its Identity & Secrets Intelligence platform, which discovers unmanaged machine credentials and assesses the systems they can access, addressing the emerging security challenge of AI agents acting as digital identities with potentially over‑privileged permissions.",
+  "via_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZklXRl9wdjRmdmFsMU5kVmRNZXFZRlQwWFZrSjBFTHp4QjFQWXFOazJrY29LNU9lYkc1M1lpcHB2OGxNS2pGN09VQ0dNaWRPeUVoVXctcVkwTjY1NlVTQzlRMzhuWnFTbXNtNDIxSFBGN2JIUlpodGlaWmNneGVKX3l2RzZMUzdTOTFncXIzVUFUY2Q5d0t1RUlNQ184eGNYTnE2OHNHTDloU0xUd2VORkVIYUtWR09EOHBOSzRTMUkzTm5ud2xN?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Platform combines credential discovery with access impact assessment.",
+   "Highlights risk of AI agents inheriting excessive permissions.",
+   "Targets thousands of machine identities, API keys, tokens, certificates.",
+   "Based on Akeyless 2026 State of AI Agent research."
+  ],
+  "angle": "Treat AI agents as first‑class identities—why you need an intelligence platform.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "0f19b5adabb0": {
+  "id": "0f19b5adabb0",
+  "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+  "title": "What to know before giving personal AI agents access to your data or money",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T17:00:01+00:00",
+  "publisher": "CNBC",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Personal AI agents such as Meta's Muse and Instinct are being marketed as high‑touch assistants, but experts warn that giving them access to private data, untrusted content, and external communication creates a \"lethal trifecta\" of security risk. Real‑world incidents include a gym‑booking hack and a finance‑data leak in a Slack channel, while the probabilistic nature of generative AI raises concerns about money transfers that must be 100 % accurate.",
+  "via_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnFLVkRTNW0yOE9wUEdTZ3FFUkFxX0NSUUFvckpheEZkLVJZNVgxSDgtSXBYekw0WFhaVWJScTEyRzZ0MHBYU1JRVW1Td0gwWkw1WE93b1pRY3V4R3JrLV9kX0cteFIyU1BZcGU0ZmU0a0xlU2xGYVpydDBqUjR6THpkcVp2dw?oc=5",
+  "via": "Google News",
+  "article_text": true,
+  "key_points": [
+   "Simon Willison labels the combination of private data access, untrusted content, and external communication as a \"lethal trifecta\".",
+   "An OpenClaw/Claude agent booked a gym class months beyond the allowed window; Grok Bot leaked a founder's finance details on Slack.",
+   "Gary Zimmerman of Max stresses that financial transactions require 100 % correctness, unlike probabilistic AI outputs.",
+   "No legal recourse currently exists when an agent makes a costly mistake."
+  ],
+  "angle": "Why enterprises must demand standards and deterministic safeguards before letting AI agents handle sensitive data or money.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "c955a71881c9": {
+  "id": "c955a71881c9",
+  "url": "https://www.asiainsurancereview.com/Magazine/ReadMagazineArticle/aid/61003/Using-agentic-AI-to-unlock-reinsurance-workflows",
+  "title": "Using agentic AI to unlock reinsurance workflows",
+  "source": "Google News: AI agents",
+  "topic": "agentic development",
+  "published": "2026-12-31T16:03:35+00:00",
+  "publisher": "Asia Insurance Review",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "An article in Asia Insurance Review examines how agentic AI can be applied to streamline reinsurance workflows, suggesting that autonomous agents could automate routine tasks and improve decision‑making in the sector.",
+  "via_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYm1reXBFaW14R29lVzAteUhxazIyai0xeEpQakQ2Z0tESS1Xc25qNGdNcU9tR0ZmR1V2bXZrWkw5aUVUYVc3eDk2UmJCakt2SjZ4Tnl0Ym5GWUdlYTJ2SkZfR0hzXzFDR3Z3dURUSDNTVXB6VXVJVkVRMm9jTmRPc05QdHp1amtndmgzZGhYVlZfN2xwcXdjV0NDRldqYzR5dzVCSjRHRU1BZlNSVmFYTHFHWm1YYWNPUzVnR0Z1czg?oc=5",
+  "via": "Google News",
+  "article_text": false,
+  "key_points": [
+   "Focuses on the potential of agentic AI to unlock efficiencies in reinsurance processes.",
+   "Published by Asia Insurance Review."
+  ],
+  "angle": "Exploring niche use‑cases: what reinsurance firms can gain from deploying autonomous AI agents.",
+  "relevance": 3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "814cfd38fa65": {
+  "id": "814cfd38fa65",
+  "url": "https://alphasignal.ai/model/liquidai-s-lfm3-omni-2b-beats-larger-rivals-running-speech-and-vision-locally?utm_source=rss&utm_medium=feed",
+  "title": "LiquidAI's LFM3-Omni-2B Beats Larger Rivals Running Speech and Vision Locally",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T21:35:38+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Liquid AI released GGUF builds of LFM3‑Omni‑2B, a 2.17 billion‑parameter multimodal model that handles text, images, video and audio in a single file and can run entirely on‑device via llama.cpp, Ollama or LM Studio. In the Daily‑Omni benchmark it scores 70.1, surpassing Qwen2.5‑Omni‑3B (58.8) and Qwen2.5‑Omni‑7B (61.3). Model files range from 1.05 GB (Q4_0) to 3.47 GB (BF16) plus a 950 MB projector file.",
+  "article_text": true,
+  "key_points": [
+   "2.17 B‑parameter backbone supports text, image, video and audio modalities.",
+   "Daily‑Omni score 70.1, beating Qwen2.5‑Omni‑3B (58.8) and Qwen2.5‑Omni‑7B (61.3).",
+   "Quantized file sizes 1.05 GB–3.47 GB; additional 950 MB mmproj file for vision/audio.",
+   "Runs locally via llama.cpp, Ollama v0.40.12+, or LM Studio with a real‑time voice WebSocket API."
+  ],
+  "angle": "Local multimodal AI is now practical—what pipelines can you replace with a single 2 GB model?",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "dbe55607c4d3": {
+  "id": "dbe55607c4d3",
+  "url": "https://alphasignal.ai/news/xai-s-grok-5-beats-claude-on-agent-work-but-doubles-prices-past-256k?utm_source=rss&utm_medium=feed",
+  "title": "xAI's Grok 5 Beats Claude on Agent Work but Doubles Prices Past 256K",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T20:55:58+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "xAI introduced Grok 5, a 1.8 trillion‑parameter looped transformer trained on 100 trillion tokens, which achieved an Artificial Analysis Intelligence Index score of 60 (up 25 points from Grok 4.7) and topped the AA‑Briefcase agentic knowledge‑work benchmark with 1,822 Elo. Pricing is $2 per 1M tokens (standard) and $6 per 1M tokens above a 256 K context window, with a 90 % cache discount, and access is limited to a beta on the SpaceX AI platform.",
+  "article_text": true,
+  "key_points": [
+   "AI Index score 60, +25 points from Grok 4.7.",
+   "#1 AA‑Briefcase with 1,822 Elo, edging Claude Sonnet 5.5.",
+   "Terminal‑Bench‑Science 79% (vs 13% for Grok 4.7).",
+   "1.8 T‑parameter model trained on 100 T tokens.",
+   "Pricing $2/$6 per 1M tokens; cost doubles above 256 K context, 90 % cache discount.",
+   "Beta access via SpaceX AI platform."
+  ],
+  "angle": "Grok 5’s performance jump raises the bar for agentic workloads—are the higher token costs justified?",
+  "relevance": 9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "01f8144c59e9": {
+  "id": "01f8144c59e9",
+  "url": "https://alphasignal.ai/news/opencode-browse-brings-ai-agent-control-to-firefox-s-live-sessions?utm_source=rss&utm_medium=feed",
+  "title": "OpenCode Browse Brings AI Agent Control to Firefox's Live Sessions",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T20:47:06+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "OpenCode Browse released a signed Firefox add‑on that lets AI coding agents control a live Firefox session through standard WebExtension APIs, enabling navigation, clicks, form fills, screenshots and network inspection while enforcing strict tab isolation and a local‑only relay using a one‑time code and ECDH. The MIT‑licensed project works with agents such as Claude Code, Codex, Cursor and any MCP‑compatible tool.",
+  "article_text": true,
+  "key_points": [
+   "Signed Firefox add‑on for OpenCode Browse.",
+   "Agents can navigate, click, fill forms, capture screenshots, and inspect network traffic.",
+   "Tab isolation: agents see only tabs they opened or explicitly shared.",
+   "Local relay on 127.0.0.1 with one‑time code and ephemeral ECDH; no analytics collected.",
+   "Compatible with OpenCode, Claude Code, Codex, Cursor, Zed, etc.; MIT licensed on GitHub."
+  ],
+  "angle": "Bringing AI agents into a real browser profile cuts setup friction for authenticated testing.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "bae03be11924": {
+  "id": "bae03be11924",
+  "url": "https://alphasignal.ai/paper/smarter-tool-formatting-pushes-ai-agent-validation-to-97-5-accuracy?utm_source=rss&utm_medium=feed",
+  "title": "Smarter Tool Formatting Pushes AI Agent Validation to 97.5% Accuracy",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T19:35:26+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "A preregistered factorial study examined 64 different tool‑result formatting variants for AI‑agent validation, finding that expressing dates, times and amounts in human‑readable form adds 13.8 percentage points to accuracy; the best format achieved 97.5 % accuracy, close to a LLM judge’s 98.5 % while costing roughly 1/90th as much, with the entire experiment costing $12.06 in API spend and replicating across Gemini, GPT‑6 Luna, and Nemotron 3.5.",
+  "article_text": true,
+  "key_points": [
+   "64 formatting variants tested; human‑readable dates/times add 13.8 accuracy points.",
+   "Best format reaches 97.5 % accuracy vs 98.5 % for LLM judge.",
+   "Study cost $12.06 in API spend; 1,300 cases across 25 actions in 10 applications.",
+   "Results replicated on Gemini, GPT‑6 Luna, Nemotron 3.5 (+6.1 to +9.9 points).",
+   "Decision model Jev used; cheaper than LLM judge by ~1/90th."
+  ],
+  "angle": "Simple, human‑friendly formatting can bridge the gap between cheap validators and expensive LLM judges.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "9682e0411fce": {
+  "id": "9682e0411fce",
+  "url": "https://alphasignal.ai/model/ora-computing-squeezes-meta-s-muse-glimmer-1-5-30b-into-6-6-gb-at-97-accuracy?utm_source=rss&utm_medium=feed",
+  "title": "Ora Computing Squeezes Meta's Muse-Glimmer-1.5-30B Into 6.6 GB at 97% Accuracy",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T18:34:33+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Ora Computing released a 1.9‑bit quantization of Meta’s Muse‑Glimmer‑1.5‑30B model, compressing it to 6.61 GB while retaining 97.3% of the original accuracy across ten benchmarks. The quantized model outperforms the similarly sized Loyal Puli 1.5 by 25.6 points and runs at 67 tokens/s on an RTX 4060 Ti and 204 tokens/s on an RTX 4090.",
+  "article_text": true,
+  "key_points": [
+   "8.4× compression from 55.71 GB BF16 to 6.61 GB (1.9 bits per weight).",
+   "97.3% of original benchmark score retained across ten tests.",
+   "25.6‑point average advantage over Loyal Puli 1.5.",
+   "Runtime speeds: 67 tok/s (RTX 4060 Ti) / 204 tok/s (RTX 4090)."
+  ],
+  "angle": "How 1.9‑bit quantization unlocks 30B models on consumer GPUs.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "a51ea59158e0": {
+  "id": "a51ea59158e0",
+  "url": "https://alphasignal.ai/repo/ferrite-strips-coding-agents-down-to-one-loop-and-one-model?utm_source=rss&utm_medium=feed",
+  "title": "Ferrite Strips Coding Agents Down to One Loop and One Model",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T18:21:36+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Ferrite is an MIT‑licensed Python harness that runs coding agents in a single context window without sub‑agents or skill layers, supporting ChatGPT, Claude, DeepSeek, OpenCode Go, and local Anthropic‑compatible servers. It includes built‑in tools such as a shell, persistent Python, file editing, web search, and a Tern‑based terminal UI, with prompt caching and context compaction.",
+  "article_text": true,
+  "key_points": [
+   "Single Python loop and one model context for the entire agent.",
+   "Supports multiple LLM providers and local models.",
+   "Built‑in tools: shell, persistent Python, file edits, Exa web search, interactive browser.",
+   "MIT license; install via uv from GitHub."
+  ],
+  "angle": "Simplify agent architecture with Ferrite’s single‑loop design.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "b0758ff98ae1": {
+  "id": "b0758ff98ae1",
+  "url": "https://alphasignal.ai/repo/headroom-cuts-ai-agent-token-costs-by-57-before-reaching-the-llm?utm_source=rss&utm_medium=feed",
+  "title": "Headroom Cuts AI Agent Token Costs by 57% Before Reaching the LLM",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T18:00:40+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Headroom is an open‑source compression layer for LLM context that reduces input tokens by 21‑57% on real agent workloads and over 90% on repetitive JSON or log payloads, while preserving accuracy on GSM8K, SQuAD v2, and BFCL benchmarks. The tool runs locally, is reversible, and integrates with Claude Code, Cursor, Codex, Copilot, Aider, and others.",
+  "article_text": true,
+  "key_points": [
+   "81.7 k GitHub stars; Apache 2.0 license.",
+   "Token savings: 21‑57% (up to >90% on repetitive data).",
+   "Supports Claude Code, Cursor, Codex, Copilot, Aider, etc.",
+   "Compression latency under 1 ms; accuracy retained on standard benchmarks."
+  ],
+  "angle": "Slash your agent’s token bill with Headroom’s on‑device compression.",
+  "relevance": 8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "d47ce1f3e75c": {
+  "id": "d47ce1f3e75c",
+  "url": "https://alphasignal.ai/news/arcee-s-taskling-runs-coding-agents-in-parallel-git-worktrees?utm_source=rss&utm_medium=feed",
+  "title": "Arcee's Taskling Runs Coding Agents in Parallel Git Worktrees",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T17:43:05+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "Arcee released Taskling, a free beta desktop app for macOS and Linux that runs multiple coding agents in parallel across isolated Git worktrees, allowing each sub‑agent to use a different model and supporting remote SSH execution, scheduled tasks, and three approval modes. The app integrates with existing Codex and Grok Build subscriptions and includes MCP server support.",
+  "article_text": true,
+  "key_points": [
+   "Parallel coding agents operate in separate Git worktrees.",
+   "Mix of open‑source and frontier models per sub‑agent.",
+   "Three approval modes: Manual, Approve‑for‑me, Full auto.",
+   "Free beta; supports remote SSH, recurring tasks, phone‑based approvals."
+  ],
+  "angle": "Boost developer productivity by orchestrating parallel coding agents with Taskling.",
+  "relevance": 7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "ba69b16eb208": {
+  "id": "ba69b16eb208",
+  "url": "https://alphasignal.ai/model/alibaba-s-qwen3-4b-loses-all-refusals-and-fits-on-a-laptop?utm_source=rss&utm_medium=feed",
+  "title": "Alibaba's Qwen3 4B Loses All Refusals and Fits on a Laptop",
+  "source": "AlphaSignal",
+  "topic": "AI engineering",
+  "published": "2026-12-31T17:00:36+00:00",
+  "fetched_at": "2026-12-31T22:38:35+00:00",
+  "summary": "A community maintainer released an ablated version of Alibaba’s Qwen3‑4B‑Instruct model that removes refusal behavior, achieving a 0 % refusal rate on HarmBench versus 99 % upstream, while only dropping 0.3 points on MMLU. The model is available in eight GGUF quantizations, the smallest at 1.5 GB and the recommended Q4_K_M at 2.5 GB, and can run on laptops via llama.cpp, Ollama, and other runtimes.",
+  "article_text": true,
+  "key_points": [
+   "Refusal rate reduced from 99 % to 0 % after abliteration.",
+   "Benchmark impact minimal: MMLU down 0.3 points (72.62 → 72.32).",
+   "Quantizations range from 1.5 GB (IQ2_M) to 4.28 GB (Q8_0).",
+   "14 k+ downloads in first two weeks; Apache 2.0 license."
+  ],
+  "angle": "Run a refusal‑free Qwen3 model on your laptop without sacrificing performance.",
   "relevance": 8,
   "model": "openai/gpt-oss-120b"
  }
