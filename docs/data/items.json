@@ -920,6 +920,27 @@
   "relevance": 6
  },
  {
+  "id": "d531e9f6f87d",
+  "url": "https://tldr.tech/ai/2026-12-31",
+  "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+  "source": "TLDR AI",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-31T00:00:00+00:00",
+  "fetched_at": "2026-12-31T17:11:06+00:00",
+  "summary": "Anthropic announced a beta of Grok 5, which now exceeds publicly released frontier models on several Tesla and SpaceX benchmarks and is available to a limited user group for feedback. The company also shifted top talent to AI security, backing legislation that ties compute allocation to security milestones. Alibaba unveiled new multimodal models: an image generator that can blend up to ten source images and be edited over 100 times, and a voice model that detects interruptions via pauses and intonation.",
+  "key_points": [
+   "Grok 5 beta open to select users and outperforms frontier models on real‑world Tesla/SpaceX tasks.",
+   "Anthropic reallocates its best capabilities staff to security and supports compute‑linked security legislation.",
+   "Alibaba’s image model combines up to 10 images per request and supports >100 edits while preserving unchanged areas.",
+   "Alibaba’s voice model distinguishes interruptions from hesitations using prosodic cues."
+  ],
+  "angle": "Beta releases like Grok 5 and Alibaba’s multimodal models illustrate rapid capability gains, while Anthropic’s security push reminds engineers to embed safety into the development pipeline.",
+  "relevance": 8
+ },
+ {
   "id": "54706946f51d",
   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -1829,6 +1850,26 @@
   ],
   "angle": "Regulators are drawing lines on AI agents in finance—how to future‑proof data pipelines and compliance.",
   "relevance": 8
+ },
+ {
+  "id": "d517093c8ad3",
+  "url": "https://news.ycombinator.com/item?id=51119725",
+  "title": "Ask HN: How has your attention span changed in 2026?",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2026-12-30T15:07:32+00:00",
+  "fetched_at": "2026-12-31T17:11:06+00:00",
+  "summary": "A Hacker News post asks the community how their attention span has changed in 2026, attributing possible declines to heavy reliance on asynchronous agentic coding loops, phone distractions, and reduced dopamine from coding. The post has earned 50 points and generated 60 comments, sparking a discussion about productivity in AI‑augmented work.",
+  "key_points": [
+   "Post titled “Ask HN: How has your attention span changed in 2026?”",
+   "Author notes reduced focus, citing async agentic coding loops and phone distractions.",
+   "Thread has 50 points and 60 comments on Hacker News."
+  ],
+  "angle": "Even seasoned engineers feel the cognitive toll of AI‑assisted workflows—time to rethink how we structure attention in our daily tasks.",
+  "relevance": 3
  },
  {
   "id": "5c179b8cd98b",
@@ -4311,15 +4352,14 @@
   "topic": "agentic development",
   "published": "2026-12-29T03:15:26+00:00",
   "fetched_at": "2026-12-31T16:31:35+00:00",
-  "summary": "Chorus Review, announced on Hacker News, is a multimodal code‑review app that aggregates specifications, architecture diagrams, live previews, performance profiles, and test traces alongside AI‑generated pull‑request changes. It allows reviewers to overlay comments on any artifact, aiming to alleviate the bottleneck caused by large, agent‑written PRs. The service is free to try via a public demo.",
+  "summary": "Chorus Review, presented as a Show HN project, turns code review into a control plane for AI agents, allowing them to stage merges, rollouts, or other tool calls that remain gated until a human explicitly approves the merge. The system logs the exact input of each agent call, lets reviewers inspect pre‑ and post‑execution steps, and halts execution at the first failure.",
   "key_points": [
-   "Chorus Review bundles specs, architecture diagrams, live previews, performance profiles, and test traces with AI‑generated code changes.",
-   "The tool supports comment overlays on all artifacts for feedback to both humans and agents.",
-   "A demo environment is publicly available; the service is free to try.",
-   "Founder Ariel built the product after finding existing AI‑assisted review tools insufficient for large PRs."
+   "Agents can stage merges, gradual rollouts, or tool calls, but execution is blocked until a human clicks Merge.",
+   "Provides visibility of every agent call’s input and step‑by‑step outcomes.",
+   "Stops the workflow at the first failed check, acting as a safety guardrail."
   ],
-  "angle": "Try Chorus Review’s multimodal, agent‑aware code‑review platform to cut bottlenecks when AI writes large PRs.",
-  "relevance": 5
+  "angle": "Treating code review as an orchestration layer for AI agents, as Chorus Review demonstrates, offers a practical guardrail against unchecked automated actions.",
+  "relevance": 7
  },
  {
   "id": "19d2c17011b1",
