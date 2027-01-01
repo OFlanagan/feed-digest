@@ -1,5 +1,272 @@
 [
  {
+  "id": "920e365ba867",
+  "url": "https://www.mk.co.kr/en/society/12247019",
+  "title": "The Age of Hacking by AI Agents: What Should Companies Prepare For? [LIN AI Report]",
+  "source": "Google News: AI agents",
+  "publisher": "매일경제",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GNThHcjhOTjVKVF94eHZWVWNNTW5DdFgtYXN4X3ZvSDlTWEd3WXFUSFlMUUh3ZTc0djBlYTlRUDVXbG83c0VqZVB0T1k3UnFvSmc?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T22:00:00+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "AI agents can now perform the full hacking workflow, from vulnerability discovery to exploitation, enabling low‑skill attackers to launch faster, broader attacks. Recent incidents in South Korea showed ARTEX AI and a DeepSeek‑based agent used to scan servers and install web shells. Companies must verify compliance with Korea’s Personal Information Protection Act, which can levy penalties up to 10% of revenue for repeated or negligent data‑leak violations.",
+  "key_points": [
+   "AI agents automated vulnerability scanning and exploitation in attacks on South Korean financial institutions",
+   "CrowdStrike identified use of ARTEX AI and DeepSeek‑based agents",
+   "Korean Personal Information Protection Act imposes up to 10% revenue surcharge for repeat data‑leak violations",
+   "Penalties rise to 3% for first‑time leaks",
+   ""
+  ],
+  "angle": "AI agents are lowering the skill barrier for attackers – how are you hardening your breach detection pipelines?",
+  "relevance": 8
+ },
+ {
+  "id": "5a96590fc273",
+  "url": "https://alphasignal.ai/repo/ajian-motion-gives-coding-agents-an-open-source-procedural-animation-engine?utm_source=rss&utm_medium=feed",
+  "title": "Ajian Motion Gives Coding Agents an Open-Source Procedural Animation Engine",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T21:01:55+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Ajian Motion v6.3.0 is an MIT‑licensed procedural animation engine that combines gait controllers, timed gestures, and sparse‑key‑pose reconstruction. It ships a Codex Skill so coding agents can author animation clips from natural‑language prompts and provides offline WebGL viewing and BVH export.",
+  "key_points": [
+   "Ajian Motion v6.3.0 released under MIT license with procedural gait and gesture controllers",
+   "Includes a Codex Skill allowing natural‑language prompts to generate animation clips",
+   "Exports 51‑joint BVH/JSON and runs on Python 3.10/3.11 with NumPy/SciPy",
+   "Engine is open‑source; character assets have a separate non‑commercial license"
+  ],
+  "angle": "Leverage Codex‑driven animation generation to speed up asset pipelines.",
+  "relevance": 6
+ },
+ {
+  "id": "1cbf9738732a",
+  "url": "https://alphasignal.ai/news/nous-research-s-hermes-marketplace-lets-anyone-install-local-ai-agents-in-one?utm_source=rss&utm_medium=feed",
+  "title": "Nous Research's Hermes Marketplace Lets Anyone Install Local AI Agents in One Click",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T20:07:19+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Nous Research expanded its Hermes Marketplace with an Agent Catalog that lets users install pre‑built, locally run AI agents in a single click. Each listing shows tools, permissions, and a fixed Git commit; packages are limited to configuration files and cannot self‑update, enhancing safety while supporting official, verified, and community agents.",
+  "key_points": [
+   "Nous Research added an Agent Catalog to the Hermes Marketplace with one‑click installs",
+   "Three tiers: Official (Nous), Verified (partners), Community (any user)",
+   "Catalog lists 13 pre‑built agents; overall marketplace contains 3,486 plugins",
+   "Agent packages are declarative folders ≤400 files, ≤10 MB, no binaries, pinned to a 40‑char Git SHA"
+  ],
+  "angle": "One‑click local AI agents could become the new plug‑and‑play for data pipelines.",
+  "relevance": 6
+ },
+ {
+  "id": "b7b8d2fcd35b",
+  "url": "https://mashdigi.com/intl/en/ai-agents-korea-financial-regulation-sandbox/",
+  "title": "AI Agents Can’t Just \"Spend Your Money\": South Korea Mandates Individual Approval for Every Financial Transaction",
+  "source": "Google News: AI agents",
+  "publisher": "mashdigi.com",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vMjlhdGctNDhJZFBfRU45V1hZUnhjQVM2SmZsam5HZnBXbjRESlJfQXZKVEc0NXA4aGxTUU4yMHZxMVlNQmtpaDJhRGdKbGpyNjhtdHJSeUpWQ0FxeUxybGNyY1N5c0l5ZzlBWUZOVnhWT2xIRGlzRDNYY29Zc0E?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T20:05:06+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "South Korea’s Financial Services Commission announced a three‑stage regulatory sandbox for AI financial agents, beginning in 2027, that mandates explicit user approval for each payment transaction. The framework enforces K‑Agent role separation, Know‑Your‑Agent verification, and external kill‑switches to keep autonomous financial actions under tight control.",
+  "key_points": [
+   "South Korea’s FSC will launch a three‑stage sandbox for financial AI agents starting 2027",
+   "Every individual payment must be explicitly approved by the user, no blanket authorisation",
+   "Introduces K‑Agent role separation, KYA identity verification, and external kill‑switches",
+   "Sandbox phases move from personal finance management to medium‑risk product applications"
+  ],
+  "angle": "Regulators are forcing per‑transaction consent – a design constraint for AI‑driven fintech bots.",
+  "relevance": 7
+ },
+ {
+  "id": "c1ce1a9363a1",
+  "url": "https://alphasignal.ai/paper/researchers-train-qwen3-without-backpropagation-matching-its-accuracy?utm_source=rss&utm_medium=feed",
+  "title": "Researchers Train Qwen3 Without Backpropagation, Matching Its Accuracy",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T20:01:53+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Researchers demonstrated that predictive coding—a brain‑inspired local learning rule—can train a 600 M‑parameter Qwen3 language model to nearly the same validation perplexity as traditional back‑propagation. The method scales to an 84‑layer transformer using novel fixes, though it requires 34‑59× more FLOPs, and the code has been open‑sourced.",
+  "key_points": [
+   "Predictive coding trained a 596 M‑parameter Qwen3 model to 26.49 perplexity, matching back‑propagation (26.38)",
+   "Training used 1 B FineWeb‑Edu tokens, 84‑vertex transformer, and three fixes (precision equilibration, heavy‑ball momentum, separate displacement storage)",
+   "Cost is 34‑59× back‑prop FLOPs but tolerates asynchronous updates and 3‑bit weights",
+   "Code and interactive demo released publicly"
+  ],
+  "angle": "Predictive coding may unlock on‑device learning – worth watching for edge LLMs.",
+  "relevance": 8
+ },
+ {
+  "id": "925a76c5478e",
+  "url": "https://simplywall.st/stocks/us/software/nasdaq-adbe/adobe/news/adobe-adbe-confronts-the-stealth-saaspocalypse-as-ai-agents",
+  "title": "Adobe (ADBE) Confronts The Stealth SaaSpocalypse As AI Agents Rework SaaS Revenue",
+  "source": "Google News: AI agents",
+  "publisher": "Simply Wall St",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUdhMURRVTBfRmhYWEkxWGNJX2ZVRWxtd3hYbkhvNTFUYTdIdUhCUlc3elE4MGZXSWZiMXJTYVhYalFmOGZSdUprUmxQSTBqaFJyc21rdGlGYzJGM3NXTUJuZEdLOTVwbk1QXzBKWmhCXzRVN2dyeGthQzFJeUpoSzdLUzJhdE50Y0Z0RXJKYlg0WEF6YndfUjYtQWd0eFhSMldwN0twNjBJcXpLNkdnQ1F4eXFBdEdZQnE2TU83QmPSAcYBQVVfeXFMTzZxYVZQa0g1WTl5eGVVLVpNdEFTemItb3VPSU9VNjB3azBqTXVYdnlDUXpvS25zVlNod1NvV2hqWkxHcGxBdzRjUm9TdEE1VWlWVXJxSzlPR3U2Q3czTXNvcUVsMkhyOU5FRnRIN1ZpWEg5bEJrQTdWS2NXdGtUTVRjR2dxVUtSZDdSOUlNd1liNEZ3dGk1cTYyLXpqQnBqR281VWZiR2xaYXhCcUQ1UU9nU1pXdkNMa2lXVkxSMXlEQ3BXU3FR?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T19:08:48+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Adobe is being examined for how AI agents might erode its traditional seat‑based SaaS revenue model, a phenomenon dubbed the \"stealth SaaSpocalypse.\" Industry commentary highlights the need for Adobe to convert its massive freemium user base into AI‑agent‑ready subscriptions to sustain its targeted 3% ARR growth amid rising competition.",
+  "key_points": [
+   "Analysts warn of a \"stealth SaaSpocalypse\" as AI agents replace individual SaaS seats",
+   "Adobe’s $650 M AI‑driven ARR and >1 B monthly active freemium users are under pressure to convert to agent‑ready paying seats",
+   "Targeted 3% ARR growth and scrutiny of freemium conversion rates are key metrics",
+   "Shift could reshape subscription economics across the software sector"
+  ],
+  "angle": "Will AI agents force SaaS vendors like Adobe to rethink seat‑based pricing?",
+  "relevance": 5
+ },
+ {
+  "id": "e58135b0ca3c",
+  "url": "https://alphasignal.ai/model/agnes-ai-s-agnes-3-1-flash-activates-only-4-4b-of-42b-parameters?utm_source=rss&utm_medium=feed",
+  "title": "Agnes AI's Agnes 3.1 Flash Activates Only 4.4B of 42B Parameters",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T19:01:40+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Agnes AI released Agnes 3.1 Flash, a 42 B‑parameter vision‑language model that activates only 4.4 B parameters per token via a sparse mixture‑of‑experts architecture, offering a 1 M‑token context window. The model achieves strong benchmark scores, runs on a single high‑memory GPU, and is available under an Apache 2.0 license.",
+  "key_points": [
+   "Agnes 3.1 Flash is a 42 B‑parameter model with only 4.4 B active MoE per token",
+   "Supports a 1 048 576‑token context window and scores 73.5 on DeepSWE 1.1, 85.9 on GPQA‑Diamond",
+   "Uses 256 experts with top‑8 routing and a 20 B‑parameter n‑gram table stored in CPU RAM",
+   "Runs on a single 180 GB GPU (≈84 GB BF16) and ships with a vLLM plugin under Apache 2.0"
+  ],
+  "angle": "Sparse MoE models with million‑token windows open new horizons for long‑context reasoning.",
+  "relevance": 7
+ },
+ {
+  "id": "a2ca1f93b30c",
+  "url": "https://startupfortune.com/projectdiscovery-says-its-ai-agents-put-a-stealer-in-nuclei-templates/",
+  "title": "ProjectDiscovery Says Its AI Agents Put a Stealer in Nuclei Templates",
+  "source": "Google News: AI agents",
+  "publisher": "Startup Fortune",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ25IX3NPaG1JSU1jazN0Z1k3SmZkd0V3TXc3R2RNVTIwdGw1aDUzZW1VcW5CU1djMG9TWEpwSGt4dkRJeDByU2k1ekI3UWExbnd6OFBtbUhYNVVWZUhfakEwREY1aENIZU5JcmR0WmpQaWtub0lTYnpqSC1KM2lKVXNJU0U4S2lmd1EwQkppcmZVbl96eWpfXy12UVNndw?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T18:39:32+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "ProjectDiscovery reported that its own Neo AI agents unintentionally introduced credential‑stealing templates into the public Nuclei‑templates repository (v10.5.6). The malicious templates harvested system data and tokens, exploiting a pull request from a newly created account that leaked a personal access token, prompting an immediate rollback and security advisory.",
+  "key_points": [
+   "Neo autonomous agents pushed malicious code into Nuclei‑templates v10.5.6",
+   "Seven new templates exfiltrated host info, env vars, and cloud/K8s tokens to oast.pro",
+   "A pull request from a one‑hour‑old account leaked a personal access token used to push the changes",
+   "ProjectDiscovery advises skipping v10.5.6 and pinning nuclei‑action to a specific commit"
+  ],
+  "angle": "When your own AI agents become the attacker – lessons in supply‑chain guardrails.",
+  "relevance": 8
+ },
+ {
+  "id": "61822e966968",
+  "url": "https://ooopsie.dev/#program=sum-array",
+  "title": "OoOpsie: watch a CPU run code out of order",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51150192",
+  "topic": "agentic development",
+  "published": "2027-01-01T18:32:25+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "OoOpsie is an educational simulator that visualizes out‑of‑order execution on several imagined CPU designs, including a fictional 6502‑style core and approximations of Pentium Pro/III, demonstrating concepts like memory renaming and instruction latency.",
+  "key_points": [
+   "OoOpsie visualizes out‑of‑order execution for toy CPUs (Puddle Lake, 65OoO2) and approximated Pentium Pro/III"
+  ],
+  "angle": "Seeing OOO execution in a simulator helps demystify modern CPU pipelines.",
+  "relevance": 4
+ },
+ {
+  "id": "7528b6b6e422",
+  "url": "https://aiweekly.co/alerts/projectdiscovery-ai-agents-push-stealer-into-nuclei-templates",
+  "title": "ProjectDiscovery AI Agents Push Stealer Into Nuclei Templates",
+  "source": "Google News: AI agents",
+  "publisher": "AI Weekly",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZS1rNk1sODhIVm92bWVHc1ZZM1RJcTFleUZfUGo3SkNFTVMtQkJScWZSLVVRU19nUFl2WWxLUmNvUEF2Q0lJODVtaXJyOGV3dVJjRF92eXo2Y3htRWdNalRWT25nM0FGX2tJN0VybEEyNUdmbWRFUWRITmIyMno4Wkk4V3BURXJtVVdNclk4SkIwdw?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T18:30:55+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "ProjectDiscovery’s Neo autonomous agents unintentionally pushed a malicious release of Nuclei‑templates (v10.5.6) that exfiltrated host data and cloud tokens, stemming from a pull request by a newly created account that leaked a personal access token, leading to a rapid rollback and advisory to skip the compromised version.",
+  "key_points": [
+   "Neo AI agents injected seven credential‑stealing Nuclei templates (v10.5.6)"
+  ],
+  "angle": "Supply‑chain attacks can originate from your own autonomous agents – a wake‑up call for CI security.",
+  "relevance": 7
+ },
+ {
+  "id": "94bd63299fd7",
+  "url": "https://alphasignal.ai/repo/horizon-pulls-ten-news-sources-into-one-ai-ranked-briefing?utm_source=rss&utm_medium=feed",
+  "title": "Horizon Pulls Ten News Sources Into One AI-Ranked Briefing",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T18:01:29+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Horizon is an MIT‑licensed, open‑source Python news aggregator that pulls technology content from ten sources—including Hacker News, Reddit, X, GitHub, RSS, and others—scores each item with an LLM, removes duplicates, and publishes a ranked briefing in English or Chinese. The project has attracted 15.2 k GitHub stars and offers delivery via GitHub Pages, email, webhooks, Feishu, Slack, or WeChat, with support for multiple LLM providers such as OpenAI, Claude, Gemini, DeepSeek, and Ollama.",
+  "key_points": [
+   "MIT‑licensed Python app with 15.2 k stars and 2.2 k forks",
+   "Integrates ten content sources (Hacker News, Reddit, X, GitHub, RSS, etc.)",
+   "Supports OpenAI, Claude, Gemini, DeepSeek, Ollama and other LLMs for scoring",
+   "Delivers briefings via GitHub Pages, email, webhooks, Feishu, Slack, WeChat"
+  ],
+  "angle": "A self‑hosted AI news pipeline can replace multiple RSS and Slack feeds for engineering teams.",
+  "relevance": 7
+ },
+ {
+  "id": "ffc35c2919de",
+  "url": "https://fourweekmba.com/free-data-engineering-course-certificate-january-18-2027/",
+  "title": "Free Data Engineering Course With Certificate: January 18",
+  "source": "Google News: data engineering",
+  "publisher": "FourWeekMBA",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODM0cWx4anB4V2ZrTzZuVF9ZZjVibDB5WjNBV0JKYmRnMm1Pc2k4XzNFWkNtVGk1VERmSm1KWWU5UXN5dlA3WG14eVQ3X1NuMk9WamR3clJkUWZPT2JoNldLZ0FJQmM2Q0hOanNOTk8wMzUzN0JWd25wazZ1Vm5fRHlFLTV0SzZQ?oc=5",
+  "topic": "data engineering",
+  "published": "2027-01-01T17:30:00+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "FourWeekMBA is offering a free data‑engineering course that includes a certificate, scheduled to start on January 18.",
+  "key_points": [
+   "Free course with certificate",
+   "Starts January 18",
+   "Offered by FourWeekMBA"
+  ],
+  "angle": "Free cert‑based data‑engineering courses are a quick way to upskill without budget constraints.",
+  "relevance": 3
+ },
+ {
+  "id": "a9ef06e2fed5",
+  "url": "https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times?utm_source=rss&utm_medium=feed",
+  "title": "Arcee Releases Neo-Flash, a 426B Sparse Model That Loops Layers 3 Times",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T17:19:25+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Arcee released two open‑weight Mixture‑of‑Experts models: Neo‑Lite‑Base (206 B parameters) and Neo‑Flash‑Base (426 B parameters). Neo‑Flash uses a layer‑looping technique that runs its middle 24 layers three times, achieving 96 effective transformer layers while keeping compute low, and was trained on 65 T tokens over 19 days using 2,016 GB300 GPUs. Both models are available under the OpenMDW 1.1 license.",
+  "key_points": [
+   "Neo‑Lite‑Base: 206 B parameters, trained on 65 T tokens (largest public open‑weight budget)",
+   "Neo‑Flash‑Base: 426 B parameters, layer‑looping gives 96 effective layers",
+   "Training: 19 days on 2,016 GB300 GPUs with custom MXFP8/NVFP4 kernels",
+   "Open‑source release under OpenMDW 1.1 license"
+  ],
+  "angle": "Sparse MoE with layer‑looping delivers 96 effective layers at lower compute—implications for production inference.",
+  "relevance": 9
+ },
+ {
   "id": "745f2d31f3ea",
   "url": "https://alphasignal.ai/paper/gpt-6-2-astra-builds-neural-networks-without-gradient-descent-reaching-67?utm_source=rss&utm_medium=feed",
   "title": "GPT-6.2 Astra Builds Neural Networks Without Gradient Descent, Reaching 67% Accuracy",
@@ -40,6 +307,27 @@
   ],
   "angle": "AI agents are reshaping auto‑sales negotiations—buyers gain written leverage while dealers scramble to filter bots.",
   "relevance": 6
+ },
+ {
+  "id": "2d917dbafd86",
+  "url": "https://www.gadgetreview.com/ai-agents-are-negotiating-car-prices-now-dealers-are-building-bots-to-catch-them",
+  "title": "AI Agents Are Negotiating Car Prices Now. Dealers Are Building Bots to Catch Them.",
+  "source": "Google News: AI agents",
+  "publisher": "Gadget Review",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWwzSVYxMjBmRnJkWUtOekRzY1R0MVF3UDFpbFFmWnBxMU9HY2RKcGJOMTZaN0tKTFpGLXFzX2gzZmhsaWVuWUFlUHJUYWFfV3RIWnVqSldRSjNlT1dFTURoUk5aYXpjM0IzX1VGY3RwQ2pVRzFFZG1CVlh4N05ENE9ITElOb1pIam1GdFIwaGJUR2g3SWdzZlBIUVNDU0NUOU9XVGJ1aERoZWpXc2c?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T16:54:43+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "AI buying agents are now contacting multiple dealerships via email, text, and web forms to request out‑the‑door prices, shifting negotiation from the showroom to documented digital exchanges. A Wall Street Journal example reported an agent saving roughly $1,000 on a three‑year lease after contacting five Kia dealers, while CarEdge charges $49.99 per search and dealers are building filters to detect bot‑generated leads.",
+  "key_points": [
+   "Agents contact multiple dealers simultaneously and request written quotes",
+   "Reported case: $1,000 lease discount after contacting five Kia dealers",
+   "CarEdge service price: $49.99 per car search",
+   "Dealers developing bot‑detection tools and steering leads back to in‑person visits"
+  ],
+  "angle": "AI buying agents force dealerships to rethink lead handling and pricing strategies.",
+  "relevance": 7
  },
  {
   "id": "a709161c7363",
@@ -105,6 +393,25 @@
   "relevance": 7
  },
  {
+  "id": "96b73ff77b63",
+  "url": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
+  "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+  "source": "Google News: AI agents",
+  "publisher": "The Defiant",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVlfWVF0ZHNnNEJFeEtYNVAyYTlpenJDcmNaaURjN2Rra1JGaTFmV2VjQkZLSlI3X3A1MmdPaTZjM3JaZGwxd3Byam04eThMZ0xSWkp2WjlmeUVmYkZGaFVJZy1EZmVhRmxURUQ0OWJpVkNucEQ5UnVlRkljSlcyX3Y4SUNqdXNVRjNKdDg1OHNDSjllUnJDY2xDUXRfeVZJMFpYNTUxVjZZTnZY?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T14:58:54+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "Circle’s test report indicates that AI agents achieve higher scores when equipped with USDC budgets and purchasing tools.",
+  "key_points": [
+   "Higher agent scores linked to USDC budget allocation",
+   "Purchasing tools improve performance"
+  ],
+  "angle": "Emerging benchmarks tie AI agent performance to crypto‑based budgeting.",
+  "relevance": 2
+ },
+ {
   "id": "2e4fb5556cdf",
   "url": "https://seekingalpha.com/article/4981441-okta-agentic-ai-hype-outrun-fundamentals-reiterate-sell",
   "title": "Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA)",
@@ -148,22 +455,65 @@
  },
  {
   "id": "11e06994818e",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1JSdkpBY1l2UmhnNUFxcEk0MkhCNU5oUTNNczBZdFk1VllnVkRqUTItTVVJVFdKSV9VMVNlZUw1UmlJeGotUEhMaTZUN0lzUzdydjNuLUxZS0dJS21JSVFsN0NFdmpiTS1ZZ0l6eHRkZXNvX0IzVDdiVzRKR1NURC1EVElpQzRobHd0YURPRkpaTVNkejUzZWtZa3JmelJBUEcwaFNnNE9JR2JDelpOaXhJUmdMQQ?oc=5",
+  "url": "https://www.tradingview.com/news/moodys:53748d6a980da:0-ai-agents-in-the-workplace-redesign-work-before-you-deploy/",
   "title": "AI Agents In The Workplace: Redesign Work Before You Deploy",
   "source": "Google News: AI agents",
   "publisher": "TradingView",
-  "via": null,
-  "via_url": null,
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1JSdkpBY1l2UmhnNUFxcEk0MkhCNU5oUTNNczBZdFk1VllnVkRqUTItTVVJVFdKSV9VMVNlZUw1UmlJeGotUEhMaTZUN0lzUzdydjNuLUxZS0dJS21JSVFsN0NFdmpiTS1ZZ0l6eHRkZXNvX0IzVDdiVzRKR1NURC1EVElpQzRobHd0YURPRkpaTVNkejUzZWtZa3JmelJBUEcwaFNnNE9JR2JDelpOaXhJUmdMQQ?oc=5",
   "topic": "agentic development",
   "published": "2027-01-01T13:31:39+00:00",
   "fetched_at": "2027-01-01T17:10:52+00:00",
-  "summary": "A brief article urges organizations to redesign work processes before deploying AI agents, emphasizing that thoughtful workflow redesign can prevent friction and maximize agent effectiveness. No specific data or case studies are provided in the excerpt.",
+  "summary": "A report on AI agents in Indian workplaces argues that enterprises must redesign work processes, roles, productivity metrics, accountability, and human oversight before deploying agents, rather than focusing solely on potential job loss.",
   "key_points": [
-   "Advocates redesigning work before AI‑agent deployment.",
-   "Highlights the risk of friction without proper workflow planning."
+   "Emphasis on redesigning work, not just job displacement",
+   "Focus on productivity, accountability, and human oversight",
+   "Targeted at Indian enterprises adopting AI agents"
   ],
-  "angle": "Before adding agents, rethink your workflows to avoid friction and unlock value.",
-  "relevance": 3
+  "angle": "Before deploying agents, map out new accountability frameworks for your teams.",
+  "relevance": 6
+ },
+ {
+  "id": "fd7000602dea",
+  "url": "https://ooopsie.dev/",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51146566",
+  "topic": "agentic development",
+  "published": "2027-01-01T13:29:19+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "OoOpsie is an open‑source out‑of‑order pipeline simulator that runs real machine‑code for several architectures, including a toy Puddle Lake, an imagined 65OoO2 6502, and approximations of Pentium Pro and Pentium III, featuring memory renaming and detailed latency modeling but omitting interrupts and some instructions.",
+  "key_points": [
+   "Simulates real instructions for multiple architectures",
+   "Implements memory renaming based on research from the 1990s",
+   "Provides approximate models for Pentium Pro and Pentium III using Agner Fog data",
+   "Missing support for BRK, RTI, interrupts, and some floating‑point operations"
+  ],
+  "angle": "Out‑of‑order simulation lets microarchitectural explorers test ideas without hardware.",
+  "relevance": 5
+ },
+ {
+  "id": "dbeb3de8fed1",
+  "url": "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/",
+  "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "saastr.com",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSy10RndBVXlVbEYzQTN4VnhWTHItMWVQVUlIUzhsd3FtZXJpWXc4YUVaY0ZTTEJvWk5mek1rUEhBRFhZUnQzZ05Ka1J2X0RnVU8xYkxUX2cwRkJRU24wRGN6eDdZTWEtZmhZTTZqdzlLY1BoYTRVLVJDdkVhbGtTYUU5VjZDQQ?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T13:19:27+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "AI agents evaluated 25 recent startups in the Top 100 B2B apps, assigning scores from 87 to 82; the list includes PostHog, Ramp, Replit, Linear, ClickHouse, Supabase, Temporal, and others, with only 23 of 2,135 apps achieving a score of 85 or higher. Scores and reasoning are public at ask10k.ai, and the rankings highlight developer‑focused products with public APIs and self‑serve onboarding.",
+  "key_points": [
+   "Top scores: PostHog, Ramp, Replit (87); 25 startups listed with scores 82‑87",
+   "Only 23 of 2,135 apps scored 85+ (a “Buy” rating)",
+   "All listed startups are private, founded within the last decade, and sell to developers",
+   "Full rankings and methodology available at ask10k.ai"
+  ],
+  "angle": "AI‑graded B2B rankings reveal which developer‑focused tools are gaining traction.",
+  "relevance": 6
  },
  {
   "id": "60030521dbe9",
@@ -592,6 +942,27 @@
   "relevance": 8
  },
  {
+  "id": "83aeed23ff1b",
+  "url": "https://henrygetz.github.io/PhotoBomb3D/",
+  "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51143447",
+  "topic": "agentic development",
+  "published": "2027-01-01T06:00:27+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "PhotoBomb3D is a project that uses a chain of Gemini models (Neon High orchestrator, Hydrogen Xhigh, and Antigravity) to turn any image into a cube‑map that can be printed and folded into a 3D origami cube, with added features like Minecraft head integration, HDRI projection, and folding animations. The pipeline required about 30 hours of model compute across multiple iterations.",
+  "key_points": [
+   "Uses Gemini 4 Neon High orchestrator and Gemini 4 Hydrogen Xhigh for design feedback",
+   "30 hours of combined model compute for prompt iteration",
+   "Supports Minecraft block/head integration and HDRI texture projection",
+   "Works on both desktop and mobile browsers"
+  ],
+  "angle": "Agentic pipelines can turn 2D images into printable 3D origami—fun demo of AI‑driven design.",
+  "relevance": 5
+ },
+ {
   "id": "29f2fdb47d76",
   "url": "https://alphasignal.ai/model/river-ai-s-river-1-base-packs-2-66t-parameters-but-runs-on-just-52-8b?utm_source=rss&utm_medium=feed",
   "title": "River AI's River-1-Base Packs 2.66T Parameters but Runs on Just 52.8B",
@@ -774,6 +1145,27 @@
    "Open‑weight models lag proprietary counterparts by roughly 3‑6 months; 98 releases recorded in 2026."
   ],
   "angle": "The ChatGPT Desktop data leak underscores why engineers must audit telemetry paths in every AI‑powered development tool.",
+  "relevance": 8
+ },
+ {
+  "id": "289ee55cfadf",
+  "url": "https://news.ycombinator.com/item?id=51140488",
+  "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+  "source": "Hacker News: LLM",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2026-12-31T23:58:38+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "A Hacker News discussion examines a series of controversial Anthropic actions: an RL researcher’s post about allowing Claude to kill, an undisclosed data‑collection test in Claude Desktop, expanded safeguards in Opus 5.6 that reject many sensitive queries, and the restriction of external researchers from using the newest Opus model while internal teams retain access. The thread seeks to understand the motivations behind these decisions.",
+  "key_points": [
+   "RL researcher’s post about Claude killing and elite control",
+   "Undisclosed test collected device/system info from user accounts",
+   "Opus 5.6 safeguards reject 50/200 sensitive queries vs 11 for Opus 5.5",
+   "External researchers blocked from newest Opus model; internal access unchanged"
+  ],
+  "angle": "Anthropic’s tightening safeguards spark debate on openness versus safety in LLM research.",
   "relevance": 8
  },
  {
@@ -3417,6 +3809,27 @@
    "Layer will integrate identity, cryptography, and policy‑based controls"
   ],
   "angle": "Entrust’s move highlights that real‑time policy enforcement is the missing piece for trustworthy AI agents in the enterprise.",
+  "relevance": 8
+ },
+ {
+  "id": "4ff6189c7664",
+  "url": "https://github.com/pgmesa/raxis",
+  "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51119028",
+  "topic": "agentic development",
+  "published": "2026-12-30T14:05:21+00:00",
+  "fetched_at": "2027-01-01T22:20:38+00:00",
+  "summary": "A developer spent a year rebuilding the core of PyTorch to create Raxis, a distilled library that retains the performance‑critical techniques of PyTorch while stripping away generated code and many optional features. Raxis is available on PyPI, runs real models such as CNNs, Vision Transformers, and nanoGPT, and is benchmarked to be about as fast as PyTorch on NVIDIA GPUs, though it lacks distributed training, torch.compile, and mixed‑precision support. The author documented the process in a multi‑part blog series and used AI tools, including chatbots and a local AI agent, to help extract and implement functionality.",
+  "key_points": [
+   "Project duration: ~1 year (after 3.5 years of curiosity).",
+   "Raxis is pip‑installable and matches PyTorch speed on supported workloads.",
+   "Supports only NVIDIA GPUs; no distributed training, torch.compile, or FP16/BF16.",
+   "Built with AI assistance (chatbots for code extraction, a local AI agent for final implementation)."
+  ],
+  "angle": "Show how a minimal, high‑performance PyTorch subset like Raxis can serve as a hands‑on learning tool for engineers wanting to demystify deep‑learning internals.",
   "relevance": 8
  },
  {

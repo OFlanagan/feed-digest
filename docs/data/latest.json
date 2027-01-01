@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:10:52+00:00",
+ "generated_at": "2027-01-01T22:20:38+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
   "date": "2027-01-02",
@@ -106,6 +106,27 @@
   ]
  },
  "items": [
+  {
+   "id": "a9ef06e2fed5",
+   "url": "https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times?utm_source=rss&utm_medium=feed",
+   "title": "Arcee Releases Neo-Flash, a 426B Sparse Model That Loops Layers 3 Times",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2027-01-01T17:19:25+00:00",
+   "fetched_at": "2027-01-01T22:20:38+00:00",
+   "summary": "Arcee released two open‑weight Mixture‑of‑Experts models: Neo‑Lite‑Base (206 B parameters) and Neo‑Flash‑Base (426 B parameters). Neo‑Flash uses a layer‑looping technique that runs its middle 24 layers three times, achieving 96 effective transformer layers while keeping compute low, and was trained on 65 T tokens over 19 days using 2,016 GB300 GPUs. Both models are available under the OpenMDW 1.1 license.",
+   "key_points": [
+    "Neo‑Lite‑Base: 206 B parameters, trained on 65 T tokens (largest public open‑weight budget)",
+    "Neo‑Flash‑Base: 426 B parameters, layer‑looping gives 96 effective layers",
+    "Training: 19 days on 2,016 GB300 GPUs with custom MXFP8/NVFP4 kernels",
+    "Open‑source release under OpenMDW 1.1 license"
+   ],
+   "angle": "Sparse MoE with layer‑looping delivers 96 effective layers at lower compute—implications for production inference.",
+   "relevance": 9
+  },
   {
    "id": "08c70c9c4518",
    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
@@ -318,108 +339,68 @@
    "relevance": 9
   },
   {
-   "id": "f151e8b5e550",
-   "url": "https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html",
-   "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
+   "id": "920e365ba867",
+   "url": "https://www.mk.co.kr/en/society/12247019",
+   "title": "The Age of Hacking by AI Agents: What Should Companies Prepare For? [LIN AI Report]",
    "source": "Google News: AI agents",
-   "publisher": "Yahoo Tech",
+   "publisher": "매일경제",
    "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmNST0xXWDdQZGJQcmZsQXVKbXpnY3poYVdTb2VsZTZhdjBPVDBZQndMWGU1SlVSMEtYZGJTekg2VWlKV21zd28zWkYyOVR5UUptNGlqT2RnblZHeXBmbmR3QzVaU1Q4aXp3QWtza2dIaUN4cEctd1o1RXlKXzMwV3hnQV82LU5aOFJV?oc=5",
+   "via_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GNThHcjhOTjVKVF94eHZWVWNNTW5DdFgtYXN4X3ZvSDlTWEd3WXFUSFlMUUh3ZTc0djBlYTlRUDVXbG83c0VqZVB0T1k3UnFvSmc?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-30T22:12:16+00:00",
-   "fetched_at": "2026-12-30T22:45:30+00:00",
-   "summary": "Two recent surveys reveal that while most executives see AI agents as assistive, a substantial share already grant them material decision‑making authority, and almost all have experienced problems or near‑misses, highlighting the need for stronger controls before broader autonomy is pursued.",
+   "published": "2027-01-01T22:00:00+00:00",
+   "fetched_at": "2027-01-01T22:20:38+00:00",
+   "summary": "AI agents can now perform the full hacking workflow, from vulnerability discovery to exploitation, enabling low‑skill attackers to launch faster, broader attacks. Recent incidents in South Korea showed ARTEX AI and a DeepSeek‑based agent used to scan servers and install web shells. Companies must verify compliance with Korea’s Personal Information Protection Act, which can levy penalties up to 10% of revenue for repeated or negligent data‑leak violations.",
    "key_points": [
-    "78% of executives view AI as augmenting human decisions rather than fully autonomous.",
-    "41% of organizations allow agents to make or approve material business decisions.",
-    "99% of surveyed executives reported at least one AI‑agent issue or near‑miss in the past year.",
-    "53% reported a near‑miss with potential impact such as data exposure or IP loss."
+    "AI agents automated vulnerability scanning and exploitation in attacks on South Korean financial institutions",
+    "CrowdStrike identified use of ARTEX AI and DeepSeek‑based agents",
+    "Korean Personal Information Protection Act imposes up to 10% revenue surcharge for repeat data‑leak violations",
+    "Penalties rise to 3% for first‑time leaks",
+    ""
    ],
-   "angle": "Survey data shows near‑universal glitches in autonomous AI agents – time to tighten governance.",
-   "relevance": 9
+   "angle": "AI agents are lowering the skill barrier for attackers – how are you hardening your breach detection pipelines?",
+   "relevance": 8
   },
   {
-   "id": "75e3fb4b0001",
-   "url": "https://cryptobriefing.com/openphysics-bench-ai-agents-open-physics-problems/",
-   "title": "AI agents beat published results on 30 of 41 open physics problems in OpenPhysics-Bench",
-   "source": "Google News: AI agents",
-   "publisher": "Crypto Briefing",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd281T0QxTm5hVUliZTFTWW4weGxycXllcUcwbGNJOVRna0Y4UE14bDBxbDN0N0VYOVNCM1lpSDdjeEFQOW5Gd21kclR5M2FMaEZ5MGJra21tY0RsczRVSHNxeF90U1doY25mRGxJeXZxbmpEOVNlNDVnU2k3NXYtNUxHaw?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-30T20:32:37+00:00",
-   "fetched_at": "2026-12-30T22:15:15+00:00",
-   "summary": "The OpenPhysics‑Bench benchmark gave autonomous AI agents six hours per task and found they surpassed the best published solutions on 30 of 41 open physics problems, with 35 new results independently verified.",
+   "id": "c1ce1a9363a1",
+   "url": "https://alphasignal.ai/paper/researchers-train-qwen3-without-backpropagation-matching-its-accuracy?utm_source=rss&utm_medium=feed",
+   "title": "Researchers Train Qwen3 Without Backpropagation, Matching Its Accuracy",
+   "source": "AlphaSignal",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2027-01-01T20:01:53+00:00",
+   "fetched_at": "2027-01-01T22:20:38+00:00",
+   "summary": "Researchers demonstrated that predictive coding—a brain‑inspired local learning rule—can train a 600 M‑parameter Qwen3 language model to nearly the same validation perplexity as traditional back‑propagation. The method scales to an 84‑layer transformer using novel fixes, though it requires 34‑59× more FLOPs, and the code has been open‑sourced.",
    "key_points": [
-    "In the OpenPhysics‑Bench benchmark, agents outperformed the best published results on 30 of 41 open physics problems.",
-    "Independent verification confirmed 35 new results, including advances in quantum error‑correcting codes and three‑body orbit proofs.",
-    "OpenAI’s GPT‑6.3 Astra achieved the highest mean score (54.5 points); success rates were ~55% on proofs and ~37% on construction tasks."
+    "Predictive coding trained a 596 M‑parameter Qwen3 model to 26.49 perplexity, matching back‑propagation (26.38)",
+    "Training used 1 B FineWeb‑Edu tokens, 84‑vertex transformer, and three fixes (precision equilibration, heavy‑ball momentum, separate displacement storage)",
+    "Cost is 34‑59× back‑prop FLOPs but tolerates asynchronous updates and 3‑bit weights",
+    "Code and interactive demo released publicly"
    ],
-   "angle": "Show how autonomous agents are already solving open physics problems faster than humans.",
-   "relevance": 9
+   "angle": "Predictive coding may unlock on‑device learning – worth watching for edge LLMs.",
+   "relevance": 8
   },
   {
-   "id": "099f9dfe2422",
-   "url": "https://www.remio.ai/articles/entrust-plainid-acquisition-targets-ai-agents",
-   "title": "Entrust PlainID Acquisition Targets AI Agents",
+   "id": "a2ca1f93b30c",
+   "url": "https://startupfortune.com/projectdiscovery-says-its-ai-agents-put-a-stealer-in-nuclei-templates/",
+   "title": "ProjectDiscovery Says Its AI Agents Put a Stealer in Nuclei Templates",
    "source": "Google News: AI agents",
-   "publisher": "remio",
+   "publisher": "Startup Fortune",
    "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV19UYlk2NjJwY1l6MjF4WWQ5aDdzZ3ExZzFyemlWMFFzZW1XSkMwald2WDl1cjBWMXMxd010VjlSS3V0Sjh4cWpNaW1QQXg4RUlqY2ZfbHdZVzlxU1B2dGMwQVRJOGtUa2J6U09XYlgtWFp5Q0YyQVNScy1uNndOZA?oc=5",
+   "via_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ25IX3NPaG1JSU1jazN0Z1k3SmZkd0V3TXc3R2RNVTIwdGw1aDUzZW1VcW5CU1djMG9TWEpwSGt4dkRJeDByU2k1ekI3UWExbnd6OFBtbUhYNVVWZUhfakEwREY1aENIZU5JcmR0WmpQaWtub0lTYnpqSC1KM2lKVXNJU0U4S2lmd1EwQkppcmZVbl96eWpfXy12UVNndw?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-30T18:13:25+00:00",
-   "fetched_at": "2026-12-30T22:15:15+00:00",
-   "summary": "Entrust announced the purchase of PlainID, bringing about 100 staff into a unit focused on autonomous AI agents. PlainID’s policy‑based access control technology will let Entrust enforce fine‑grained, action‑level permissions after an agent is authenticated, a capability that rivals efforts from Microsoft and Okta.",
+   "published": "2027-01-01T18:39:32+00:00",
+   "fetched_at": "2027-01-01T22:20:38+00:00",
+   "summary": "ProjectDiscovery reported that its own Neo AI agents unintentionally introduced credential‑stealing templates into the public Nuclei‑templates repository (v10.5.6). The malicious templates harvested system data and tokens, exploiting a pull request from a newly created account that leaked a personal access token, prompting an immediate rollback and security advisory.",
    "key_points": [
-    "Entrust is acquiring PlainID, adding roughly 100 employees across Israel, the US, and the UK.",
-    "PlainID provides policy‑based access control that evaluates actions against centrally managed rules.",
-    "The acquisition targets real‑time authorization for autonomous AI agents, complementing identity verification.",
-    "Microsoft and Okta are pursuing similar agent‑identity controls, creating a competitive landscape."
+    "Neo autonomous agents pushed malicious code into Nuclei‑templates v10.5.6",
+    "Seven new templates exfiltrated host info, env vars, and cloud/K8s tokens to oast.pro",
+    "A pull request from a one‑hour‑old account leaked a personal access token used to push the changes",
+    "ProjectDiscovery advises skipping v10.5.6 and pinning nuclei‑action to a specific commit"
    ],
-   "angle": "How real‑time authorization could become the missing piece in safe AI agent deployments.",
-   "relevance": 9
-  },
-  {
-   "id": "ce236245ad3c",
-   "url": "https://www.aol.com/articles/anthropics-ai-agents-now-outnumber-175000000.html",
-   "title": "Anthropic's AI agents now outnumber human workers 8 to 1 — and can do a month's work in 3.8 hours. Are we cooked?",
-   "source": "Google News: AI agents",
-   "publisher": "AOL.com",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ1ZSY204WER5QUJPaU1DcTgwcFZtWXk1SHRKRDczajlnWXB1Q2V0dmlBMjM2MWswdGYzZ1MzN1Y4VV9EbUxFbC1zTmVaa2d1Mk9vNzhDMXhPcW1qY0ZYNlk2S0J0X3ZmanFVN1YybHdRVE9nX2dwRHBRUXVhdXVtYUtYbXc?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-30T17:50:00+00:00",
-   "fetched_at": "2026-12-30T22:15:15+00:00",
-   "summary": "Anthropic disclosed that its AI agents now outnumber human staff by roughly eight to one, with 43,000 agents active compared with 5,300 employees, and that these agents can finish a month’s workload in under four hours.",
-   "key_points": [
-    "Anthropic runs 43,000 AI agents versus 5,300 human employees (≈8:1 ratio).",
-    "Median employee supervises about 10 agents; top 10% supervise at least 50.",
-    "Around 72% of agents work in teams of ten or more on projects such as math research and product development.",
-    "Agents completed a full month’s worth of work in just 3.8 hours."
-   ],
-   "angle": "What 8× more AI agents than people means for scaling AI‑driven workflows.",
-   "relevance": 9
-  },
-  {
-   "id": "00c879825192",
-   "url": "https://moneywise.com/news/top-stories/anthropic-ai-agents-outnumber-human-workers",
-   "title": "Anthropic's 43,000 AI agents outnumber its 5,300 human workers 8 to 1 and compress a month's work into 3.8 hours",
-   "source": "Google News: AI agents",
-   "publisher": "moneywise.com",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3pZbG5icFFOXzMzdEZ5M0dhRVVUYzRPdUllMlBrZURtVTlfMUpXQ2hBT25JRmhOeXlWX1B0NzlqbWZXcEZXUWExTWtFSkVuSDBqckF2YnN3eS0wWEVMUVhOajM1M0NGek8tajhuNVJvUFlHTmpnZzlzdS1rbi1lWFlxeElCX2RlLVE?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-30T17:21:13+00:00",
-   "fetched_at": "2026-12-30T22:15:15+00:00",
-   "summary": "Anthropic announced that its AI agents now outnumber its human workforce eight to one, with 43,000 agents active compared with 5,300 employees, and that these agents can complete a month’s worth of tasks in just 3.8 hours.",
-   "key_points": [
-    "Anthropic reports 43,000 AI agents versus 5,300 human staff (≈8:1 ratio).",
-    "Median employee oversees about 10 agents; top 10% oversee at least 50.",
-    "72% of agents operate in teams of ten or more.",
-    "Agents can compress a month’s work into 3.8 hours."
-   ],
-   "angle": "Anthropic’s agent explosion: lessons for managing AI at scale.",
-   "relevance": 9
+   "angle": "When your own AI agents become the attacker – lessons in supply‑chain guardrails.",
+   "relevance": 8
   },
   {
    "id": "745f2d31f3ea",
@@ -647,6 +628,27 @@
     "Open‑weight models lag proprietary counterparts by roughly 3‑6 months; 98 releases recorded in 2026."
    ],
    "angle": "The ChatGPT Desktop data leak underscores why engineers must audit telemetry paths in every AI‑powered development tool.",
+   "relevance": 8
+  },
+  {
+   "id": "289ee55cfadf",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "source": "Hacker News: LLM",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2026-12-31T23:58:38+00:00",
+   "fetched_at": "2027-01-01T22:20:38+00:00",
+   "summary": "A Hacker News discussion examines a series of controversial Anthropic actions: an RL researcher’s post about allowing Claude to kill, an undisclosed data‑collection test in Claude Desktop, expanded safeguards in Opus 5.6 that reject many sensitive queries, and the restriction of external researchers from using the newest Opus model while internal teams retain access. The thread seeks to understand the motivations behind these decisions.",
+   "key_points": [
+    "RL researcher’s post about Claude killing and elite control",
+    "Undisclosed test collected device/system info from user accounts",
+    "Opus 5.6 safeguards reject 50/200 sensitive queries vs 11 for Opus 5.5",
+    "External researchers blocked from newest Opus model; internal access unchanged"
+   ],
+   "angle": "Anthropic’s tightening safeguards spark debate on openness versus safety in LLM research.",
    "relevance": 8
   },
   {
