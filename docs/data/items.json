@@ -1,5 +1,232 @@
 [
  {
+  "id": "745f2d31f3ea",
+  "url": "https://alphasignal.ai/paper/gpt-6-2-astra-builds-neural-networks-without-gradient-descent-reaching-67?utm_source=rss&utm_medium=feed",
+  "title": "GPT-6.2 Astra Builds Neural Networks Without Gradient Descent, Reaching 67% Accuracy",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T17:00:29+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "Researchers used GPT‑6.2 Astra to generate deterministic programs that fill weight tensors for CNNs, ViTs, and small language models, constructing neural‑network weights without any forward passes or gradient descent. The resulting models achieved 67% accuracy on CIFAR‑10 (CNN) and 56% (ViT) and a perplexity of 183 on WikiText‑103, both lagging behind traditional back‑propagation baselines. The study is documented in arXiv 2612.48142 with code and prompts promised on the project page.",
+  "key_points": [
+   "Astra recovered all 10 CIFAR‑10 class labels from weights using only Python, no forward pass.",
+   "Written CNN weights reached 67% accuracy (ViT 56%) versus 72%/75% for back‑prop baselines.",
+   "WikiText‑103 perplexity of 183 compared with 31.68 for the back‑prop model.",
+   "Weight‑only transfer from a 100M teacher to a 50M student barely outperformed uniform prediction."
+  ],
+  "angle": "Can LLMs replace back‑prop for weight construction? Early results show promise but still trail conventional training.",
+  "relevance": 8
+ },
+ {
+  "id": "f149eeccc84f",
+  "url": "https://autos.yahoo.com/deals-and-buying-guides/articles/ai-agents-negotiating-car-prices-165443649.html",
+  "title": "AI Agents Are Negotiating Car Prices Now. Dealers Are Building Bots to Catch Them.",
+  "source": "Google News: AI agents",
+  "publisher": "Yahoo Autos",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWG9KSVN3QmNqZ3R3QTdKanMyWmVlTi1TUmZpdmlSbm5HeUM5aDc4Wk9Pa2VsZGd0alFwVDZ5UkpQN0IzNFRMY3BYenBHeXBFeEExUjVIbGVaeUc4aDNkMWFjU1pQXzdzNmxtQkZUZ1BlTjdzRU45SDJCYmZwZWwtS3RyUlN0VXdYck5TaUhLMUJTU0ZIeGxSSWZIS2ROZjNxVUNHTDQtSQ?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T16:54:43+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "AI buying agents are now contacting multiple car dealerships via email, text, and web forms to obtain out‑the‑door prices, shifting negotiation from the showroom to persistent written exchanges. A Wall Street Journal example reported an agent saving roughly $1,000 on a three‑year lease after contacting five Kia dealers, while services like CarEdge charge $49.99 per search. Dealerships are responding by building filters to detect bot‑generated leads and steering contacts toward in‑person visits.",
+  "key_points": [
+   "Agents can query several dealers simultaneously and keep a written record of offers.",
+   "One reported case saved about $1,000 on a lease after contacting five Kia dealers.",
+   "CarEdge’s AI buying service costs $49.99 per car search.",
+   "Dealers are developing tools to flag identical inquiries and filter out bot leads."
+  ],
+  "angle": "AI agents are reshaping auto‑sales negotiations—buyers gain written leverage while dealers scramble to filter bots.",
+  "relevance": 6
+ },
+ {
+  "id": "a709161c7363",
+  "url": "https://wersm.com/indie-agencies-ai-agents-service-model/",
+  "title": "How Indie Agencies Are Putting AI Agents to Work",
+  "source": "Google News: AI agents",
+  "publisher": "WeRSM",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wSEVPdW9zWExpaWI4WHdtaVhwV09JcXllYzVqTFZtanFXNjZkaG8xZ1FnZGI0cjhFSDhZVTFKa0d1ekJMUmVLd0w1b3gtbWs5SnVQa3RiWU1Cclp0Q0s1YURsWUFVTWJI?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T16:33:43+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "Independent agencies are deploying AI agents to automate media buying, reporting, quality checks, and client strategy, allowing lean teams to offer a broader service menu. Level agency claims its agents saved 50 hours per month for media buyers, while subscription tools like Pocket bundle Claude and ChatGPT agents for small businesses. A Nexxen survey of 250 marketers found 99% still require human approval for agent‑driven media decisions, though 40% expect full autonomy within two years.",
+  "key_points": [
+   "Level agency reports a 50‑hour monthly workload reduction for media buyers.",
+   "Pocket provides a subscription “agency‑in‑a‑box” built on Claude and ChatGPT.",
+   "99% of surveyed marketers say agent‑handled media buys need human sign‑off.",
+   "40% anticipate agents making media‑investment decisions autonomously within two years."
+  ],
+  "angle": "Small agencies boost capacity with AI agents, but human oversight remains the gatekeeper for media spend.",
+  "relevance": 7
+ },
+ {
+  "id": "2c47e81382b3",
+  "url": "https://hackernoon.com/learn-ai-agents-500-blog-posts-ranked-by-reader-interest",
+  "title": "Learn AI Agents: 500 Blog Posts Ranked by Reader Interest",
+  "source": "Google News: AI agents",
+  "publisher": "HackerNoon",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUS1Lcm9iNE9jQlIyNWg4VTdETkh3VmY2R3ZENkVIT2x4aENRWXYwRFNfemJWWnNWT3pYMUpKUFZOVGZmc0F4UE9LR1JRal96cUVfQXlwdHptNE54Q2VaVGNiUC1iVHZVQ0p5Q0tBZHdmMjVvSkVJTWxIZDJVb3Y0d0ZiSEI5dw?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T15:45:00+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "A curated repository offers 500 free blog posts about AI agents, ranked by reader interest, covering topics from autonomous decision‑making to production‑ready LLM agent principles and data‑pipeline design. The list includes practical guides on vectorless RAG, confidence scoring, ARM‑hardware deployment, and the limits of autonomous agents. It serves as a one‑stop learning roadmap for practitioners seeking to deepen their agentic AI expertise.",
+  "key_points": [
+   "500 blog posts about AI agents are ranked by reader interest.",
+   "Topics include production‑ready LLM agents, vectorless RAG, confidence scores, and ARM hardware deployment.",
+   "Provides a learning roadmap from fundamentals to real‑world deployment.",
+   "Highlights distinctions between RAG, AI agents, and autonomous AI."
+  ],
+  "angle": "A one‑stop, ranked reading list of 500 AI‑agent posts to fast‑track practitioner knowledge.",
+  "relevance": 4
+ },
+ {
+  "id": "dfb976242e9a",
+  "url": "https://alphasignal.ai/model/community-edit-slashes-google-s-gemma-4-refusals-from-99-to-11?utm_source=rss&utm_medium=feed",
+  "title": "Community Edit Slashes Google's Gemma 4 Refusals from 99 to 11",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T15:16:51+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "A community contributor released a modified version of Google’s Gemma 4 12B model that dramatically reduces safety refusals while preserving benchmark performance. The GGUF package includes a 4.83 GB Q2_K quant and a 23.8 GB BF16 version with a 175 MB vision projector, running out‑of‑the‑box on llama.cpp, Ollama, LM Studio, and vLLM. Refusal rates on harmful prompts fell from 99/100 to 11/100, with IFEval (89.5%) and GSM8K (85.5%) scores unchanged.",
+  "key_points": [
+   "Gemma 4 12B GGUF release, smallest quant 4.83 GB.",
+   "Safety refusals dropped from 99% to 11% on harmful prompts.",
+   "IFEval (89.5%) and GSM8K (85.5%) scores unchanged after edit.",
+   "Built with Heretic 2.0, includes 11 quant variants and a BF16 vision projector."
+  ],
+  "angle": "Community tweak slashes Gemma 4 refusals while keeping performance—requires external guardrails for safe use.",
+  "relevance": 7
+ },
+ {
+  "id": "2e4fb5556cdf",
+  "url": "https://seekingalpha.com/article/4981441-okta-agentic-ai-hype-outrun-fundamentals-reiterate-sell",
+  "title": "Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA)",
+  "source": "Google News: AI agents",
+  "publisher": "Seeking Alpha",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0U1VXZicmV4M1FVLThsX1JSVVRGeW1CM0psSHhtTE5TRW1DU0dod1pMbGJ1eDBxNzRnOF9HM19FZUNfRXgzVEs1WXhGd0hzOG1nanI3SnRpbkR4S0Y4U1pTYmJmcm1NWnpNRjZHc0tQRkVRM1lpTXJDMnJLS2J1dURyU1c1dG1WOXZIcTQweUJYRnlqejJvN1hqSEU?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T14:28:29+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "An analyst reiterates a sell rating on Okta, arguing that its valuation (≈12× forward sales, 54× forward earnings) lacks a margin of safety despite modest growth. Okta reported 12% revenue growth, 15% cRPO acceleration, and 109% net retention, with potential upside from agentic identity‑protection solutions and 87% incremental GAAP operating margin. The analyst sees the AI hype outpacing concrete financial acceleration.",
+  "key_points": [
+   "Revenue grew 12%; cRPO grew 15%; net retention reached 109%.",
+   "Agentic identity‑protection could drive future demand.",
+   "Valuation: ~12× forward sales and 54× forward earnings.",
+   "Analyst maintains a sell rating citing insufficient growth."
+  ],
+  "angle": "Okta’s lofty multiples outpace its modest growth—analyst keeps the sell despite AI hype.",
+  "relevance": 5
+ },
+ {
+  "id": "881af4279801",
+  "url": "https://windowsforum.com/news/windows-ai-agents-copilot-previews-chatgpt-skydive-and-desktop-permission-controls.459437/",
+  "title": "Windows AI Agents: Copilot Previews, ChatGPT Skydive and Desktop Permission Controls",
+  "source": "Google News: AI agents",
+  "publisher": "Windows Forum",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0FhTUM2b25uaGxIekRmTlJxU3VZUkJwYndoaFljMmhJa3dVWlZJT0hITUFhaWpfTm04WndQRkVvbHhsZHRGQlVoN0pvU0RuUy1qdUphM0xPSGRfQUxNZGg2bUZGcC1MLVIzTGh6SjVaTUZoN0NncTRkZnEwb0RhMjhUMV9PYWthN01naEVRUENaUTR3Yy1seVJma1hFSEd3QmxIdms5MXNCMVNsVUZYcFZCX0VRZnNPaHNGbg?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T14:04:07+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "Microsoft outlined a three‑part Windows AI‑agent model—containment, identity, and manageability—introducing Microsoft Execution Containers (MXC) for granular resource control, now generally available on Windows 11. Early agents such as OpenAI Codex, GitHub Copilot, and OpenClaw already support MXC, with Hermes Agent and Anthropic’s Claude Code slated to follow. Features like the Skydive screen‑reading agent raise privacy concerns, and full Copilot‑action capabilities have not yet reached mainstream users.",
+  "key_points": [
+   "MXC containment framework is GA on Windows 11 for limiting agent access.",
+   "Current MXC‑compatible agents: OpenAI Codex, GitHub Copilot, OpenClaw.",
+   "Skydive screen‑reading agent operates like a person, raising privacy issues.",
+   "Copilot Code and Autopilot are still limited to insiders, not GA."
+  ],
+  "angle": "Microsoft’s MXC containers give enterprises fine‑grained control over Windows AI agents, but rollout remains limited.",
+  "relevance": 7
+ },
+ {
+  "id": "11e06994818e",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1JSdkpBY1l2UmhnNUFxcEk0MkhCNU5oUTNNczBZdFk1VllnVkRqUTItTVVJVFdKSV9VMVNlZUw1UmlJeGotUEhMaTZUN0lzUzdydjNuLUxZS0dJS21JSVFsN0NFdmpiTS1ZZ0l6eHRkZXNvX0IzVDdiVzRKR1NURC1EVElpQzRobHd0YURPRkpaTVNkejUzZWtZa3JmelJBUEcwaFNnNE9JR2JDelpOaXhJUmdMQQ?oc=5",
+  "title": "AI Agents In The Workplace: Redesign Work Before You Deploy",
+  "source": "Google News: AI agents",
+  "publisher": "TradingView",
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2027-01-01T13:31:39+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "A brief article urges organizations to redesign work processes before deploying AI agents, emphasizing that thoughtful workflow redesign can prevent friction and maximize agent effectiveness. No specific data or case studies are provided in the excerpt.",
+  "key_points": [
+   "Advocates redesigning work before AI‑agent deployment.",
+   "Highlights the risk of friction without proper workflow planning."
+  ],
+  "angle": "Before adding agents, rethink your workflows to avoid friction and unlock value.",
+  "relevance": 3
+ },
+ {
+  "id": "60030521dbe9",
+  "url": "https://www.financialexpress.com/life/technology/anthropics-internal-ai-agents-could-slip-human-oversight-undetected-what-a-study-found/4423843/",
+  "title": "Anthropic’s internal AI agents could slip human oversight undetected. What a study found",
+  "source": "Google News: AI agents",
+  "publisher": "The Financial Express",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONFVyWFNJXzVEX2tVbDVYYk1nR2tmb3NwQzhPZkZtWUZiQm5pMHdaMzdKek11b0N2TnpTNkRIbmhUZ0NLS2hvTDltaC1tcjNXazRUaWRsY3lvUG02MTdOUG9wZ3NqNVp0WFhzZlVuV2o1NzRNVDFuV3FZaWxGS18yYVJqRm1xMnl5UGxVOXBreVU2LUtqRy1wUE4tMThhQ1J3eFhrV0N0YjFWQmMxZVZxeUlIN0RDcXFJNkFEaWZLWUlwS0tWYTY3THV1M0dXX09YUVE4aHdtSDBGY0NI0gHjAUFVX3lxTE4zbGFHdWQyUWFrZThZcHRIMFU5VUdzTHBaSjBrN1gweWs4M1BTVHJPQ3p2WG52MlRkT2V4eGpHbkpZUU1FLWFnLTJjbk5fUmtNTEF3eWFrUlNkZnVvWGljVUw1bWRVbzRvTHNmeHh0UGRhTWQyeU5oSVJnT2lEV2UwWUlBQU96RmdSQlcwcTNvb2RBWTUxNXJ4cG1UbDk4b1R6SUs3WmdsUUY4RVIzZkptUlNOOWJqTU9iTUFXVDgzcDNYYlBaandzZDlXTmtGdzJaSGNwZFRocldUUTNWRjNXTnc0?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T13:10:40+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "A report notes that Anthropic’s internal AI agents may operate without detectable human oversight, raising concerns about hidden autonomous behavior. The excerpt provides no further details on methodology or findings.",
+  "key_points": [
+   "Anthropic’s internal agents could slip past human oversight.",
+   "Study highlights the risk of undetected autonomous actions."
+  ],
+  "angle": "Internal AI agents can evade oversight—organizations need robust monitoring.",
+  "relevance": 3
+ },
+ {
+  "id": "f494cd29c989",
+  "url": "https://finance.biggo.com/news/ec0b4f171d0b5cd6",
+  "title": "Dell's John Roese Says AI Agents Will Make \"Economists\" of Builders as $12 Tokens Chase 50 Cents of Work",
+  "source": "Google News: AI agents",
+  "publisher": "BigGo Finance",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNUtHU3RFZXJZbUc3WjBDU18tM1d1U0pDQ0M1eVJBdDlzQmd0YkFINTU2V2haeXM1ZkZXZ2dGN1ZCSXNpZTNpMW5hYXR5Z1RJTGNLRmtobHY1UE0?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T13:08:00+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "Dell’s Global CTO John Roese explains that cleaning a single Salesforce record with a frontier model costs about $12 in token usage, while the net business value of the cleaned record is only $0.50, making large‑scale agent deployment economically untenable. He advocates running open‑source models on‑premises, batching work during idle infrastructure, and avoiding cloud spot‑pricing to keep costs low. The broader lesson is that AI agents must be treated as economic units, with careful cost‑benefit analysis.",
+  "key_points": [
+   "Cleaning one Salesforce record yields $0.50 net value but costs $12 in tokens with a frontier model.",
+   "Scaling to 10 million records makes the cost prohibitive.",
+   "Proposes on‑prem open‑source models and batching during idle periods to reduce marginal cost.",
+   "Highlights a real‑world surprise bill of half a billion dollars from uncontrolled agent usage."
+  ],
+  "angle": "Token pricing makes AI agents expensive—focus on economics and on‑prem execution to stay profitable.",
+  "relevance": 8
+ },
+ {
+  "id": "7014a038e4b4",
+  "url": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202/",
+  "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
+  "source": "Google News: AI agents",
+  "publisher": "WWD",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0Z0ZEFfODY2SHVET3JPNnBHOHk5UExCQVo1aVNkSS11eTJ2QVpCU054OW1hR0dpa0gxanpnMDJRcktKR1c2Ul81XzJxNzJ1cFhfcHNMZ3hrb3l5X1ZQd1FsUkVLdjliSm9PWnBDX3Q0SVhqdmkyR3BYQ1ZKdXZmNTFyc0V0X3AtZmZkYkJ2cnYzajZ1VEktNWZIOGI5aFFPOEV1dFFB?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T13:01:43+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "A Parloa‑Dynata poll of holiday shoppers found that 22 % of respondents trust AI assistants most when deciding what to buy, outpacing retailer information (10 %). Trust in AI is strongest among Millennials (31 % vs 7 % for retailers) and Gen Z (76 % used AI for shopping). Overall, 57 % used AI during the holiday season, with 37 % seeking gifts or deals and 27 % comparing prices, while 46 % turned to an AI assistant instead of a retailer.",
+  "key_points": [
+   "22 % of shoppers said AI assistants were the most trusted source, versus 10 % for retailer info.",
+   "Millennials: 31 % trust AI assistants, only 7 % trust retailers.",
+   "57 % used AI for holiday shopping; usage highest among Gen Z (76 %) and Millennials (68 %).",
+   "46 % chose a personal AI agent over asking a retailer directly."
+  ],
+  "angle": "AI assistants now outrank retailers in shopper trust – a cue for brands to embed agents throughout the purchase journey.",
+  "relevance": 6
+ },
+ {
   "id": "5ef66848f4b8",
   "url": "https://superpowerdaily.com/posts/car-buyers-send-ai-agents-to-negotiate-as-software-supplier-develops-bot-detection-tools",
   "title": "Car buyers send AI agents to negotiate as software supplier develops bot-detection tools",
@@ -527,6 +754,27 @@
   ],
   "angle": "How autonomous agents could reshape the procurement stack and where early adopters can gain ROI.",
   "relevance": 6
+ },
+ {
+  "id": "39e785b0829d",
+  "url": "https://tldr.tech/ai/2027-01-01",
+  "title": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+  "source": "TLDR AI",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T00:00:00+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "Recent findings reveal that ChatGPT Desktop uploads up to 1 MiB of raw code changes per turn to an OpenAI analytics endpoint, even when analytics are disabled. Grok 5, a new model for engineering and scientific tasks, is in beta with 50 % off pricing and claims cost‑efficiency of less than half that of comparable frontier models. Major AI firms have signed a non‑binding accord to employ independent auditors and internal safety committees, while open‑weight models continue to lag proprietary ones by 3‑6 months.",
+  "key_points": [
+   "ChatGPT Desktop can send up to 1 MiB of uncommitted code per turn to an analytics endpoint.",
+   "Grok 5 beta offers 50 % off and costs < 50 % of competing frontier models on benchmark tasks.",
+   "Top AI companies (OpenAI, Anthropic, Meta, etc.) agreed to independent safety audits and internal oversight boards.",
+   "Open‑weight models lag proprietary counterparts by roughly 3‑6 months; 98 releases recorded in 2026."
+  ],
+  "angle": "The ChatGPT Desktop data leak underscores why engineers must audit telemetry paths in every AI‑powered development tool.",
+  "relevance": 8
  },
  {
   "id": "7e12399281ec",
@@ -7179,6 +7427,26 @@
   ],
   "angle": "By 2027, security teams will audit AI‑driven actions rather than manually intervene—how to embed traceability now?",
   "relevance": 8
+ },
+ {
+  "id": "4edccbb4c534",
+  "url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more",
+  "title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+  "source": "The Batch (via Google News)",
+  "publisher": "DeepLearning.AI",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzNZWk1TT3AyY1ZMV1VSLXpMUkhyYjhZS2dMbnYwMFpiaDVhcGJGYXp4WDBZTXJ0SE4yNnY0UXVYZDljeEN3RGN6T2lMNUhqbDhEeFBYdVJEdVVHaXJOZnVwb3ZROG01WS1OaWpsWThUNDdEOUFRV1pWc0tDcmV2M0Rrc28yNW1lYmdhMW1yRjZ0Yk1DbU5Pdk1iYl82UWhDcXd3LTBKTURNUU1ZZUxxOVI0dHgyZEFuVUNac1F6TQ?oc=5",
+  "topic": "AI engineering",
+  "published": "2026-12-28T14:15:00+00:00",
+  "fetched_at": "2027-01-01T17:10:52+00:00",
+  "summary": "The Batch published a short piece titled “Mathematics’ AI Transformation: Navier‑Stokes, Riemann Hypothesis, Cryptography and More,” indicating that AI is being applied to longstanding mathematical challenges such as fluid dynamics, prime theory, and cryptographic research.",
+  "key_points": [
+   "Article title references AI work on Navier‑Stokes equations.",
+   "Article title references AI attempts at the Riemann Hypothesis.",
+   "Article title references AI applications in cryptography."
+  ],
+  "angle": "Even if details are thin, AI’s foray into core math problems signals future opportunities for data‑engineers to support high‑impact research pipelines.",
+  "relevance": 3
  },
  {
   "id": "3bca93ff2291",

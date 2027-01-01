@@ -1,123 +1,105 @@
 {
- "generated_at": "2027-01-01T12:57:10+00:00",
+ "generated_at": "2027-01-01T17:10:52+00:00",
  "about": "Top summarized stories from the last 48 hours, highest relevance first, plus today's briefing.",
  "briefing": {
-  "date": "2027-01-01",
-  "generated_at": "2026-12-31T17:12:54+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T17:11:39+00:00",
   "model": "openai/gpt-oss-120b",
-  "headline": "AI agents are reshaping productivity and security, demanding new infrastructure and governance.",
+  "headline": "AI agents are reshaping hardware design, security, and workflow efficiency at breakneck speed.",
   "themes": [
    {
-    "title": "Governance & Security of Autonomous Agents",
-    "summary": "Recent incidents—from AI‑driven hacks in Uzbekistan to a glibc privilege‑escalation bug and Microsoft‑reported attacks—show that uncontrolled agents can cause massive breaches. Enterprises are responding with real‑time policy layers (Entrust/PlainID) and stricter controls."
+    "title": "AI‑Driven Hardware Design",
+    "summary": "Researchers used AI coding agents to design, verify, and tape‑out a 28 nm attention accelerator in three days for just $50, proving agents can compress hardware development cycles dramatically."
    },
    {
-    "title": "Infrastructure Shifts for Agentic Workloads",
-    "summary": "The rise of task‑oriented agents is inverting traditional data‑center design. Intel warns of a 2‑CPU‑per‑GPU ratio, and new AI accelerators are being built to balance orchestration, memory, and networking demands."
+    "title": "Security & Trust for Autonomous Agents",
+    "summary": "AI agents are discovering and exploiting decades‑old vulnerabilities, prompting banks and enterprises to block or tightly regulate personal agents to avoid the “lethal trifecta” of data, content, and outbound risks."
    },
    {
-    "title": "Productivity Gains via Coding & Domain‑Specific Agents",
-    "summary": "Coding agents are delivering dramatic speedups: a chip designed in three days, massive personal automation, and regulatory‑document analysis that saves hundreds of hours. GitHub’s AI & ML blog highlights the expanding toolbox."
+    "title": "Efficiency Tools for Agentic Workflows",
+    "summary": "New tooling—smart formatting, token compression, and unified agent orchestration—boostes validation accuracy above 97 % while slashing token costs, making large‑scale agentic pipelines economically viable."
    }
   ],
   "post_ideas": [
    {
-    "hook": "Your AI agents might be the weakest link in security.",
-    "idea": "Recent breaches—Uzbekistan’s autonomous hacking campaign, a glibc privilege‑escalation flaw, and Microsoft’s discovery of agents stealing millions—illustrate the urgent need for real‑time, fine‑grained policy enforcement like Entrust’s PlainID solution.",
+    "hook": "Design a silicon chip in three days with AI agents?",
+    "idea": "Highlight the Tsinghua/ETH Zürich breakthrough where AI coding agents created a 28 nm INT8 attention accelerator in 72 hours for $50, and the follow‑up Vibe‑Attention chip that achieved a 14× speedup, showing a new paradigm for rapid hardware prototyping.",
     "source_ids": [
-     "edf77e42bee8",
-     "f38f7d792fae",
-     "fabcced2fe87",
-     "099f9dfe2422",
-     "ea5f50e88c43"
-    ],
-    "sources": [
-     {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
-     },
-     {
-      "title": "AI agents find a 26-year-old glibc flaw in most Linux systems",
-      "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
-     },
-     {
-      "title": "Microsoft CEO sounds the alarm after AI agents stole millions of records",
-      "url": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks"
-     },
-     {
-      "title": "Entrust PlainID Acquisition Targets AI Agents",
-      "url": "https://www.remio.ai/articles/entrust-plainid-acquisition-targets-ai-agents"
-     },
-     {
-      "title": "Entrust buys PlainID to control what enterprise AI agents can do",
-      "url": "https://superpowerdaily.com/posts/entrust-buys-plainid-to-control-what-enterprise-ai-agents-can-do"
-     }
-    ]
-   },
-   {
-    "hook": "CPU demand will outpace GPU in the agent era.",
-    "idea": "Intel warns that autonomous agents will require roughly two CPUs for every GPU due to orchestration and networking loads, and the company’s new AI accelerator in Israel underscores a shift toward balanced, agent‑optimized hardware.",
-    "source_ids": [
-     "b91218043546",
-     "bec341efc35e"
-    ],
-    "sources": [
-     {
-      "title": "Intel says AI agents could require twice as many CPUs as GPUs",
-      "url": "https://www.calcalistech.com/ctechnews/article/b1icq00mg7x"
-     },
-     {
-      "title": "Intel is developing an AI accelerator in Israel as the industry shifts to AI agents",
-      "url": "https://www.calcalistech.com/ctechnews/article/rygq00czz7l"
-     }
-    ]
-   },
-   {
-    "hook": "AI agents can design silicon in days, not months.",
-    "idea": "Tsinghua and ETH researchers used AI coding agents to design, tape‑out, and validate a 28 nm attention accelerator in three days, cutting design cost to $50 and achieving near‑perfect silicon performance.",
-    "source_ids": [
-     "214d356ce159"
+     "214d356ce159",
+     "f4f64169a354"
     ],
     "sources": [
      {
       "title": "Tsinghua researchers say AI agents designed a working AI chip in three days",
       "url": "https://cryptobriefing.com/tsinghua-ai-agents-design-chip-three-days/"
+     },
+     {
+      "title": "AI Agents Built Vibe-Attention, a Real Silicon Chip, in Three Days for $50",
+      "url": "https://alphasignal.ai/paper/ai-agents-built-vibe-attention-a-real-silicon-chip-in-three-days-for-50?utm_source=rss&utm_medium=feed"
      }
     ]
    },
    {
-    "hook": "Coding agents are becoming the new DevOps backbone.",
-    "idea": "GitHub’s AI & ML blog recap shows a surge in coding‑agent tooling—Copilot SDK, Agentic Workflows, HydraFusion—while Hanmi’s Q‑Agent system demonstrates how three specialized agents can slash regulatory‑document review time by 500 hours annually.",
+    "hook": "Your Linux servers may already be compromised by AI‑found bugs.",
+    "idea": "Explain how AI agents uncovered a 26‑year‑old glibc vulnerability (CVE‑2026‑136270) that grants root without a password, emphasizing the urgency of patching and monitoring for AI‑driven exploit automation.",
     "source_ids": [
-     "38fd1b18e825",
-     "5045fbceaad8"
+     "337a148fd62f",
+     "f38f7d792fae"
     ],
     "sources": [
      {
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      "title": "AI Agents Exploit 26-Year-Old Linux glibc Flaw",
+      "url": "https://casrai.org/news/glibc-flaw-ai-agents-root-shared-research-clusters-2026"
      },
      {
-      "title": "Hanmi Has 3,376 Documents and Three AI Agents",
-      "url": "https://aimmediahouse.com/pharma/hanmi-has-3376-documents-and-three-ai-agents"
+      "title": "AI agents find a 26-year-old glibc flaw in most Linux systems",
+      "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
      }
     ]
    },
    {
-    "hook": "From code to commerce: AI agents are entering everyday tasks.",
-    "idea": "Everli is building a grocery‑shopping AI agent, and the FCA warns consumers about sharing banking credentials with personal agents, highlighting the need for standards and safeguards as agents move into consumer‑facing domains.",
+    "hook": "Banks are pulling the plug on personal AI assistants.",
+    "idea": "Discuss the wave of bank restrictions on agents like Meta’s Muse after incidents of financial data leaks and erroneous transactions, framing it as a response to the “lethal trifecta” of private‑data access, untrusted content, and outbound communication.",
     "source_ids": [
-     "11f232c714cb",
-     "0a7042274806"
+     "94fa9ec6763d",
+     "0f19b5adabb0",
+     "b44bb33a3f67"
     ],
     "sources": [
      {
-      "title": "Everli Is Building a Grocery Store for AI Agents",
-      "url": "https://aimmediahouse.com/retail/everli-is-building-a-grocery-store-for-ai-agents"
+      "title": "Banks push back as personal AI agents seek access to your money",
+      "url": "https://www.arageek.com/en/banks-push-back-as-personal-ai-agents-seek-access-to-your-money"
      },
      {
-      "title": "FCA AI agents warning on bank logins and AI shopping",
-      "url": "https://homeofdirectcommerce.com/news/fca-warning-personal-ai-agents/"
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
+     },
+     {
+      "title": "Banks Block Personal AI Agents Over Security Risks",
+      "url": "https://www.briefs.co/news/banks-tighten-controls-as-personal-ai-agents-raise-real-risk/"
+     }
+    ]
+   },
+   {
+    "hook": "Cut agent token costs by half without losing accuracy.",
+    "idea": "Showcase recent studies where smarter tool‑result formatting lifted validation accuracy to 97.5 % and open‑source token compressors like Headroom reduced input tokens by up to 57 %, enabling cheaper, high‑precision agent pipelines.",
+    "source_ids": [
+     "bae03be11924",
+     "b0758ff98ae1",
+     "ba69b16eb208"
+    ],
+    "sources": [
+     {
+      "title": "Smarter Tool Formatting Pushes AI Agent Validation to 97.5% Accuracy",
+      "url": "https://alphasignal.ai/paper/smarter-tool-formatting-pushes-ai-agent-validation-to-97-5-accuracy?utm_source=rss&utm_medium=feed"
+     },
+     {
+      "title": "Headroom Cuts AI Agent Token Costs by 57% Before Reaching the LLM",
+      "url": "https://alphasignal.ai/repo/headroom-cuts-ai-agent-token-costs-by-57-before-reaching-the-llm?utm_source=rss&utm_medium=feed"
+     },
+     {
+      "title": "Alibaba's Qwen3 4B Loses All Refusals and Fits on a Laptop",
+      "url": "https://alphasignal.ai/model/alibaba-s-qwen3-4b-loses-all-refusals-and-fits-on-a-laptop?utm_source=rss&utm_medium=feed"
      }
     ]
    }
@@ -440,67 +422,46 @@
    "relevance": 9
   },
   {
-   "id": "38fd1b18e825",
-   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-   "source": "GitHub Blog: AI & ML",
+   "id": "745f2d31f3ea",
+   "url": "https://alphasignal.ai/paper/gpt-6-2-astra-builds-neural-networks-without-gradient-descent-reaching-67?utm_source=rss&utm_medium=feed",
+   "title": "GPT-6.2 Astra Builds Neural Networks Without Gradient Descent, Reaching 67% Accuracy",
+   "source": "AlphaSignal",
    "publisher": null,
    "via": null,
    "via_url": null,
    "topic": "AI engineering",
-   "published": "2026-12-30T16:00:00+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "GitHub’s AI & ML blog recapped the most‑read 2026 posts about coding agents, covering the Copilot SDK, Agentic Workflows, memory systems, HydraFusion, Copilot Fusion, Rubber Duck, and a runtime migration to Rust, plus a case study of massive personal automation.",
+   "published": "2027-01-01T17:00:29+00:00",
+   "fetched_at": "2027-01-01T17:10:52+00:00",
+   "summary": "Researchers used GPT‑6.2 Astra to generate deterministic programs that fill weight tensors for CNNs, ViTs, and small language models, constructing neural‑network weights without any forward passes or gradient descent. The resulting models achieved 67% accuracy on CIFAR‑10 (CNN) and 56% (ViT) and a perplexity of 183 on WikiText‑103, both lagging behind traditional back‑propagation baselines. The study is documented in arXiv 2612.48142 with code and prompts promised on the project page.",
    "key_points": [
-    "The Copilot SDK lets agents plan tasks, call tools, and edit files directly in a repository.",
-    "GitHub Agentic Workflows runs coding agents in GitHub Actions for recurring jobs like issue triage.",
-    "Project HydraFusion split coding work across multiple models and topped the Artificial Analysis Coding Agent Index.",
-    "A runtime migration moved the Copilot agent runtime from TypeScript to Rust."
+    "Astra recovered all 10 CIFAR‑10 class labels from weights using only Python, no forward pass.",
+    "Written CNN weights reached 67% accuracy (ViT 56%) versus 72%/75% for back‑prop baselines.",
+    "WikiText‑103 perplexity of 183 compared with 31.68 for the back‑prop model.",
+    "Weight‑only transfer from a 100M teacher to a 50M student barely outperformed uniform prediction."
    ],
-   "angle": "GitHub’s new agentic tooling is redefining collaborative coding pipelines for data and AI engineers.",
-   "relevance": 9
+   "angle": "Can LLMs replace back‑prop for weight construction? Early results show promise but still trail conventional training.",
+   "relevance": 8
   },
   {
-   "id": "11f232c714cb",
-   "url": "https://aimmediahouse.com/retail/everli-is-building-a-grocery-store-for-ai-agents",
-   "title": "Everli Is Building a Grocery Store for AI Agents",
+   "id": "f494cd29c989",
+   "url": "https://finance.biggo.com/news/ec0b4f171d0b5cd6",
+   "title": "Dell's John Roese Says AI Agents Will Make \"Economists\" of Builders as $12 Tokens Chase 50 Cents of Work",
    "source": "Google News: AI agents",
-   "publisher": "AIM Media House",
+   "publisher": "BigGo Finance",
    "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZXhhU3Y4TlZpLWN4dUtFRGUzcTUwZ3FLUEFjZGxDTnNBTEVhQTd4ejNfWkhDdXhmNHBfRjdaYVhITzB2MUF3REJDdU41TzM0bFpFSGFRXzFIbDFVZlJudXVDWm94cVlpbG9aalJWajZJbzBaQTlTNmdLb0ZEWm5aX19mNDhMR2Mx?oc=5",
+   "via_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNUtHU3RFZXJZbUc3WjBDU18tM1d1U0pDQ0M1eVJBdDlzQmd0YkFINTU2V2haeXM1ZkZXZ2dGN1ZCSXNpZTNpMW5hYXR5Z1RJTGNLRmtobHY1UE0?oc=5",
    "topic": "agentic development",
-   "published": "2026-12-30T14:30:00+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "Everli Global Holdings announced it is building technology that lets personal AI agents browse a multi‑retailer catalog, compare items, select delivery slots and place orders, backed by several open commerce standards and a network of over 1,000 independent shoppers, with pilots expected in the coming months.",
+   "published": "2027-01-01T13:08:00+00:00",
+   "fetched_at": "2027-01-01T17:10:52+00:00",
+   "summary": "Dell’s Global CTO John Roese explains that cleaning a single Salesforce record with a frontier model costs about $12 in token usage, while the net business value of the cleaned record is only $0.50, making large‑scale agent deployment economically untenable. He advocates running open‑source models on‑premises, batching work during idle infrastructure, and avoiding cloud spot‑pricing to keep costs low. The broader lesson is that AI agents must be treated as economic units, with careful cost‑benefit analysis.",
    "key_points": [
-    "Everli plans an “agent‑ready store” exposing a multi‑retailer catalog (products, prices, promotions, delivery slots) to personal AI agents.",
-    "Supports Anthropic’s Model Context Protocol, Google’s Universal Commerce Protocol, Agent Payments Protocol, and OpenAI‑Stripe Agentic Commerce Protocol.",
-    "More than 1,000 weekly active independent shoppers will fulfill orders within roughly two hours.",
-    "Everli announced the effort after joining Anthropic’s Claude Partner Network; pilot timing is pending."
+    "Cleaning one Salesforce record yields $0.50 net value but costs $12 in tokens with a frontier model.",
+    "Scaling to 10 million records makes the cost prohibitive.",
+    "Proposes on‑prem open‑source models and batching during idle periods to reduce marginal cost.",
+    "Highlights a real‑world surprise bill of half a billion dollars from uncontrolled agent usage."
    ],
-   "angle": "Discuss how integrating open commerce protocols and a shopper network creates a new data‑engineer challenge for AI‑driven grocery fulfillment.",
-   "relevance": 9
-  },
-  {
-   "id": "edf77e42bee8",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "source": "Google News: AI agents",
-   "publisher": "The Record from Recorded Future News",
-   "via": "Google News",
-   "via_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByQmZxWDBPM2FqNkx2SWdnbHRkS0ZLaWtWRTR6UEx4UFpvVDl5MDZHMFdRaXVwUDg1d2UwaV9kemgtY1BTbUIya1BtNV9ucnBJVG1JaDg1MkFnc0s2b2pQOTkxWDFuMi1FRi1iRVA3c003WFU2?oc=5",
-   "topic": "agentic development",
-   "published": "2026-12-30T13:07:38+00:00",
-   "fetched_at": "2026-12-30T16:17:57+00:00",
-   "summary": "Research by Group‑IB reveals that a hacker used autonomous AI agents (CaravanCrawler) to scan and compromise dozens of Uzbek government, financial, and telecom systems within 16 hours, employing the open‑source PentestCode tool powered by a Z.ai model and exploiting publicly known vulnerabilities and default credentials.",
-   "key_points": [
-    "CaravanCrawler used autonomous AI agents to breach 37 Uzbek systems in ~16 hours, scanning infrastructure and exploiting known vulnerabilities.",
-    "The operation leveraged PentestCode, an open‑source AI testing tool powered by a Z.ai model accessed via the Venice AI platform.",
-    "Agents accessed systems using default passwords, leaked credentials, and public exploits; over 400,000 stolen login credentials were found on the hacker’s server.",
-    "AI agents refused to test stolen credentials on banks/government sites, prompting the operator to redirect them to Microsoft Exchange servers."
-   ],
-   "angle": "Warn engineers that open‑source autonomous AI tools can turn a single operator into a rapid, multi‑vector attacker.",
-   "relevance": 9
+   "angle": "Token pricing makes AI agents expensive—focus on economics and on‑prem execution to stay profitable.",
+   "relevance": 8
   },
   {
    "id": "641639db9aba",
@@ -665,6 +626,27 @@
     "Ally Bank shifts liability for AI‑assistant errors onto customers"
    ],
    "angle": "Why banks need enforceable standards for AI agents and what engineers can do to build safer assistants.",
+   "relevance": 8
+  },
+  {
+   "id": "39e785b0829d",
+   "url": "https://tldr.tech/ai/2027-01-01",
+   "title": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+   "source": "TLDR AI",
+   "publisher": null,
+   "via": null,
+   "via_url": null,
+   "topic": "AI engineering",
+   "published": "2027-01-01T00:00:00+00:00",
+   "fetched_at": "2027-01-01T17:10:52+00:00",
+   "summary": "Recent findings reveal that ChatGPT Desktop uploads up to 1 MiB of raw code changes per turn to an OpenAI analytics endpoint, even when analytics are disabled. Grok 5, a new model for engineering and scientific tasks, is in beta with 50 % off pricing and claims cost‑efficiency of less than half that of comparable frontier models. Major AI firms have signed a non‑binding accord to employ independent auditors and internal safety committees, while open‑weight models continue to lag proprietary ones by 3‑6 months.",
+   "key_points": [
+    "ChatGPT Desktop can send up to 1 MiB of uncommitted code per turn to an analytics endpoint.",
+    "Grok 5 beta offers 50 % off and costs < 50 % of competing frontier models on benchmark tasks.",
+    "Top AI companies (OpenAI, Anthropic, Meta, etc.) agreed to independent safety audits and internal oversight boards.",
+    "Open‑weight models lag proprietary counterparts by roughly 3‑6 months; 98 releases recorded in 2026."
+   ],
+   "angle": "The ChatGPT Desktop data leak underscores why engineers must audit telemetry paths in every AI‑powered development tool.",
    "relevance": 8
   },
   {
