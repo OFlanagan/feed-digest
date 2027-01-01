@@ -1,5 +1,26 @@
 [
  {
+  "id": "ff7d2608074c",
+  "url": "https://alphasignal.ai/model/ajax-9b-brings-local-web-search-agent-to-macs-and-consumer-gpus?utm_source=rss&utm_medium=feed",
+  "title": "Ajax-9B Brings Local Web Search Agent to Macs and Consumer GPUs",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T22:02:14+00:00",
+  "fetched_at": "2027-01-01T22:42:14+00:00",
+  "summary": "Ajax-9B, a Qwen 3.5‑derived model fine‑tuned for web search and tool use, has been released in GGUF format for llama.cpp, targeting Macs and consumer GPUs. The release includes 4‑bit (Q4) and 8‑bit (Q8) quantized models (5.8 GB and 9.8 GB respectively) plus a 0.35 GB adapter, and is licensed under Apache 2.0. Benchmarks show the 4‑bit variant scoring 52.2 on GAIA, 35.3 on BrowseComp, and 49.3 on WideSearch F1, and it runs inside the Odysseus agent runtime with a 0.8 B tool router.",
+  "key_points": [
+   "GGUF packages: Q4 (5.8 GB) and Q8 (9.8 GB) plus a 0.35 GB adapter",
+   "Apache 2.0 license permits commercial use",
+   "4‑bit model scores 52.2 GAIA, 35.3 BrowseComp, 49.3 WideSearch F1",
+   "Designed for the Odysseus agent runtime with a 0.8 B tool router"
+  ],
+  "angle": "Running web‑search agents locally on a Mac is now feasible with the new Ajax‑9B GGUF release – a compact, open‑source alternative to cloud APIs.",
+  "relevance": 8
+ },
+ {
   "id": "920e365ba867",
   "url": "https://www.mk.co.kr/en/society/12247019",
   "title": "The Age of Hacking by AI Agents: What Should Companies Prepare For? [LIN AI Report]",
@@ -3822,15 +3843,15 @@
   "topic": "agentic development",
   "published": "2026-12-30T14:05:21+00:00",
   "fetched_at": "2027-01-01T22:20:38+00:00",
-  "summary": "A developer spent a year rebuilding the core of PyTorch to create Raxis, a distilled library that retains the performance‑critical techniques of PyTorch while stripping away generated code and many optional features. Raxis is available on PyPI, runs real models such as CNNs, Vision Transformers, and nanoGPT, and is benchmarked to be about as fast as PyTorch on NVIDIA GPUs, though it lacks distributed training, torch.compile, and mixed‑precision support. The author documented the process in a multi‑part blog series and used AI tools, including chatbots and a local AI agent, to help extract and implement functionality.",
+  "summary": "Raxis is a from‑scratch re‑implementation of PyTorch’s core (ATen tensor library and autograd engine) in C++20 with Python bindings, aiming for readability while matching PyTorch speed on CPU and approaching it on NVIDIA GPUs without cuDNN. It supports tensors, broadcasting, elementwise ops, matmul, autograd, and an nn/optim stack sufficient to train MLPs, CNNs, vision transformers, and GPT‑2, and is distributed via pip wheels for Windows, Linux, macOS, and CUDA 12/13 backends.",
   "key_points": [
-   "Project duration: ~1 year (after 3.5 years of curiosity).",
-   "Raxis is pip‑installable and matches PyTorch speed on supported workloads.",
-   "Supports only NVIDIA GPUs; no distributed training, torch.compile, or FP16/BF16.",
-   "Built with AI assistance (chatbots for code extraction, a local AI agent for final implementation)."
+   "Re‑implements ATen and autograd in C++20, retains CPU speed and near‑GPU speed",
+   "Supports full training stack: MLPs, CNNs, vision transformers, GPT‑2",
+   "pip install raxis (CPU) or raxis[cuda12]/[cuda13] for GPU, wheels for all major OSes",
+   "Status: alpha, no runtime dependencies beyond optional numpy"
   ],
-  "angle": "Show how a minimal, high‑performance PyTorch subset like Raxis can serve as a hands‑on learning tool for engineers wanting to demystify deep‑learning internals.",
-  "relevance": 8
+  "angle": "If you’ve ever been puzzled by PyTorch’s internals, Raxis offers a clean, C++20 codebase that runs at near‑PyTorch speed – a great sandbox for learning and experimentation.",
+  "relevance": 7
  },
  {
   "id": "bbae0e0ba983",
