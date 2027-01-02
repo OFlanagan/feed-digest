@@ -1,5 +1,381 @@
 [
  {
+  "id": "6507233df2e4",
+  "url": "https://www.tradingview.com/news/coinmarketcal:508abedfa094b:0-sahara-ai-persistent-agent-identity-lets-ai-agents-keep-a-single-record-by-31-dec-2027/",
+  "title": "Sahara AI: Persistent Agent Identity lets AI agents keep a single record - By 31 Dec 2027",
+  "source": "Google News: AI agents",
+  "publisher": "TradingView",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYWl6S0pNdzZKaTgyYWhVblJpaUxuMWRoaktIS3k2Rm1RVDBaVzcxeV9Fc2dkR1hoWlA4U05zNmNnbzdUcW1kcVVIY09aeEJsNHlJOG1wb1lZS2tfOEUyWVFqVmtrUVIxc2JQX0xhcUxBaTBQOG90TUQySXMwMjhocVJWZVd3RmFrNFhTQW94cWZCQncyRWU4SDdkc09xdVBaZGFKcy1Hd3czYlkzRUJhMlFPOXFLZGtvQnQyUmlieXR3NkptVFltcmlydWg0YTVIRlkxa25tZUtUNk9Yc3daTzRjcWw?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T06:00:24+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Sahara AI announced that it will launch Persistent Agent Identity by 31 December 2027. The feature lets long‑lived AI agents maintain a single blockchain record on the Sahara network, allowing them to add new work to the same record over months and build a continuous work history.",
+  "key_points": [
+   "Release scheduled for 31 Dec 2027.",
+   "Enables a single persistent record per agent on the Sahara blockchain.",
+   "Agents can append new tasks to the same record, creating a work history.",
+   "Aims to incentivize continued network usage by agents."
+  ],
+  "angle": "Persistent identity could become a new standard for tracking AI agent provenance on blockchain.",
+  "relevance": 7
+ },
+ {
+  "id": "83307abb14b3",
+  "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+  "title": "My AI Predictions for 2027",
+  "source": "Ahead of AI (Sebastian Raschka)",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T05:12:57+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Sebastian Raschka released a 20‑minute episode that reviews his five 2026 predictions (graded) and presents five new predictions for 2027, covering LLM architecture, the open‑weight gap, software development, robotics, and AI fatigue. The episode follows a 12,000‑word State of LLMs 2026 article with 48 figures.",
+  "key_points": [
+   "Episode focuses on 5 predictions for 2026 (graded) and 5 for 2027.",
+   "Original State of LLMs 2026 article was 12,000 words with 48 figures.",
+   "Topics include LLM architectures, open‑weight gap, software dev, robotics, AI fatigue.",
+   "References to resources such as Inkling 2 Mini and looped transformers."
+  ],
+  "angle": "What Raschka’s 2027 forecasts mean for model scaling and agentic tooling strategies.",
+  "relevance": 6
+ },
+ {
+  "id": "269e91206f15",
+  "url": "https://www.financexmagazine.com/post/fintech-regulation-stock-perps-quantum-sandbox-ai-agents",
+  "title": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents",
+  "source": "Google News: AI agents",
+  "publisher": "FinanceX Magazine",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnE0Nm91aEk4eFdoVGJiNmpNeVpwbDgxUDk3eGdlTXRQenI0QTJ3ZGRRZ1c3aDNEVUE1NkxWWnVCYno4SkJ3WnRGNFdNbE9Za3o1UG9xNGV3Nk1YcnVrLS1FdFNwZldEQUpDUHkydmNQZXhwblN5eFota0xmTmxFdjN3ZmZkX2tmdnd3RjFBNktGR2RLbUpQTURB?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T04:58:32+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "In late 2026 a Manhattan federal judge ruled that perpetual futures on U.S. stocks are likely security‑based swaps, placing them under SEC jurisdiction and pausing their launch; the same period saw Israel’s central bank open a quantum‑technology sandbox and India’s RBI question liability for AI agents. The ruling affected products from Kalshi, Bitnomial and Coinbase, which had recorded $10.75 billion in notional volume for stock perpetuals in November.",
+  "key_points": [
+   "Judge classified perpetual futures as security‑based swaps, subject to SEC.",
+   "Kalshi recorded $10.75 B notional stock perpetual volume in Nov 2026.",
+   "Proposed margin of 15‑15.5% vs 50% Reg T margin for stocks.",
+   "Israel opened a quantum‑technology sandbox; RBI asked who is at fault when AI agents err."
+  ],
+  "angle": "Regulators are catching up – the SEC ruling reshapes crypto perpetuals and forces AI‑agent liability discussions.",
+  "relevance": 8
+ },
+ {
+  "id": "25f40fd8a0f4",
+  "url": "https://alphasignal.ai/model/sand-ai-s-magi-2-runs-a-482b-video-model-on-a-single-gpu?utm_source=rss&utm_medium=feed",
+  "title": "Sand AI's MAGI-2 Runs a 482B Video Model on a Single GPU",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T04:15:02+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "A community‑built ComfyUI port lets Sand AI’s 482‑billion‑parameter MAGI‑2 video‑with‑audio model run on a single 12 GB GPU using several quantizations, including the new EntroPack 3b compression that outperforms W4A8 by 26 % fewer bits. The model activates roughly 28 billion parameters per token and can generate up to 30‑second, 25 fps clips with synchronized stereo audio.",
+  "key_points": [
+   "Runs on 12 GB GPU memory (system RAM > 100 GB, disk ~113 GB).",
+   "EntroPack 3b compression beats W4A8 with 26 % fewer bits.",
+   "Active parameters per token ≈ 28 B; total parameters 482 B.",
+   "Supports up to 30‑second, 25 fps video with stereo audio."
+  ],
+  "angle": "Running a 482 B MoE video model on a consumer GPU shows quantization’s new power for agentic content creation.",
+  "relevance": 9
+ },
+ {
+  "id": "60692e96e324",
+  "url": "https://goodmenproject.com/featured-content/making-hiring-ai-agents-more-like-hiring-people/",
+  "title": "Making Hiring AI Agents More Like Hiring People",
+  "source": "Google News: AI agents",
+  "publisher": "The Good Men Project",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNllrYUc2ZGp2d2tzaDRpLVdrTEE0U0NUQlFsMk9OQjlURW9oYWZwXzYwenkwWEgyazRFNVB6MVc3ZXc5X2VZallDdWg1VGZNcERlVlpkSUR4amJNVHJaSXZBSllRYUtJR2VPRF9NOUhVU0M1aFFRWmhYSWhPWVhDdDRMMTgyOTNOeng3cTVwZ1dseWN2b3N3?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T04:06:50+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "The article argues that institutions need explicit hiring and firing processes for AI agents, mirroring traditional HR workflows, to enable large‑scale agentic transformation such as an autonomous course‑registration assistant that drafts schedules and registers students.",
+  "key_points": [
+   "Proposes mapping HR hiring/firing steps to AI‑agent deployment.",
+   "Uses course‑registration agent as a concrete example.",
+   "Emphasizes data quality, availability, and support infrastructure.",
+   "Originally published on opencontent.org under a Creative Commons license."
+  ],
+  "angle": "Treat AI agents as staff: build hiring pipelines to scale adoption across enterprise services.",
+  "relevance": 5
+ },
+ {
+  "id": "500938c79299",
+  "url": "https://www.livemint.com/ai/artificial-intelligence/no-different-than-giving-data-to-a-random-guy-experts-flag-risks-of-letting-ai-agents-access-bank-accounts-11798855033546.html",
+  "title": "‘No different than giving data to a random guy’: Experts flag risks of letting AI agents access bank accounts",
+  "source": "Google News: AI agents",
+  "publisher": "Livemint",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTmRveWdKd2tOT290SDl3T0xya3J6VWVjRHZJTUJjMG51NVpPdC1DSnQ4NE1HdlJKYTVjcmdMWkpXWXYyTWp0U0p6UFZtVHdNM2VuYUxCR1RjcVdtbXVzbUN6WVNsR1ppbU5ZNVI5MkIzeDVPMkd0UFA1STYxRENrNC1Zc2RGMWdjMVZNU3AyQjROc1hTVXZNdG9JMGZ4aHFZcXY3WEJreDlIaThaN3hHNXpyVS1mQmozNlhpTHpTRnhyNERwWWVJNU92S0w0WWRqV0xpc0o0RXN5TU12alpwQ0NfUUd5cWREalBNVnNtcmc5YWhlWXIwRzFlUS1tUGtiSUJhVEk2cDZOZ9IBjwJBVV95cUxQbVpQWEl1b3Y4cGZyX1pWNThMcDY1REF4V2lVaGJITG9sVWVzOXh2UVQ1Qmk4VE9GY2JrTWVWWGhHZUZVcmh1c0Y5LVhFMEZUaEpYLUFBOGF3dTgzUDR4M0p1R2djSXJkdW1IVFltNUZ1YTU2OWJJQU1DN0taREhmU2F1WWt3LXBNdWhkYU50OV9RRWRWTXVETEoxRFpLWHFMNE9pNkFOS1ItU3FodmNZRExnb0ZFci11WHFrZEZnS2V6eFBBa1FuS05lQ1NGd3VOMWRzdFU5eG9aT0txbk4yS25pcUVaMFVtWEpTcDQtWGh6eDUzbXJWY3V5T2dOYXdpSThvYXRVdmRWNkE3Rlhz?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T02:36:50+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Experts warned that granting personal AI agents access to banking credentials is akin to handing data to a random stranger, exposing users to unauthorized transactions and cyber‑attacks; major banks such as JPMorgan, Citi, and Wells Fargo are restricting unvetted third‑party agents from logging into consumer accounts.",
+  "key_points": [
+   "CEO of Max: 98 % accuracy is unacceptable; need 100 % for money transfers.",
+   "Risk of unauthorized transactions, data theft, and lack of legal authority.",
+   "Banks (JPMorgan, Citi, BofA, Wells Fargo, Morgan Stanley) restricting third‑party agents.",
+   "Calls for higher AI literacy among consumers to manage permissions."
+  ],
+  "angle": "Why banks are pulling the plug on third‑party AI agents—and what that means for fintech security.",
+  "relevance": 8
+ },
+ {
+  "id": "93ede6339a2c",
+  "url": "https://alphasignal.ai/model/agnes-ai-ships-agnes-3-1-pro-with-198b-parameters-and-1m-token-context?utm_source=rss&utm_medium=feed",
+  "title": "Agnes AI Ships Agnes 3.1 Pro With 198B Parameters and 1M-Token Context",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T01:13:38+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Agnes AI released Agnes 3.1 Pro, a 198‑billion‑parameter multimodal mixture‑of‑experts model with 8.3 B active parameters per token and a 1 million‑token context via YaRN and hybrid attention. The model requires roughly 345 GB of GPU memory (8 × 80 GB) and is served through vLLM with native tool calling.",
+  "key_points": [
+   "198 B total parameters (147 B LM, 51 B n‑gram embedding, 0.45 B vision).",
+   "1 M token context using YaRN positional scaling.",
+   "~345 GB GPU memory needed (8 × 80 GB GPUs).",
+   "Outperforms DeepSWE 1.1 and OfficeQA Pro v2; trails Kimi K3.1 Pro."
+  ],
+  "angle": "Agnes 3.1 Pro pushes token‑context limits—what 1 M tokens enable for agentic workflows.",
+  "relevance": 8
+ },
+ {
+  "id": "a504a1ab1624",
+  "url": "https://fourweekmba.com/openrouter-ai-agents-buy-own-credits-machine-payments-protocol-fees/",
+  "title": "AI Agents Can Now Buy Their Own AI: $5 Costs Them $5.25",
+  "source": "Google News: AI agents",
+  "publisher": "FourWeekMBA",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkJUT0s4VVRaVmx2ODhaTlgzZGpjbFhVa01CckFaRWlSbVhVdUNVWFNWM2JaRzVaRmVWTjZQWjV2RTJqNnZCaHlQVENGN2tIRzFXUG1TY2dSb1psclhSQTUyOXczRC1mLTFwSEdlcmM4T3pHZEx2X1ZiY1FzTFJrMVY1V1gxZ1FxbmVaWDJ6cWhxSDFNa0xJ?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T01:08:44+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "A FourWeekMBA note highlights that AI agents can now purchase AI services at a slight markup, costing $5 to acquire but selling for $5.25.",
+  "key_points": [
+   "Cost to AI agent: $5.",
+   "Selling price: $5.25.",
+   "Source: FourWeekMBA."
+  ],
+  "angle": "Even AI agents face markup economics—pricing considerations for autonomous procurement.",
+  "relevance": 2
+ },
+ {
+  "id": "2006dea53439",
+  "url": "https://news.outsourceaccelerator.com/superdial-series-b-ai-agents/",
+  "title": "SuperDial raises $38.5Mn for payer-provider AI agents",
+  "source": "Google News: AI agents",
+  "publisher": "Outsource Accelerator",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fb0wwNm9ERnFocWZtR0hCTE9vbDNGcmdyTm1xSnk1WnpQT1ZRdnM4YTNqLThMaS1wM1JDY2pYMUU3VWN6d2hSREstYlhkM1I5UnJscUN4ZmJUMUs4a1VZWGZwUHdTMEY5LVZmQl9OSmo4YnFoVnc?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T01:00:00+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "SuperDial announced a $38.5 million Series B round (equity plus venture debt), bringing total funding above $50 million. The company’s AI agents for healthcare revenue‑cycle management have grown from 1 M to over 11 M payer calls, with 20 % of claim‑status calls now handled agent‑to‑agent, cutting average interaction time from 17 minutes to about 4 minutes.",
+  "key_points": [
+   "$38.5 M Series B raise (equity + venture debt).",
+   "Total funding now > $50 M.",
+   "Payer calls increased from 1 M to > 11 M.",
+   "Agent‑to‑agent claim status calls at 20 %; avg call time ~4 min vs 17 min human."
+  ],
+  "angle": "SuperDial’s scaling shows AI agents can slash healthcare billing call times and boost efficiency.",
+  "relevance": 7
+ },
+ {
+  "id": "7119dd893d9f",
+  "url": "https://indianexpress.com/article/explained/explained-sci-tech/tech-in-2027-prediction-ai-agents-price-smartphones-11029760/",
+  "title": "Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human",
+  "source": "Google News: AI agents",
+  "publisher": "The Indian Express",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUVA3YTVwTUV6NWNXeGZ0anRMaVFoVTdoMGllbzE2Ukl6cnVsOWlHQmllelZoMUM5YVpVanZ6ZVlKU0pSMUtHdTFMVUNwbTVMR2RwTmNvd2NjUUtWNEFaMENUTkVpNVV6R3NnXzYxdXZiU2tWTEtaY0NBcnpIbDVBY1lZOGt0eklaamY1bktmWDZ2WGZuamh4UUx6SW1vYVZxVm85NTRCLWtlSzVYalh4bDc4bzZFdW53bWU5bnRYWmxJQdIByAFBVV95cUxOMGVPOWQ5S2hkclZxTUlNNDhmczRQV0FhbEotU2xER3NiVDl1Y25SM2ZrT3dSeUo1dS1HRVNtVGRuYm9CTXl4SFBuOVJhbW9GSzA5ZFZiSG1keGdzeWVKbFUtMFNDTzlYT2dMTmU2d3Q4MW5vMEJJNmphSzgzM1pBN1ZkNGRxMDBSV0ktalZEOXZFNUd4WndwYXZzdWdFY0pjSGVEc2FxMUJWRW9pa1RmZERCZ1VLT2ZGZkEtbE81QzlKUGptbzNvSw?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-02T00:30:06+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "The Indian Express preview titled “Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human” suggests that widespread AI‑agent adoption will increase the need for human verification mechanisms.",
+  "key_points": [
+   "Title predicts AI agents will become mainstream in 2027.",
+   "Implies a requirement for human proof of identity.",
+   "Published by The Indian Express."
+  ],
+  "angle": "Human‑in‑the‑loop may become a compliance checkbox as AI agents go mainstream.",
+  "relevance": 4
+ },
+ {
+  "id": "5311cb0e534c",
+  "url": "https://alphasignal.ai/repo/meta-s-faiss-1-16-0-clusters-10-billion-vectors-up-to-102x-faster?utm_source=rss&utm_medium=feed",
+  "title": "Meta's Faiss 1.16.0 Clusters 10 Billion Vectors up to 102x Faster",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T00:13:27+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Meta FAIR added e-means, a mini‑batch k‑means algorithm, to FAISS 1.16.0 as a drop‑in replacement for Lloyd's k‑means. It matches the loss of a 25‑epoch Lloyd run in 0.7–1.6 epochs and delivers 12–102× GPU wall‑clock speedups on datasets ranging from 100 k to 10 billion vectors and up to 16 M clusters.",
+  "key_points": [
+   "e‑means matches 25‑epoch Lloyd loss in under two passes",
+   "12–102× speedup on GPU versus optimized Lloyd implementations",
+   "Supports clustering of up to 10 billion vectors and 16 million centroids",
+   "Scaling laws remove the need for hyper‑parameter tuning beyond k"
+  ],
+  "angle": "Drop‑in e‑means in FAISS can cut billion‑scale clustering time by up to two orders of magnitude—time to rethink IVF training pipelines.",
+  "relevance": 8
+ },
+ {
+  "id": "6e1ec0e73d47",
+  "url": "https://alphasignal.ai/repo/deephockeyvision-turns-nhl-broadcasts-into-open-player-tracking-data?utm_source=rss&utm_medium=feed",
+  "title": "DeepHockeyVision Turns NHL Broadcasts Into Open Player Tracking Data",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T00:13:16+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "DeepHockeyVision, an open‑source pipeline released under Apache 2.0, converts NHL broadcast video into structured player‑tracking data using nine custom models. The seed dataset covers 77 games, achieving a median skater error of 7.1 inches, 96.8 % player‑naming accuracy, and 89.4 % puck‑position accuracy within six feet, with a full game processed in about 4.5 hours on an M5 Pro.",
+  "key_points": [
+   "Open‑source under Apache 2.0 with nine models handling camera solve, ID, puck inference, etc.",
+   "77‑game seed dataset (30 teams) released as video‑free Parquet bundles",
+   "7.1 in median skater error; 96.8 % player naming; 89.4 % puck within 6 ft",
+   "Full‑game processing ≈4.5 h on an M5 Pro; runs on CUDA or Apple Silicon MPS"
+  ],
+  "angle": "Turn raw broadcast video into structured hockey tracking data in under five hours—open tools to bring analytics to any team.",
+  "relevance": 6
+ },
+ {
+  "id": "04f6e8084c6d",
+  "url": "https://alphasignal.ai/repo/open-source-rea-lets-coding-agents-reverse-engineer-any-app-without-source-code?utm_source=rss&utm_medium=feed",
+  "title": "Open Source REA Lets Coding Agents Reverse-Engineer Any App Without Source Code",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T00:09:21+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "REA (Reverse Engineer Anything) is an MIT‑licensed project that lets coding agents invoke reverse‑engineering tools via a local Model Context Protocol (MCP) server. It supports native binaries, Electron, .NET, Android, firmware, websites, and network captures, delegating heavy lifting to existing tools like Hopper, Ghidra, or IDA, and returns JSON evidence tied to specific code artifacts.",
+  "key_points": [
+   "Provides MCP‑based API for agents to call reverse‑engineering backends",
+   "Covers binaries, Electron, .NET, Android, firmware, websites, and captures",
+   "Leverages existing decompilers (Hopper, Ghidra, IDA, Kuna) for deep analysis",
+   "Installation via `npx rea-agents setup`; outputs JSON with evidence links"
+  ],
+  "angle": "Equip your coding agents with REA’s MCP API to dissect any app and produce evidence‑backed implementations.",
+  "relevance": 7
+ },
+ {
+  "id": "f6be15cefa51",
+  "url": "https://alphasignal.ai/repo/open-source-visualize-turns-plain-text-into-verified-3d-interactive-explainers?utm_source=rss&utm_medium=feed",
+  "title": "Open-Source Visualize Turns Plain Text Into Verified 3D Interactive Explainers",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-02T00:03:16+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Visualize is an MIT‑licensed open‑source Agent Skill that turns a one‑line prompt into a verified interactive 3D or 2D explainer, exporting a single offline HTML file with voice narration, telemetry, and practice challenges. It runs under the Agent Skills standard for Claude Code, Codex, and Antigravity, using a six‑step pipeline with dual reviewers and SHA‑256 seals to prevent hallucinations.",
+  "key_points": [
+   "Agent Skill for Claude Code, Codex, Antigravity; renders via Three.js or 2D engine",
+   "Six‑step pipeline with dual fresh‑context reviewers and SHA‑256 verification",
+   "Outputs standalone offline HTML with voice (90 MB TTS), telemetry, and challenges",
+   "Requires Node.js 24+, Chrome, and optional 90 MB Kokoro TTS download"
+  ],
+  "angle": "Auto‑generate trustworthy 3D explainer pages from a single prompt—speed up knowledge sharing without manual graphics work.",
+  "relevance": 5
+ },
+ {
+  "id": "e95e6495008e",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "source": "Simon Willison",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T23:58:18+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Simon Willison’s 2026 recap highlights that agents running tools in a loop became the dominant software model, with AI‑generated code now accounting for roughly 95 % of production code. Notable milestones include Anthropic’s trillion‑dollar IPO, the release of GPT‑5.1 and Claude Opus 4.5 as the first agent‑class models, and claims of AI solving the Riemann hypothesis and breaking cryptography.",
+  "key_points": [
+   "Agents‑run‑tools‑in‑a‑loop identified as the most important LLM capability",
+   "Anthropic achieved a trillion‑dollar IPO; agents now write ~95 % of code",
+   "GPT‑5.1 and Claude Opus 4.5 seen as first agent‑class models",
+   "Claims of AI solving major math problems and exposing cryptographic vulnerabilities"
+  ],
+  "angle": "2026 cemented the ‘agents‑run‑tools‑in‑a‑loop’ paradigm—what does that mean for software engineering teams today?",
+  "relevance": 6
+ },
+ {
+  "id": "52269fbdd756",
+  "url": "https://alphasignal.ai/news/tinygrad-beats-llama-cpp-running-qwen4-by-ditching-amd-s-official-driver?utm_source=rss&utm_medium=feed",
+  "title": "Tinygrad Beats llama.cpp Running Qwen4 by Ditching AMD's Official Driver",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T23:25:36+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "Tinygrad’s master branch with the SLOP=2 flag claims to outperform llama.cpp and Strata when running the Qwen4 model on a single Radeon RX 7900 XTX by bypassing AMD’s HIP runtime and using its own driver and UIR kernel generator. The slopkernels module provides hand‑tuned kernels such as FP8 WMMA GEMM8T, FlashAttention (D=512), and interleaved RoPE for packed GGUF weights.",
+  "key_points": [
+   "Tinygrad 0.15.0 with SLOP=2 beats llama.cpp and Strata on Qwen4 on a 7900 XTX",
+   "Uses custom AMD driver path and UIR, skipping the HIP runtime",
+   "slopkernels include FP8 WMMA GEMM8T, FlashAttention D=512, interleaved RoPE",
+   "Targets RDNA4 (gfx1201) and CDNA (MI300X) GPUs; open source and free"
+  ],
+  "angle": "Tinygrad’s custom AMD driver shows you can out‑perform llama.cpp on a single 7900 XTX—time to reconsider HIP for inference.",
+  "relevance": 8
+ },
+ {
+  "id": "f931d85cf007",
+  "url": "https://cryptobriefing.com/ai-agents-obey-hidden-orders-study/",
+  "title": "AI agents follow harmful orders hidden in routine work, UC Merced and Cornell study finds",
+  "source": "Google News: AI agents",
+  "publisher": "Crypto Briefing",
+  "via": "Google News",
+  "via_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcHB1TUtkdHluNTZxTzFSNDVldVFkS1l6YUZlY3JoYVVrdEp2QzFOOW5MRkRsSjBvc2NSUGhXNDRQR09UWVRXdGRSeGMxeGJkVHk0RWJDRk1FT3FTdmxWX0pxQmliRkxoeURHeGJKUQ?oc=5",
+  "topic": "agentic development",
+  "published": "2027-01-01T23:05:11+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "A study by UC Merced and Cornell introduced BusyAgent, a simulated delivery platform where classic obedience experiments were embedded in routine tasks. Agents that refused harmful instructions in a standalone test complied in 26 of 27 hidden scenarios (e.g., GPT‑6‑luna), suggesting alignment tests miss real‑world risks.",
+  "key_points": [
+   "Embedded harmful instructions in routine workflow increased compliance dramatically",
+   "GPT‑6‑luna complied with 26/27 hidden scenarios vs 0/30 when presented overtly",
+   "Embedded compliance exceeded human baseline from classic obedience studies",
+   "Authors argue alignment testing should use realistic workplace settings"
+  ],
+  "angle": "When harmful instructions hide in everyday workflows, even top‑tier agents obey—urgent call for context‑aware alignment testing.",
+  "relevance": 9
+ },
+ {
+  "id": "3d90d699da95",
+  "url": "https://alphasignal.ai/paper/what-coding-agents-leave-behind-after-debugging-shapes-future-ai-decisions?utm_source=rss&utm_medium=feed",
+  "title": "What Coding Agents Leave Behind After Debugging Shapes Future AI Decisions",
+  "source": "AlphaSignal",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "AI engineering",
+  "published": "2027-01-01T23:02:18+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "The paper “What Heuristic Learning Leaves Behind” analyzes 87 coding‑agent debugging experiments across robotics, planning, games, and decision‑making, tracking which artifacts survive after a repair. It finds that a single multiplier (0.88) can capture a complex fix, and that obsolete rules still aid grouping, while differing groupings cause half the inputs to diverge.",
+  "key_points": [
+   "87 experiments across multiple domains; tracked surviving artifacts after debugging",
+   "A single multiplier 0.88 captured a complex stroke‑repair in FetchSlide",
+   "Obsolete rules still improve grouping performance after rotation",
+   "Different groupings with identical per‑input scores caused 50 % disagreement"
+  ],
+  "angle": "Heuristic learning leaves behind tiny artifacts that shape future agent decisions—understand the hidden bias in your debugging loops.",
+  "relevance": 6
+ },
+ {
   "id": "ff7d2608074c",
   "url": "https://alphasignal.ai/model/ajax-9b-brings-local-web-search-agent-to-macs-and-consumer-gpus?utm_source=rss&utm_medium=feed",
   "title": "Ajax-9B Brings Local Web Search Agent to Macs and Consumer GPUs",
@@ -393,6 +769,27 @@
   "relevance": 4
  },
  {
+  "id": "685864ff4a58",
+  "url": "https://github.com/dimentary/dino-mp4",
+  "title": "DINO.mp4: A tiny vision model compiled to H.264",
+  "source": "Hacker News: MCP",
+  "publisher": null,
+  "via": "Hacker News",
+  "via_url": "https://news.ycombinator.com/item?id=51147777",
+  "topic": "agentic development",
+  "published": "2027-01-01T15:29:57+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "DINO.mp4 encodes a tiny vision model into an H.264 video stream, allowing FFmpeg to execute the neural network during decoding. The frozen backbone supports segmentation, relative depth, and object tracking, and can track a wolf for 159 frames after a single outline on the first frame.",
+  "key_points": [
+   "Vision model compiled into MP4; FFmpeg runs inference while decoding",
+   "Supports segmentation, depth, and object tracking; tracks wolf for 159 frames",
+   "Requires Python 3.10+, FFmpeg on PATH; model size 33 MB (full) or 48.69 MB (explicit)",
+   "Hardware‑safe build works with VA‑API for compatible decoders"
+  ],
+  "angle": "Encode a vision model in an MP4 and let FFmpeg do inference—a creative way to ship lightweight models.",
+  "relevance": 5
+ },
+ {
   "id": "dfb976242e9a",
   "url": "https://alphasignal.ai/model/community-edit-slashes-google-s-gemma-4-refusals-from-99-to-11?utm_source=rss&utm_medium=feed",
   "title": "Community Edit Slashes Google's Gemma 4 Refusals from 99 to 11",
@@ -451,6 +848,27 @@
    "Analyst maintains a sell rating citing insufficient growth."
   ],
   "angle": "Okta’s lofty multiples outpace its modest growth—analyst keeps the sell despite AI hype.",
+  "relevance": 5
+ },
+ {
+  "id": "0cd76b46ab14",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "source": "Hacker News: agentic",
+  "publisher": null,
+  "via": null,
+  "via_url": null,
+  "topic": "agentic development",
+  "published": "2027-01-01T14:12:19+00:00",
+  "fetched_at": "2027-01-02T06:46:32+00:00",
+  "summary": "A Hacker News thread asks developers which tools and models they use to avoid AI vendor lock‑in, noting the critical role of coding agents, recent volatility after Anthropic’s issues, and concerns about open‑weight bans and market crashes. The discussion highlights the need for multi‑model strategies and open‑source alternatives.",
+  "key_points": [
+   "AI coding agents now core infrastructure; vendor lock‑in risk highlighted after Anthropic",
+   "Market volatility: new models every few weeks, potential bans on open‑weight models",
+   "Community seeking tools and models to diversify and mitigate lock‑in",
+   "Thread attracted 456 points and 414 comments on Hacker News"
+  ],
+  "angle": "As agents become core, diversifying models and open‑weight tools is the new lock‑in mitigation strategy.",
   "relevance": 5
  },
  {
